@@ -10,7 +10,7 @@ var BRAND_MARK='<svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><
 function renderSiteHeader(){
   var el=document.getElementById('siteHeader'); if(!el)return;
   var active=el.dataset.active||'';
-  var nav=[['codes','/','Codes'],['stores','/#stores','Stores A–Z'],['blog','/blog','Blog'],['about','/about','About']];
+  var nav=[['codes','/','Codes'],['security','/security','Security'],['blog','/blog','Blog'],['about','/about','About']];
   var q=new URLSearchParams(location.search).get('q')||'';
   el.innerHTML='<a href="/" class="brand" aria-label="Defio Coupon home">'+BRAND_MARK+'Defio<span class="brand-sub">Coupon</span></a>'
     +'<nav class="nav" aria-label="Main">'+nav.map(function(n){return '<a href="'+n[1]+'"'+(n[0]===active?' aria-current="page"':'')+'>'+n[2]+'</a>'}).join('')+'</nav>'
@@ -25,7 +25,7 @@ function renderSiteFooter(){
   el.innerHTML='<div class="wrap"><div class="foot">'
     +'<div><div class="brand">'+BRAND_MARK+'Defio<span class="brand-sub">Coupon</span></div><p style="margin:0;max-width:32ch">Verified promo codes for independent brands, updated as stores send them in.</p></div>'
     +'<div><h4>Categories</h4><div class="foot-cats">'+CATEGORIES.map(function(c){return '<a href="/category/'+c.slug+'">'+escapeHTML(c.en)+'</a>'}).join('')+'</div></div>'
-    +'<div><h4>Company</h4><div class="foot-links"><a href="/about">About us</a><a href="/contact">Contact</a><a href="/blog">Blog</a><a href="/privacy-policy">Privacy policy</a><a href="/terms-of-use">Terms of use</a><a href="mailto:taiflows@defio.io">taiflows@defio.io</a></div></div>'
+    +'<div><h4>Company</h4><div class="foot-links"><a href="/about">About us</a><a href="/contact">Contact</a><a href="/blog">Blog</a><a href="/privacy-policy">Privacy policy</a><a href="/security">Security</a><a href="/terms-of-use">Terms of use</a><a href="mailto:taiflows@defio.io">taiflows@defio.io</a></div></div>'
     +'</div><p class="foot-note">We may earn a commission when you use a code or link to buy something. Check each code on the store\'s checkout page before you pay. © 2026 Defio Coupon.</p></div>';
 }
 
