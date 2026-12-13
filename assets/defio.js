@@ -25,7 +25,7 @@ function renderSiteFooter(){
   el.innerHTML='<div class="wrap"><div class="foot">'
     +'<div><div class="brand">'+BRAND_MARK+'Defio<span class="brand-sub">Coupon</span></div><p style="margin:0;max-width:32ch">Verified promo codes for independent brands, updated as stores send them in.</p></div>'
     +'<div><h4>Categories</h4><div class="foot-cats">'+CATEGORIES.map(function(c){return '<a href="/category/'+c.slug+'">'+escapeHTML(c.en)+'</a>'}).join('')+'</div></div>'
-    +'<div><h4>Company</h4><div class="foot-links"><a href="/about">About us</a><a href="/contact">Contact</a><a href="/blog">Blog</a><a href="/privacy-policy">Privacy policy</a><a href="/terms-of-use">Terms of use</a></div></div>'
+    +'<div><h4>Company</h4><div class="foot-links"><a href="/about">About us</a><a href="/contact">Contact</a><a href="/blog">Blog</a><a href="/privacy-policy">Privacy policy</a><a href="/terms-of-use">Terms of use</a><a href="mailto:taiflows@defio.io">taiflows@defio.io</a></div></div>'
     +'</div><p class="foot-note">We may earn a commission when you use a code or link to buy something. Check each code on the store\'s checkout page before you pay. © 2026 Defio Coupon.</p></div>';
 }
 
@@ -152,3 +152,24 @@ function ensureToast(){if(!document.getElementById('toast')){var t=document.crea
 renderSiteHeader();
 renderSiteFooter();
 ensureToast();
+
+/* WebMCP: cho tro ly AI trong trinh duyet tim shop.
+   Khong tra ve ma coupon, chi tra link trang Defio. */
+(function(){
+  var mc=navigator.modelContext; if(!mc||typeof mc.registerTool!=='function')return;
+  try{
+    mc.registerTool({
+      name:'search_coupons',
+      description:'Search Defio Coupon by brand or keyword. Returns offer titles, discounts and the Defio page where the code can be revealed.',
+      inputSchema:{type:'object',properties:{query:{type:'string',description:'Brand or keyword'}},required:['query']},
+      execute:function(args){
+        var q=String((args&&args.query)||'').toLowerCase();
+        return fetchData().then(function(d){
+          var hits=groupToProducts(d.coupons).filter(function(p){return (p.brand+' '+p.title).toLowerCase().indexOf(q)!==-1}).slice(0,10)
+            .map(function(p){return {store:p.brand,offer:p.title,discount:discOf(p)||'',url:location.origin+productHref(p)}});
+          return {content:[{type:'text',text:JSON.stringify(hits)}]};
+        });
+      }
+    });
+  }catch(e){}
+})();

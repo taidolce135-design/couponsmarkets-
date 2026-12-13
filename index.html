@@ -30,7 +30,18 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13103A">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Defio Coupon","url":"https://defiocoupon.com/","potentialAction":{"@type":"SearchAction","target":"https://defiocoupon.com/?q={search_term_string}","query-input":"required name=search_term_string"}}
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://defiocoupon.com/#organization","name":"Defio Coupon","url":"https://defiocoupon.com/","logo":"https://defiocoupon.com/assets/img/favicon-512.png","description":"Promo codes and deals from independent brands.","email":"taiflows@defio.io","contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"taiflows@defio.io","availableLanguage":"en"}},
+{"@type":"WebSite","@id":"https://defiocoupon.com/#website","name":"Defio Coupon","url":"https://defiocoupon.com/","publisher":{"@id":"https://defiocoupon.com/#organization"},"potentialAction":{"@type":"SearchAction","target":"https://defiocoupon.com/?q={search_term_string}","query-input":"required name=search_term_string"}},
+{"@type":"CollectionPage","@id":"https://defiocoupon.com/#webpage","url":"https://defiocoupon.com/","name":"Defio Coupon | Verified Promo Codes for Independent Brands","isPartOf":{"@id":"https://defiocoupon.com/#website"},"about":{"@id":"https://defiocoupon.com/#organization"}},
+{"@type":"FAQPage","@id":"https://defiocoupon.com/#faq","mainEntity":[
+{"@type":"Question","name":"Is Defio Coupon free to use?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can search stores and copy codes without signing up or paying anything to us."}},
+{"@type":"Question","name":"How do I use a promo code?","acceptedAnswer":{"@type":"Answer","text":"Open the store page, reveal and copy the code, then paste it at checkout on the store's own website. Some offers are deals that need no code."}},
+{"@type":"Question","name":"What if a code does not work?","acceptedAnswer":{"@type":"Answer","text":"Stores can change or end offers at any time, so check the discount on the checkout page before you pay. If a code fails, email taiflows@defio.io and we will look into it."}},
+{"@type":"Question","name":"How does Defio Coupon make money?","acceptedAnswer":{"@type":"Answer","text":"We may earn a commission when you use a code or link to buy something."}},
+{"@type":"Question","name":"Can I suggest a store?","acceptedAnswer":{"@type":"Answer","text":"Yes. Email the store name and website to taiflows@defio.io."}}
+]}
+]}
 </script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -99,6 +110,10 @@ kbd{font:500 12px var(--mono);border:1px solid rgba(255,255,255,.22);border-bott
   .side button{width:auto;flex-shrink:0;background:#fff;border:1px solid var(--line)}
 }
 @media (max-width:600px){.hero{padding:44px 0 40px}.palette kbd{display:none}.stats{gap:16px;flex-wrap:wrap}}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+.faq summary{font-weight:600;cursor:pointer}
+.faq p{margin:10px 0 0;color:var(--ink-soft)}
+.faq p a{text-decoration:underline}
 </style>
 </head>
 <body>
@@ -158,9 +173,19 @@ kbd{font:500 12px var(--mono);border:1px solid rgba(255,255,255,.22);border-bott
     <div class="az-keys" id="azKeys" role="group" aria-label="Filter stores by first letter"></div>
     <div class="az-grid" id="az"></div>
   </section>
+
+  <section class="section faq" id="faq">
+    <div class="section-head"><div><h2>Questions and answers</h2><p>How codes on Defio Coupon work.</p></div></div>
+    <details><summary>Is Defio Coupon free to use?</summary><p>Yes. You can search stores and copy codes without signing up or paying anything to us.</p></details>
+    <details><summary>How do I use a promo code?</summary><p>Open the store page, reveal and copy the code, then paste it at checkout on the store's own website. Some offers are deals that need no code.</p></details>
+    <details><summary>What if a code does not work?</summary><p>Stores can change or end offers at any time, so check the discount on the checkout page before you pay. If a code fails, email <a href="mailto:taiflows@defio.io">taiflows@defio.io</a> and we will look into it.</p></details>
+    <details><summary>How does Defio Coupon make money?</summary><p>We may earn a commission when you use a code or link to buy something.</p></details>
+    <details><summary>Can I suggest a store?</summary><p>Yes. Email the store name and website to <a href="mailto:taiflows@defio.io">taiflows@defio.io</a>.</p></details>
+  </section>
 </main>
 
-<footer class="site-foot" id="siteFooter"></footer>
+<!-- Link co san trong HTML cho trinh thu thap khong chay JS; defio.js ve lai footer day du -->
+<footer class="site-foot" id="siteFooter"><div class="wrap"><p class="foot-links"><a href="/about">About us</a> <a href="/contact">Contact</a> <a href="/blog">Blog</a> <a href="/privacy-policy">Privacy policy</a> <a href="/terms-of-use">Terms of use</a> <a href="mailto:taiflows@defio.io">taiflows@defio.io</a></p></div></footer>
 
 <script src="/assets/data.js?v=23"></script>
 <script src="/assets/defio.js?v=2"></script>

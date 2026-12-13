@@ -1,0 +1,12 @@
+{
+  "name": "defio-coupon",
+  "version": "1.0.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": { "name": "defio-coupon", "title": "Defio Coupon", "version": "1.0.0" },
+  "description": "Read-only search of the stores and offers listed on Defio Coupon.",
+  "url": "https://defiocoupon.com/mcp",
+  "transport": { "type": "streamable-http", "endpoint": "https://defiocoupon.com/mcp" },
+  "capabilities": { "tools": {} },
+  "authentication": { "required": false },
+  "documentationUrl": "https://defiocoupon.com/llms.txt"
+}
