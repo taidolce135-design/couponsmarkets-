@@ -55,7 +55,7 @@ function currentPageSlug(){
   return (new URLSearchParams(location.search).get('slug')||'').toLowerCase();
 }
 var slug=currentPageSlug(), el=document.getElementById('pageContent');
-if(slug==='about'){document.getElementById('siteHeader').dataset.active='about';renderSiteHeader();}
+if(slug==='about'||slug==='security'){document.getElementById('siteHeader').dataset.active=slug;renderSiteHeader();}
 
 function show(page){
   if(!page){

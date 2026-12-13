@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!-- File nay duoc tao/cap nhat tu dong boi generate-sitemap.ps1.
      Sau khi them brand/san pham moi vao Sheet, chay lai script do roi upload lai sitemap.xml. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -10,6 +10,12 @@
   </url>
   <url>
     <loc>https://defiocoupon.com/about</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://defiocoupon.com/security</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
