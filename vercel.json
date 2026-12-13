@@ -1,7 +1,8 @@
 {
   "cleanUrls": true,
   "redirects": [
-    { "source": "/:path*", "has": [{ "type": "host", "value": "www.defiocoupon.com" }], "destination": "https://defiocoupon.com/:path*", "statusCode": 301 },
+    { "source": "/", "has": [{ "type": "host", "value": "www.defiocoupon.com" }], "destination": "https://defiocoupon.com/", "statusCode": 301 },
+    { "source": "/:path*","has": [{ "type": "host", "value": "www.defiocoupon.com" }], "destination": "https://defiocoupon.com/:path*", "statusCode": 301 },
     { "source": "/product/:slug", "destination": "/coupons/:slug", "permanent": true }
   ],
   "rewrites": [
