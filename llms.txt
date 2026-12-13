@@ -1,0 +1,36 @@
+# Defio Coupon
+
+> Defio Coupon lists promo codes and deals from independent brands, with a short review of many of them. Visitors open a store page, reveal the code and paste it at checkout on the store's own site. No sign-up is needed.
+
+Defio Coupon may earn a commission when a code or link is used to buy something. Offers can change at any time, so confirm the discount at checkout.
+
+## Key pages
+
+- [Home](https://defiocoupon.com/): latest codes, search and the store A-Z list
+- [Home as Markdown](https://defiocoupon.com/index.md): every store and offer, updated from the live data
+- [Blog](https://defiocoupon.com/blog): store reviews and shopping guides
+- [About](https://defiocoupon.com/about)
+- [Contact](https://defiocoupon.com/contact): taiflows@defio.io
+- [Terms of use](https://defiocoupon.com/terms-of-use)
+- [Privacy policy](https://defiocoupon.com/privacy-policy)
+- [Sitemap](https://defiocoupon.com/sitemap.xml)
+
+## Categories
+
+- [Arts & Entertainment](https://defiocoupon.com/category/arts-entertainment)
+- [Business](https://defiocoupon.com/category/business)
+- [Clothing & Accessories](https://defiocoupon.com/category/clothing-accessories)
+- [Food & Gifts](https://defiocoupon.com/category/food-gifts)
+- [Health & Beauty](https://defiocoupon.com/category/health-beauty)
+- [Home & Garden](https://defiocoupon.com/category/home-garden)
+- [Life & Family](https://defiocoupon.com/category/life-family)
+- [Sports & Fitness](https://defiocoupon.com/category/sports-fitness)
+- [Tech & Electronics](https://defiocoupon.com/category/tech-electronics)
+- [Travel](https://defiocoupon.com/category/travel)
+- [AI & SaaS](https://defiocoupon.com/category/ai-saas)
+- [Other](https://defiocoupon.com/category/other)
+
+## For agents
+
+- MCP server (streamable HTTP, read-only): https://defiocoupon.com/mcp
+- MCP server card: https://defiocoupon.com/.well-known/mcp/server-card.json
