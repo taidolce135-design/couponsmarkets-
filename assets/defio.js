@@ -101,10 +101,10 @@ function blogImageMap(posts){
 }
 function productImage(p,imgMap){return p.image||(imgMap&&imgMap[normKey(p.brand)])||''}
 
-function dealCardHTML(p,img,first,hide){
+function dealCardHTML(p,img,first,hide,isNew){
   var d=fmtDisc(discOf(p)), code=codeOf(p);
   return '<a class="dcard" href="'+productHref(p)+'"'+(hide?' hidden':'')+'>'
-    +'<div class="dcard-img"><img src="'+escapeHTML(sized(img,800))+'" alt="'+escapeHTML(p.brand)+'"'+(first?' fetchpriority="high"':' loading="lazy"')+'><span class="dcard-badge">'+(d.word?escapeHTML(d.big):(d.pre?escapeHTML(d.pre)+' ':'')+'<b>'+escapeHTML(d.big)+'</b>'+(d.post?' '+escapeHTML(d.post):''))+'</span></div>'
+    +'<div class="dcard-img'+(img?'':' no-photo')+'">'+(img||p.logo?'<img src="'+escapeHTML(sized(img||p.logo,800))+'" alt="'+escapeHTML(p.brand)+'"'+(first?' fetchpriority="high"':' loading="lazy"')+'>':'<b class="dcard-fb">'+escapeHTML(p.brand.charAt(0))+'</b>')+(isNew?'<span class="dcard-new">New</span>':'')+'<span class="dcard-badge">'+(d.word?escapeHTML(d.big):(d.pre?escapeHTML(d.pre)+' ':'')+'<b>'+escapeHTML(d.big)+'</b>'+(d.post?' '+escapeHTML(d.post):''))+'</span></div>'
     +'<div class="dcard-body"><div class="dcard-brand">'+(p.logo?'<img src="'+escapeHTML(p.logo)+'" alt="'+escapeHTML(p.brand)+' logo" loading="lazy" onerror="this.remove()">':'')+'<strong>'+escapeHTML(p.brand)+'</strong>'+(code?'<span class="ok">'+CHECK+'Verified</span>':'')+'</div>'
     +'<h3>'+escapeHTML(p.title)+'</h3>'
     +'<div class="dcard-foot">'+(code?'<span class="code">'+escapeHTML(mask(code))+'</span><span class="go">Get code</span>':'<span>No code needed</span><span class="go">See deal</span>')+'</div></div></a>';
