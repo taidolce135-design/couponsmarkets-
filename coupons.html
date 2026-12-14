@@ -177,7 +177,7 @@ function renderSide(){
 function renderProduct(p){
   current=p;
   var brandUrl='/site/'+slugify(p.brand);
-  document.getElementById('crumbBrand').textContent=p.brand;
+  document.getElementById('crumbBrand').textContent=p.brand;document.getElementById('crumbBrand').style.display='';
   document.getElementById('crumbBrand').href=brandUrl;
   document.getElementById('crumbTitle').textContent=p.title;
   var init=escapeHTML(p.brand.charAt(0));
