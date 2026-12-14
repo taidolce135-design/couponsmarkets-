@@ -236,7 +236,7 @@ function bodyHTML(blocks, imgs){
   blocks.forEach(function(b){
     if(b.t!=='li'&&open){html+='</ul>';open=false}
     if(b.t==='h2'){
-      if(h2>0&&h2%2===0&&imgs[next]){html+='<figure><img src="'+escapeHTML(sized(imgs[next]))+'" alt="" loading="lazy"></figure>';next++}
+      if(h2>0&&h2%2===0&&imgs[next]){html+='<figure><img src="'+escapeHTML(sized(imgs[next]))+'" alt="'+escapeHTML(post.title)+' product photo" loading="lazy"></figure>';next++}
       h2++;html+='<h2>'+escapeHTML(b.s)+'</h2>';
     }else if(b.t==='li'){
       if(!open){html+='<ul>';open=true}
@@ -271,14 +271,14 @@ function renderPost(post, posts){
     +(post.images[0]?'<img class="hero-img" src="'+escapeHTML(sized(post.images[0]))+'" alt="'+escapeHTML(post.title)+'">':'')
     +'<div id="dealSlot"></div>'
     +'<div class="body">'+bodyHTML(d.blocks, post.images)+'</div>'
-    +(post.images.length>1?'<h2 class="gallery-title">Photos from '+escapeHTML(post.title)+'</h2><div class="gallery">'+post.images.map(function(u){return '<button type="button" data-src="'+escapeHTML(sized(u))+'" aria-label="View larger image"><img src="'+escapeHTML(sized(u))+'" alt="" loading="lazy"></button>'}).join('')+'</div>':'')
+    +(post.images.length>1?'<h2 class="gallery-title">Photos from '+escapeHTML(post.title)+'</h2><div class="gallery">'+post.images.map(function(u){return '<button type="button" data-src="'+escapeHTML(sized(u))+'" aria-label="View larger image"><img src="'+escapeHTML(sized(u))+'" alt="'+escapeHTML(post.title)+' photo" loading="lazy"></button>'}).join('')+'</div>':'')
     +'<p class="note">Product images: '+escapeHTML(post.title)+' official store. We may earn a commission when you buy through our links.</p>';
 
   var others=posts.filter(function(p){return p.slug!==post.slug&&p.images.length}).slice(0,6);
   if(others.length){
     document.getElementById('moreCards').innerHTML=others.map(function(p){
       var t=parsePost(p.content,p.title).title;
-      return '<a class="card" href="/blog/'+encodeURIComponent(p.slug)+'"><img src="'+escapeHTML(sized(p.images[0]))+'" alt="" loading="lazy"><div><b>'+escapeHTML(p.title)+'</b><span>'+escapeHTML(t)+'</span></div></a>';
+      return '<a class="card" href="/blog/'+encodeURIComponent(p.slug)+'"><img src="'+escapeHTML(sized(p.images[0]))+'" alt="'+escapeHTML(p.title)+'" loading="lazy"><div><b>'+escapeHTML(p.title)+'</b><span>'+escapeHTML(t)+'</span></div></a>';
     }).join('');
     document.getElementById('more').hidden=false;
   }
@@ -291,7 +291,7 @@ function renderDeal(post, coupons){
   if(!products.length){slot.innerHTML='';return;}
   var p=products[0], offer=p.offers.find(function(o){return o.code})||p.offers[0];
   var disc=offer.discount||'Deal';
-  var logo=p.logo?'<img class="deal-logo" src="'+escapeHTML(p.logo)+'" alt="" onerror="this.remove()">':'';
+  var logo=p.logo?'<img class="deal-logo" src="'+escapeHTML(p.logo)+'" alt="'+escapeHTML(p.brand)+' logo" onerror="this.remove()">':'';
   slot.innerHTML='<div class="deal">'+logo
     +'<span class="deal-disc">'+escapeHTML(disc.charAt(0)+disc.slice(1).toLowerCase())+'<small>'+(offer.code?'with code':'deal')+'</small></span>'
     +'<p><b>'+escapeHTML(p.title)+'</b>'+(offer.code?'Use code <code>'+escapeHTML(offer.code)+'</code> at checkout.':'No code needed.')+'</p>'

@@ -169,7 +169,7 @@ function renderSide(){
   var post=POSTS.find(function(x){return normKey(x.title)===normKey(p.brand)});
   var html=(img?'<div class="panel p-image"><img src="'+escapeHTML(sized(img))+'" alt="'+escapeHTML(p.brand)+'"></div>':'')
     +reviewPanel(p)
-    +(post?'<a class="panel read-review" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0],400))+'" alt="">':'')+'<div><b>Read our review</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'');
+    +(post?'<a class="panel read-review" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0],400))+'" alt="'+escapeHTML(post.title)+'">':'')+'<div><b>Read our review</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'');
   document.getElementById('pSide').innerHTML=html;
   if(img)document.getElementById('ogImage').setAttribute('content',sized(img));
 }

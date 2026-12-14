@@ -206,7 +206,7 @@ function renderStatic(){
 
   var seen={}, logos=PRODUCTS.filter(function(p){if(!p.logo||seen[p.brand])return false;seen[p.brand]=1;return true});
   if(logos.length){
-    var html=logos.map(function(p){return '<a class="strip-item" href="'+productHref(p)+'" tabindex="-1"><img src="'+escapeHTML(p.logo)+'" alt="" loading="lazy" onerror="this.remove()">'+escapeHTML(p.brand)+'</a>'}).join('');
+    var html=logos.map(function(p){return '<a class="strip-item" href="'+productHref(p)+'" tabindex="-1"><img src="'+escapeHTML(p.logo)+'" alt="'+escapeHTML(p.brand)+' logo" loading="lazy" onerror="this.remove()">'+escapeHTML(p.brand)+'</a>'}).join('');
     document.getElementById('stripTrack').innerHTML=html;
     document.getElementById('stripTrack2').innerHTML=html;
     document.getElementById('strip').hidden=false;
@@ -229,7 +229,7 @@ function renderStores(){
     var all=PRODUCTS.filter(function(x){return x.brand===p.brand});
     var n=all.reduce(function(s,x){return s+x.offers.filter(function(o){return o.code}).length},0);
     var d=fmtDisc(discOf(p)), init=escapeHTML(p.brand.charAt(0));
-    var logo=p.logo?'<img src="'+escapeHTML(p.logo)+'" alt="" loading="lazy" onerror="this.outerHTML=\'<span class=&quot;fb&quot;>'+init+'</span>\'">':'<span class="fb">'+init+'</span>';
+    var logo=p.logo?'<img src="'+escapeHTML(p.logo)+'" alt="'+escapeHTML(p.brand)+' logo" loading="lazy" onerror="this.outerHTML=\'<span class=&quot;fb&quot;>'+init+'</span>\'">':'<span class="fb">'+init+'</span>';
     return '<a class="store" href="/site/'+encodeURIComponent(slugify(p.brand))+'">'+logo
       +'<span style="min-width:0"><span class="store-name">'+escapeHTML(p.brand)+'</span><span class="store-meta">'+(n?n+(n===1?' code':' codes'):'Deal')+'</span></span>'
       +'<span class="store-disc">'+escapeHTML(d.word?d.big:(d.pre==='up to'?'Up to ':d.pre==='from'?'From ':'')+d.big)+'</span></a>';

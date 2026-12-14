@@ -60,7 +60,7 @@
   <div class="s-layout">
     <section>
       <div class="section-head"><div><h2>Codes and deals</h2><p id="listCount"></p></div></div>
-      <div class="table"><div id="rows" aria-busy="true"></div></div>
+      <div class="table"><div id="rows" aria-busy="true"></div></div><div id="shopAbout"></div>
     </section>
     <aside class="s-side" id="sSide"></aside>
   </div>
@@ -70,6 +70,7 @@
 
 <script src="/assets/data.js?v=23"></script>
 <script src="/assets/defio.js?v=2"></script>
+<script src="/assets/shop-info.js?v=1"></script>
 <script>
 /* Lay slug tu /site/xxx (rewrite o vercel.json). Mo truc tiep site.html thi dung ?store=xxx */
 function currentSlug(){
@@ -104,6 +105,8 @@ loadCoupons(function(data){
   document.getElementById('sHero').innerHTML=logo+'<div><h1>'+escapeHTML(brand)+' coupons & promo codes</h1><p>Verified '+escapeHTML(brand)+' codes and deals, updated regularly.</p></div>';
   document.getElementById('listCount').textContent=products.length+(products.length===1?' offer':' offers');
   document.getElementById('rows').innerHTML=products.map(rowHTML).join('');
+  var info=(window.SHOP_INFO||{})[slug];
+  document.getElementById('shopAbout').innerHTML=info?'<div class="panel prose" style="margin-top:24px"><h2>About '+escapeHTML(brand)+'</h2><p>'+escapeHTML(info.a)+'</p><h2>Questions shoppers ask</h2>'+info.q.map(function(x){return '<h3>'+escapeHTML(x[0])+'</h3><p>'+escapeHTML(x[1])+'</p>'}).join('')+'</div>':'';
   renderSide();
 
   var url=location.origin+'/site/'+slug, title=brand+' Coupons & Promo Codes 2026 | Defio Coupon';
