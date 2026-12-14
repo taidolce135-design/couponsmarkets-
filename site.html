@@ -88,7 +88,7 @@ if(!prebuilt)document.getElementById('rows').innerHTML=skeletonRows(3);
 function renderSide(){
   if(!brand||(!POSTS.length&&document.querySelector('#sSide .panel')))return;
   var post=POSTS.find(function(x){return normKey(x.title)===normKey(brand)});
-  document.getElementById('sSide').innerHTML=post?'<a class="panel" href="/blog/'+encodeURIComponent(post.slug)+'" style="display:block">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0]))+'" alt="'+escapeHTML(brand)+'">':'')+'<div><b>Read our '+escapeHTML(brand)+' review</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'';
+  document.getElementById('sSide').innerHTML=post?'<a class="panel" href="/blog/'+encodeURIComponent(post.slug)+'" style="display:block">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0]))+'" alt="'+escapeHTML(brand)+'">':'')+'<div><b>Read our '+escapeHTML(brand)+(/\breview\b/i.test(postHeadline(post).title)?' review':' guide')+'</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'';
 }
 
 loadCoupons(function(data){

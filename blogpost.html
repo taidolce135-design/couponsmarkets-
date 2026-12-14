@@ -170,7 +170,7 @@ footer a:hover{color:#fff}
     <div class="skel" style="width:80%"></div>
   </article>
   <section class="more" id="more" hidden>
-    <h2>More reviews</h2>
+    <h2>More guides and reviews</h2>
     <div class="cards" id="moreCards"></div>
   </section>
 </main>
@@ -267,7 +267,7 @@ function renderPost(post, posts){
     '<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog">Blog</a><span>/</span>'+escapeHTML(post.title)+'</nav>'
     +'<h1>'+escapeHTML(d.title)+'</h1>'
     +(d.meta?'<p class="dek">'+escapeHTML(d.meta)+'</p>':'')
-    +'<div class="byline"><b>Defio Coupon</b><span>'+escapeHTML(post.title)+' review</span></div>'
+    +'<div class="byline"><b>Defio Coupon</b><span>'+escapeHTML(post.title)+(/\breview\b/i.test(d.title)?' review':' guide')+'</span></div>'
     +(post.images[0]?'<img class="hero-img" src="'+escapeHTML(sized(post.images[0]))+'" alt="'+escapeHTML(post.title)+'">':'')
     +'<div id="dealSlot">'+oldDeal+'</div>'
     +'<div class="body">'+bodyHTML(d.blocks, post.images)+'</div>'
@@ -301,7 +301,7 @@ function renderDeal(post, coupons){
 function renderNotFound(){
   if(!prebuilt)markNotFound();
   postEl.removeAttribute('aria-busy');
-  postEl.innerHTML='<div class="state"><h1 style="font-size:28px">Post not found</h1><p>This review may have moved. <a href="/blog" style="color:var(--violet);font-weight:600">Browse all reviews</a></p></div>';
+  postEl.innerHTML='<div class="state"><h1 style="font-size:28px">Post not found</h1><p>This review may have moved. <a href="/blog" style="color:var(--violet);font-weight:600">Browse all posts</a></p></div>';
 }
 
 /* opensheet co the cham 5-15s: hien ban luu san truoc, roi cap nhat */

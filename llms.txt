@@ -1,6 +1,6 @@
 # Defio Coupon
 
-> Defio Coupon lists promo codes and deals from independent brands, with a short review of many of them. Visitors open a store page, reveal the code and paste it at checkout on the store's own site. No sign-up is needed.
+> Defio Coupon lists promo codes and deals from independent brands, with a guide or review of each store. Visitors open a store page, reveal the code and paste it at checkout on the store's own site. No sign-up is needed.
 
 Defio Coupon may earn a commission when a code or link is used to buy something. Offers can change at any time, so confirm the discount at checkout.
 
@@ -8,7 +8,7 @@ Defio Coupon may earn a commission when a code or link is used to buy something.
 
 - [Home](https://defiocoupon.com/): latest codes, search and the store A-Z list
 - [Home as Markdown](https://defiocoupon.com/index.md): every store and offer, updated from the live data
-- [Blog](https://defiocoupon.com/blog): store reviews and shopping guides
+- [Blog](https://defiocoupon.com/blog): shopping guides and store reviews
 - [About](https://defiocoupon.com/about)
 - [Contact](https://defiocoupon.com/contact): taiflows@defio.io
 - [Terms of use](https://defiocoupon.com/terms-of-use)
