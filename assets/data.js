@@ -215,7 +215,7 @@ const FALLBACK_PAGES = {
   "contact": {
     title: "Contact Us",
     metaDesc: "Get in touch with the Defio Coupon team.",
-    content: "## We'd Love to Hear From You\nFound a coupon that is not working, want to suggest a store, or have a question about Defio Coupon? Reach out anytime at taiflows@defio.io and we'll get back to you as soon as we can."
+    content: "## We'd Love to Hear From You\nFound a coupon that is not working, want to suggest a store, or have a question about Defio Coupon? Reach out anytime at taiflows@defio.io and we'll get back to you as soon as we can.\n\n## A Code Is Not Working\nTell us the store name, the code you tried and the message you saw at checkout. Before you write, check that your cart meets the minimum spend, that the items are not excluded and that the code has not already been used on your account.\n\n## Suggest or Update a Store\nSend the store name and its website. If you represent the store, include the offer, any conditions and the date it ends so that we can list it correctly. You can also ask us to correct or remove a listing.\n\n## Help With an Order\nWe do not sell products or take payments, so we cannot see your order. For delivery, returns, refunds or warranty questions, please contact the store directly using the details on its website."
   }
 };
 
@@ -270,6 +270,11 @@ function renderReviewMarkdown(raw){
   return html;
 }
 
+/* Dia chi khong ton tai: bao Google khong lap chi muc */
+function markNotFound(){
+  const m=document.querySelector('meta[name="robots"]'); if(m)m.setAttribute('content','noindex');
+}
+
 function slugify(s){
   return (s||"").toString().trim().toLowerCase()
     .replace(/[^a-z0-9]+/g,'-')
@@ -298,9 +303,10 @@ function fetchData(){
   }
   return Promise.all([
     fetch(SHEET_COUPONS_URL).then(function(r){return r.json()}),
-    SHEET_BRANDS_URL ? fetch(SHEET_BRANDS_URL).then(function(r){return r.json()}) : Promise.resolve([])
+    SHEET_BRANDS_URL ? fetch(SHEET_BRANDS_URL).then(function(r){return r.json()}).catch(function(){return []}) : Promise.resolve([])
   ]).then(function(res){
-    const rowsC=res[0]||[], rowsB=res[1]||[];
+    if(!Array.isArray(res[0])) throw new Error('coupon data unavailable');
+    const rowsC=res[0], rowsB=Array.isArray(res[1])?res[1]:[];
     const coupons = rowsC.map(function(r){
       return {
         brand:(r[COL.brand]||"").trim(),

@@ -101,9 +101,9 @@ function blogImageMap(posts){
 }
 function productImage(p,imgMap){return p.image||(imgMap&&imgMap[normKey(p.brand)])||''}
 
-function dealCardHTML(p,img,first){
+function dealCardHTML(p,img,first,hide){
   var d=fmtDisc(discOf(p)), code=codeOf(p);
-  return '<a class="dcard" href="'+productHref(p)+'">'
+  return '<a class="dcard" href="'+productHref(p)+'"'+(hide?' hidden':'')+'>'
     +'<div class="dcard-img"><img src="'+escapeHTML(sized(img,800))+'" alt="'+escapeHTML(p.brand)+'"'+(first?' fetchpriority="high"':' loading="lazy"')+'><span class="dcard-badge">'+(d.word?escapeHTML(d.big):(d.pre?escapeHTML(d.pre)+' ':'')+'<b>'+escapeHTML(d.big)+'</b>'+(d.post?' '+escapeHTML(d.post):''))+'</span></div>'
     +'<div class="dcard-body"><div class="dcard-brand">'+(p.logo?'<img src="'+escapeHTML(p.logo)+'" alt="'+escapeHTML(p.brand)+' logo" loading="lazy" onerror="this.remove()">':'')+'<strong>'+escapeHTML(p.brand)+'</strong>'+(code?'<span class="ok">'+CHECK+'Verified</span>':'')+'</div>'
     +'<h3>'+escapeHTML(p.title)+'</h3>'
@@ -134,7 +134,7 @@ function loadCoupons(cb, onErr){
   var c=cacheGet('defio_data_v1'), had=false;
   if(c&&c.coupons&&c.coupons.length){had=true;cb(c,true);}
   fetchData().then(function(d){
-    if(!d.coupons.length&&had)return;
+    if(!d.coupons.length){if(!had&&onErr)onErr();return;}
     cacheSet('defio_data_v1',d); cb(d,false);
   }).catch(function(e){console.error(e); if(!had&&onErr)onErr(e);});
 }
