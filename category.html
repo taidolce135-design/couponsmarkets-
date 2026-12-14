@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/defio.css?v=2">
+<link rel="stylesheet" href="/assets/defio.min.css?v=4">
 <style>
 .cat-title{display:flex;align-items:center;gap:14px}
 .cat-title .ic{width:52px;height:52px;border-radius:14px;background:rgba(255,255,255,.1);display:grid;place-items:center;flex-shrink:0}
@@ -61,14 +61,30 @@
     </div>
     <button class="more" id="more" hidden>Show more codes</button>
   </section>
+  <div id="catAbout"></div>
 </main>
 
 <footer class="site-foot" id="siteFooter"></footer>
 
-<script src="/assets/data.js?v=23"></script>
-<script src="/assets/defio.js?v=2"></script>
+<script src="/assets/data.min.js?v=24"></script>
+<script src="/assets/defio.min.js?v=4"></script>
 <script>
 var STEP=20, shown=STEP, LIST=[];
+/* Huong dan ngan cho tung danh muc. Khong ghi ma hay muc giam. */
+var CATEGORY_INFO={
+'arts-entertainment':['Choosing games and puzzles','This category covers tabletop games and puzzles, such as American mahjong sets and illustrated jigsaws. For a puzzle, look at the piece count and the finished size, so that it suits both the player and your table. For a mahjong set, check which accessories are included, because racks, pushers and mats are often sold separately.','If you are buying a gift, compare the delivery estimate with the date you need it, and keep the packaging until the box has been opened and checked for missing pieces.'],
+'business':['Choosing business tools and services','Here you will find software for calls, leads, documents and security, along with custom printed products and online courses. Start with the problem you want to solve, then check whether the plan on offer includes the feature you need, since entry plans often leave some out.','For anything with a trial, note the date it ends, whether a card is needed and how to cancel. For printed orders, ask about minimum quantities, proofs and production time before you pay.'],
+'clothing-accessories':['Getting the right fit','Sizes differ from one brand to the next, so measure yourself and use the size chart on the product page instead of relying on your usual size. Read recent customer comments about fit, and check whether shipping for a return or an exchange is free.','Heated clothing needs a battery, so check whether one is included. For sunglasses, look for the stated UV protection and the frame width. Underwear and sale items may have stricter return rules than other products.'],
+'food-gifts':['Buying food and personalised gifts','This category brings together flavoured sauces and custom photo gifts. With food, read the ingredient list and allergen information on the product page, and check the storage advice and the order value needed for free shipping.','Personalised items are made for you, so they usually cannot be returned for a change of mind. Upload the largest photo you have, check the crop in the preview, and allow extra time for production as well as delivery when the gift is for a fixed date.'],
+'health-beauty':['Buying health and beauty products','The stores here sell hair, skincare, shaving, fragrance, masks, period care and wellness products. Read the full ingredient list if you have allergies or sensitive skin, and test a small amount first. Opened cosmetics and worn hair pieces often cannot be returned.','Supplements and massage devices are not a substitute for medical care. Ask a doctor or pharmacist first if you are pregnant, take medicine or have a health condition.'],
+'home-garden':['Before you order for the home','Large products such as gazebos, dehumidifiers and air conditioners need planning. Measure the space, check the power supply and confirm the capacity the maker recommends for your room size. Some items need professional installation or a local permit.','Ask how heavy goods are delivered and who pays to send them back, because return freight can be expensive. For cordless tools, confirm which battery system fits before you buy.'],
+'life-family':['Buying for children and hobbies','This category includes children\'s bikes and reusable slabs for trading cards. For a bike, choose by the child\'s height and inside leg measurement as well as age, and check how much assembly is needed. Tighten the bolts and test the brakes before the first ride.','For card slabs, compare the inside dimensions with your card and its sleeve, since thicker cards need a deeper slab. Check how it closes and whether it can be opened again without damage.'],
+'sports-fitness':['Choosing sports gear','Stores here cover golf clothing, table tennis robots and electric bikes. Think about how often you will use the equipment and where you will keep it. Golf clothing sizes vary by brand, so check the chart before you order.','For a training robot, compare the spin options, ball capacity and table mounting. For an e-bike, check the motor and speed rules where you live, the weight, and who can service it locally. Keep the box until you are sure that you will not return it.'],
+'tech-electronics':['Checks before buying electronics','Confirm compatibility first. That could mean the connector on a watch band, the switch type on a keyboard, the wheelbase a racing part fits or the filament size your 3D printer takes. Then check the plug type and voltage if the store ships from another country.','Look for the warranty length and where a faulty item has to be sent. Advertised figures such as brightness or battery life are usually measured under ideal conditions, so read independent reviews as well.'],
+'travel':['Getting ready for a trip','This category covers travel eSIM plans and carry-on bags. Before buying an eSIM, check that your phone supports eSIM and is not locked to a carrier. Compare the data allowance, the number of days and whether the plan starts at purchase or on arrival, and install it while you still have Wi-Fi.','For a cabin bag, compare the outside dimensions, including wheels and handles, with your airline\'s limit. Low-cost airlines often allow a smaller size, and a full bag can measure more than the listing says.'],
+'ai-saas':['Trying software before you pay','The tools listed here cover email marketing, video generation, PDF editing, lead tracking, patient communication and security scanning. Use the free plan or trial with a real task from your own work, not only the sample project, to see whether it saves time.','Check what happens when the trial ends, how the price changes as your contacts, users or credits grow, and whether you can export your data if you leave. Annual billing usually costs less per month but commits you for longer.'],
+'other':['About this category','Offers that do not fit neatly into our other categories are listed here. At the moment that includes online learning. Before starting a course, read the syllabus, the estimated study hours and the level, and check whether the certificate costs extra.','If you need the qualification for a job or a licence, ask the employer or authority whether they accept it first. You can also browse the categories above or use the A to Z store list on the homepage to find a particular brand.']
+};
 function currentCategorySlug(){
   var parts=location.pathname.split('/').filter(Boolean);
   var i=parts.indexOf('category');
@@ -77,7 +93,9 @@ function currentCategorySlug(){
   return p.has('slug') ? p.get('slug').toLowerCase() : '';
 }
 var slug=currentCategorySlug(), cat=CATEGORIES.find(function(c){return c.slug===slug});
-document.getElementById('rows').innerHTML=skeletonRows(5);
+/* prebuilt: ma da co san trong HTML, tai du lieu loi thi giu nguyen */
+var prebuilt=!!document.querySelector('#rows .row');
+if(!prebuilt)document.getElementById('rows').innerHTML=skeletonRows(5);
 document.getElementById('catChips').innerHTML=CATEGORIES.map(function(c){return '<a href="/category/'+c.slug+'"'+(c.slug===slug?' aria-current="page"':'')+'>'+icon(c.slug)+escapeHTML(c.en)+'</a>'}).join('');
 
 function render(){
@@ -85,9 +103,10 @@ function render(){
   document.getElementById('rows').innerHTML=LIST.length?LIST.slice(0,shown).map(rowHTML).join(''):'<div class="state">No offers in this category yet. <a href="/">Browse all codes</a></div>';
   document.getElementById('more').hidden=LIST.length<=shown;
 }
-document.getElementById('more').addEventListener('click',function(){shown+=STEP;render()});
+document.getElementById('more').addEventListener('click',function(){if(LIST.length){shown+=STEP;render()}});
 
 if(!cat){
+  markNotFound();
   document.getElementById('crumbCat').textContent='Not found';
   document.getElementById('catTitle').textContent='Category not found';
   document.getElementById('catSub').textContent='This category does not exist.';
@@ -105,6 +124,8 @@ if(!cat){
   document.getElementById('catTitle').textContent=cat.en+' coupons & promo codes';
   document.getElementById('catSub').textContent='Verified '+cat.en.toLowerCase()+' codes and deals, updated regularly.';
   document.getElementById('listTitle').textContent=cat.en;
+  var about=CATEGORY_INFO[slug];
+  if(about)document.getElementById('catAbout').innerHTML='<div class="panel prose"><h2>'+escapeHTML(about[0])+'</h2>'+about.slice(1).map(function(x){return '<p>'+escapeHTML(x)+'</p>'}).join('')+'</div>';
 
   loadCoupons(function(data){
     LIST=groupToProducts(data.coupons).filter(function(p){return p.categories.indexOf(slug)!==-1}).reverse();
@@ -112,7 +133,7 @@ if(!cat){
     render();
     if(LIST.length)injectJsonLd({"@context":"https://schema.org","@type":"CollectionPage","name":title,"url":url,
       "mainEntity":{"@type":"ItemList","itemListElement":LIST.map(function(p,i){return {"@type":"ListItem","position":i+1,"name":p.title,"url":location.origin+'/coupons/'+p.slug}})}},'category-jsonld');
-  },function(){document.getElementById('rows').innerHTML='<div class="state">Codes could not load. Refresh the page to try again.</div>';});
+  },function(){if(!prebuilt)document.getElementById('rows').innerHTML='<div class="state">Codes could not load. Refresh the page to try again.</div>';});
 }
 </script>
 </body>
