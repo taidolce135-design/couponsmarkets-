@@ -189,8 +189,11 @@ function renderProduct(p){
   renderSide();
 
   var url=location.origin+'/coupons/'+p.slug;
-  var title=p.title+' - '+p.brand+' Coupon Code 2026 | Defio Coupon';
-  var metaDesc=p.title+' at '+p.brand+'. Verified coupon codes and deals, updated regularly. Click to reveal and copy.';
+  var hasCode=p.offers.some(function(o){return o.code});
+  var title=p.brand+(hasCode?' Discount Code & Coupons 2026':' Deals & Discounts 2026')+' | Defio Coupon';
+  var metaDesc=p.brand+(hasCode?' discount code & promo code 2026: ':' deals 2026: ')+p.title.replace(/[.!]+$/,'')+'.';
+  var tail=hasCode?' Reveal, copy and use at checkout.':' Open the deal on Defio Coupon.';
+  if((metaDesc+tail).length<=158)metaDesc+=tail; else if(metaDesc.length>158)metaDesc=metaDesc.slice(0,155).replace(/\s+\S*$/,'')+'…';
   document.getElementById('metaTitle').textContent=title;
   document.getElementById('metaDesc').setAttribute('content',metaDesc);
   document.getElementById('metaCanonical').setAttribute('href',url);
