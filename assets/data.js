@@ -386,7 +386,7 @@ function blogCardHTML(post, t){
 function blogGalleryHTML(images){
   if(!images.length) return '';
   return '<div class="blog-gallery">'+images.map(function(img){
-    return '<img src="'+escapeHTML(img)+'" alt="" loading="lazy">';
+    return '<img src="'+escapeHTML(img)+'" alt="Product photo" loading="lazy">';
   }).join('')+'</div>';
 }
 

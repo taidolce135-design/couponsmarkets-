@@ -77,7 +77,7 @@ function sized(u,w){
 }
 function logoHTML(p,cls,fb){
   var init=escapeHTML(p.brand.charAt(0));
-  return p.logo?'<img class="'+cls+'" src="'+escapeHTML(p.logo)+'" alt="" loading="lazy" onerror="this.outerHTML=\'<span class=&quot;'+cls+' '+fb+'&quot;>'+init+'</span>\'">':'<span class="'+cls+' '+fb+'">'+init+'</span>';
+  return p.logo?'<img class="'+cls+'" src="'+escapeHTML(p.logo)+'" alt="'+escapeHTML(p.brand)+' logo" loading="lazy" onerror="this.outerHTML=\'<span class=&quot;'+cls+' '+fb+'&quot;>'+init+'</span>\'">':'<span class="'+cls+' '+fb+'">'+init+'</span>';
 }
 
 /* Dong coupon dang bang (trang chu, danh muc, trang shop) */
@@ -105,7 +105,7 @@ function dealCardHTML(p,img){
   var d=fmtDisc(discOf(p)), code=codeOf(p);
   return '<a class="dcard" href="'+productHref(p)+'">'
     +'<div class="dcard-img"><img src="'+escapeHTML(sized(img,800))+'" alt="'+escapeHTML(p.brand)+'" loading="lazy"><span class="dcard-badge">'+(d.word?escapeHTML(d.big):(d.pre?escapeHTML(d.pre)+' ':'')+'<b>'+escapeHTML(d.big)+'</b>'+(d.post?' '+escapeHTML(d.post):''))+'</span></div>'
-    +'<div class="dcard-body"><div class="dcard-brand">'+(p.logo?'<img src="'+escapeHTML(p.logo)+'" alt="" loading="lazy" onerror="this.remove()">':'')+'<strong>'+escapeHTML(p.brand)+'</strong>'+(code?'<span class="ok">'+CHECK+'Verified</span>':'')+'</div>'
+    +'<div class="dcard-body"><div class="dcard-brand">'+(p.logo?'<img src="'+escapeHTML(p.logo)+'" alt="'+escapeHTML(p.brand)+' logo" loading="lazy" onerror="this.remove()">':'')+'<strong>'+escapeHTML(p.brand)+'</strong>'+(code?'<span class="ok">'+CHECK+'Verified</span>':'')+'</div>'
     +'<h3>'+escapeHTML(p.title)+'</h3>'
     +'<div class="dcard-foot">'+(code?'<span class="code">'+escapeHTML(mask(code))+'</span><span class="go">Get code</span>':'<span>No code needed</span><span class="go">See deal</span>')+'</div></div></a>';
 }
@@ -121,7 +121,7 @@ function postHeadline(post){
 function postCardHTML(post){
   var h=postHeadline(post);
   return '<a class="pcard" href="/blog/'+encodeURIComponent(post.slug)+'">'
-    +(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0],800))+'" alt="" loading="lazy">':'')
+    +(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0],800))+'" alt="'+escapeHTML(post.title)+'" loading="lazy">':'')
     +'<div><b>'+escapeHTML(post.title)+'</b><span>'+escapeHTML(h.title)+'</span>'+(h.desc?'<p>'+escapeHTML(h.desc)+'</p>':'')+'</div></a>';
 }
 
