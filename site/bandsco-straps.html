@@ -61,7 +61,7 @@
       <div class="section-head"><div><h2>Codes and deals</h2><p id="listCount">1 offer</p></div></div>
       <div class="table"><div id="rows"><a class="row" href="/coupons/bandsco-straps"><div class="cell-store"><img class="logo" src="https://cdn.shopify.com/s/files/1/0867/8309/9177/files/H1197383532294770b2f08f82105779a0D_c0b2dc5d-7588-4202-9bef-254bd4ec4894.webp?v=1780683587" alt="BandsCo Straps logo" loading="lazy" onerror="this.outerHTML='&lt;span class=&quot;logo fallback&quot;&gt;B&lt;/span&gt;'"><div style="min-width:0"><div class="meta"><strong>BandsCo Straps</strong></div><h3>Save Up to 30% Off Apple Watch, Garmin &amp; Samsung Bands</h3></div></div><div class="disc"><span class="small">up to</span><span class="big">30%</span><span class="small">off</span></div><span class="cta deal"><span class="go">See deal<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></span></span></a></div></div><div id="shopAbout"><div class="panel prose" style="margin-top:24px"><h2>About BandsCo Straps</h2><p>BandsCo Straps sells replacement watch bands in leather, nylon, silicone, rubber and metal, including Apple Watch and Garmin QuickFit bands and straps sized by lug width.</p><h2>Questions shoppers ask</h2><h3>How do I know a band will fit?</h3><p>Apple Watch bands are grouped by case size. For other watches, check the connector type and measure the gap between the lugs in millimetres.</p><h3>Which material for sport?</h3><p>Silicone and nylon cope with sweat better than leather.</p></div></div>
     </section>
-    <aside class="s-side" id="sSide"><a class="panel" href="/blog/bandsco-straps" style="display:block"><img src="https://cdn.shopify.com/s/files/1/0867/8309/9177/files/H1197383532294770b2f08f82105779a0D_c0b2dc5d-7588-4202-9bef-254bd4ec4894.webp?v=1780683587&amp;width=1200" alt="BandsCo Straps"><div><b>Read our BandsCo Straps review</b><span>BandsCo Straps Review 2026: Sizing, Materials and Prices</span></div></a></aside>
+    <aside class="s-side" id="sSide"><a class="panel" href="/blog/bandsco-straps" style="display:block"><img src="https://cdn.shopify.com/s/files/1/0867/8309/9177/files/H1197383532294770b2f08f82105779a0D_c0b2dc5d-7588-4202-9bef-254bd4ec4894.webp?v=1780683587&amp;width=1200" alt="BandsCo Straps"><div><b>Read our BandsCo Straps guide</b><span>BandsCo Straps Guide 2026: Sizing, Materials and Prices</span></div></a></aside>
   </div>
 </main>
 
@@ -87,7 +87,7 @@ if(!prebuilt)document.getElementById('rows').innerHTML=skeletonRows(3);
 function renderSide(){
   if(!brand||(!POSTS.length&&document.querySelector('#sSide .panel')))return;
   var post=POSTS.find(function(x){return normKey(x.title)===normKey(brand)});
-  document.getElementById('sSide').innerHTML=post?'<a class="panel" href="/blog/'+encodeURIComponent(post.slug)+'" style="display:block">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0]))+'" alt="'+escapeHTML(brand)+'">':'')+'<div><b>Read our '+escapeHTML(brand)+' review</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'';
+  document.getElementById('sSide').innerHTML=post?'<a class="panel" href="/blog/'+encodeURIComponent(post.slug)+'" style="display:block">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0]))+'" alt="'+escapeHTML(brand)+'">':'')+'<div><b>Read our '+escapeHTML(brand)+(/\breview\b/i.test(postHeadline(post).title)?' review':' guide')+'</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'';
 }
 
 loadCoupons(function(data){
