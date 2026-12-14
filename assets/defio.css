@@ -73,7 +73,7 @@ svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stro
 .logo.fallback{display:grid;place-items:center;font-weight:700;font-size:18px;color:var(--violet);background:var(--violet-soft);border-color:transparent}
 .meta{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-soft);flex-wrap:wrap}
 .meta strong{color:var(--ink);font-weight:600}
-.ok{display:inline-flex;align-items:center;gap:3px;color:var(--mint);font-weight:500}
+.ok{display:inline-flex;align-items:center;gap:3px;color:#0B7A5E;font-weight:500}
 .ok svg.i{width:14px;height:14px;stroke-width:2.2}
 .excl{display:inline-flex;align-items:center;gap:4px;background:var(--violet-soft);color:var(--violet-deep);font-weight:600;font-size:12px;border-radius:6px;padding:1px 7px}
 .excl svg.i{width:12px;height:12px}
@@ -158,7 +158,7 @@ svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stro
 footer.site-foot{margin-top:80px;background:var(--night);color:rgba(255,255,255,.62);padding:52px 0 30px;font-size:14px}
 .foot{display:grid;grid-template-columns:1.3fr 2fr 1fr;gap:40px}
 footer.site-foot .brand{color:#fff;margin-bottom:14px}
-footer.site-foot h4{font:600 14px var(--sans);color:#fff;margin:0 0 12px}
+footer.site-foot h3,footer.site-foot h4{font:600 14px var(--sans);color:#fff;margin:0 0 12px}
 .foot-cats{display:grid;grid-template-columns:1fr 1fr;gap:6px 20px}
 .foot-links{display:flex;flex-direction:column;gap:6px}
 footer.site-foot a:hover{color:#fff}
