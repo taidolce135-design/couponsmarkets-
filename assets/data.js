@@ -283,6 +283,9 @@ function showToast(msg){
   clearTimeout(window._t);window._t=setTimeout(function(){toast.classList.remove('show')},1800);
 }
 
+/* Logo tu cdn.brandfetch.io cam dan thang: dung ban luu tren web. Doi logo trong Sheet thi dong nay tu het tac dung. */
+function fixLogo(u){ return u.indexOf('cdn.brandfetch.io/heliumdeploy.io')!==-1 ? '/assets/img/shop-helium-deploy-logo.png' : u; }
+
 function fetchData(){
   if(!SHEET_COUPONS_URL){
     return Promise.resolve({
@@ -301,7 +304,7 @@ function fetchData(){
     const coupons = rowsC.map(function(r){
       return {
         brand:(r[COL.brand]||"").trim(),
-        logo:(r[COL.logo]||"").trim(),
+        logo:fixLogo((r[COL.logo]||"").trim()),
         productSlug:(r[COL.productSlug]||"").trim(),
         title:(r[COL.title]||"").trim(),
         desc:(r[COL.desc]||"").trim(),

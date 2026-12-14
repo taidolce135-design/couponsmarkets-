@@ -50,7 +50,7 @@ svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stro
 .band p{margin:0;color:rgba(255,255,255,.68);font-size:16px;max-width:60ch}
 .crumbs{font-size:13px;color:rgba(255,255,255,.6);margin-bottom:14px}
 .crumbs a:hover{color:#fff}
-.crumbs span{margin:0 6px;opacity:.5}
+.crumbs span{margin:0 6px}.crumbs span:not([id]){opacity:.5}
 
 /* ===== sections ===== */
 .section{margin-top:48px}
