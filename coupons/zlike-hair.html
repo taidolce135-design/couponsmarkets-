@@ -17,13 +17,13 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png?v=2">
 
 <!-- Cac the SEO duoi day duoc JS ghi de theo tung san pham sau khi tai du lieu -->
-<title id="metaTitle">Human Hair Lace Wigs — Up to $50 Off Your Order - Zlike Hair Coupon Code 2026 | Defio Coupon</title>
-<meta id="metaDesc" name="description" content="Human Hair Lace Wigs — Up to $50 Off Your Order at Zlike Hair. Verified coupon codes and deals, updated regularly. Click to reveal and copy.">
+<title id="metaTitle">Zlike Hair Discount Code &amp; Coupons 2026 | Defio Coupon</title>
+<meta id="metaDesc" name="description" content="Zlike Hair discount code &amp; promo code 2026: Human Hair Lace Wigs — Up to $50 Off Your Order. Reveal, copy and use at checkout.">
 <meta name="robots" content="index, follow">
 <link id="metaCanonical" rel="canonical" href="https://defiocoupon.com/coupons/zlike-hair">
 <meta property="og:type" content="website">
-<meta id="ogTitleTag" property="og:title" content="Human Hair Lace Wigs — Up to $50 Off Your Order - Zlike Hair Coupon Code 2026 | Defio Coupon">
-<meta id="ogDesc" property="og:description" content="Human Hair Lace Wigs — Up to $50 Off Your Order at Zlike Hair. Verified coupon codes and deals, updated regularly. Click to reveal and copy.">
+<meta id="ogTitleTag" property="og:title" content="Zlike Hair Discount Code &amp; Coupons 2026 | Defio Coupon">
+<meta id="ogDesc" property="og:description" content="Zlike Hair discount code &amp; promo code 2026: Human Hair Lace Wigs — Up to $50 Off Your Order. Reveal, copy and use at checkout.">
 <meta id="ogUrl" property="og:url" content="https://defiocoupon.com/coupons/zlike-hair">
 <meta id="ogImage" property="og:image" content="https://defiocoupon.com/assets/img/shop-zlike-hair-1.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -188,8 +188,11 @@ function renderProduct(p){
   renderSide();
 
   var url=location.origin+'/coupons/'+p.slug;
-  var title=p.title+' - '+p.brand+' Coupon Code 2026 | Defio Coupon';
-  var metaDesc=p.title+' at '+p.brand+'. Verified coupon codes and deals, updated regularly. Click to reveal and copy.';
+  var hasCode=p.offers.some(function(o){return o.code});
+  var title=p.brand+(hasCode?' Discount Code & Coupons 2026':' Deals & Discounts 2026')+' | Defio Coupon';
+  var metaDesc=p.brand+(hasCode?' discount code & promo code 2026: ':' deals 2026: ')+p.title.replace(/[.!]+$/,'')+'.';
+  var tail=hasCode?' Reveal, copy and use at checkout.':' Open the deal on Defio Coupon.';
+  if((metaDesc+tail).length<=158)metaDesc+=tail; else if(metaDesc.length>158)metaDesc=metaDesc.slice(0,155).replace(/\s+\S*$/,'')+'…';
   document.getElementById('metaTitle').textContent=title;
   document.getElementById('metaDesc').setAttribute('content',metaDesc);
   document.getElementById('metaCanonical').setAttribute('href',url);
