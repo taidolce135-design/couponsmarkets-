@@ -25,7 +25,7 @@
 <meta id="ogTitleTag" property="og:title" content="Alison Deals &amp; Discounts 2026 | Defio Coupon">
 <meta id="ogDesc" property="og:description" content="Alison deals 2026: Free Online Courses with Certificates and Diplomas. Open the deal on Defio Coupon.">
 <meta id="ogUrl" property="og:url" content="https://defiocoupon.com/coupons/alison">
-<meta id="ogImage" property="og:image" content="https://defiocoupon.com/assets/img/shop-alison-1.png">
+<meta id="ogImage" property="og:image" content="https://defiocoupon.com/assets/img/shop-alison-1.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13103A">
 
@@ -113,7 +113,7 @@
         <div id="offersList"><div class="panel offer-card"><div class="offer-disc"><span class="big is-word">Free courses</span></div><div style="min-width:0"><span class="offer-type">DEAL</span><h3>Free Online Courses with Certificates and Diplomas</h3><div class="note"><span>No code needed. The discount applies on the store site.</span></div></div><div class="offer-cta-group"><a class="offer-cta deal-link" href="https://www.awin1.com/awclick.php?mid=120101&amp;id=2944271" target="_blank" rel="nofollow noopener sponsored">Get deal<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div></div>
       </section>
     </div>
-    <aside id="pSide"><div class="panel p-image"><img src="https://defiocoupon.com/assets/img/shop-alison-1.png" alt="Alison"></div><div class="panel review"><h2>Alison at a glance</h2><p class="review-text">Alison Savings Intelligence</p><p class="review-text">Alison offers free online courses and diplomas across subjects such as IT, health, business, management and teaching.</p><p class="review-text">Top Savings Hacks</p><ul class="review-list"><li>🎓 Studying courses is free, so no code is needed</li><li>🧾 Check the price of a certificate before you rely on it</li><li>🔎 Read the course outline and duration before enrolling</li></ul></div><a class="panel read-review" href="/blog/alison"><img src="https://defiocoupon.com/assets/img/shop-alison-1.png" alt="Alison"><div><b>Read our review</b><span>Alison Review 2026: Free Online Courses and Diplomas</span></div></a></aside>
+    <aside id="pSide"><div class="panel p-image"><img src="https://defiocoupon.com/assets/img/shop-alison-1.jpg" alt="Alison"></div><div class="panel review"><h2>Alison at a glance</h2><p class="review-text">Alison Savings Intelligence</p><p class="review-text">Alison offers free online courses and diplomas across subjects such as IT, health, business, management and teaching.</p><p class="review-text">Top Savings Hacks</p><ul class="review-list"><li>🎓 Studying courses is free, so no code is needed</li><li>🧾 Check the price of a certificate before you rely on it</li><li>🔎 Read the course outline and duration before enrolling</li></ul></div><a class="panel read-review" href="/blog/alison"><img src="https://defiocoupon.com/assets/img/shop-alison-1.jpg" alt="Alison"><div><b>Read our review</b><span>Alison Review: Free Courses, Paid Certificates, Premium</span></div></a></aside>
   </div>
 </main>
 
@@ -168,7 +168,7 @@ function renderSide(){
   var post=POSTS.find(function(x){return normKey(x.title)===normKey(p.brand)});
   var html=(img?'<div class="panel p-image"><img src="'+escapeHTML(sized(img))+'" alt="'+escapeHTML(p.brand)+'"></div>':'')
     +reviewPanel(p)
-    +(post?'<a class="panel read-review" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0],400))+'" alt="'+escapeHTML(post.title)+'">':'')+'<div><b>Read our review</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'');
+    +(post?'<a class="panel read-review" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0],400))+'" alt="'+escapeHTML(post.title)+'">':'')+'<div><b>Read our '+(/\breview\b/i.test(postHeadline(post).title)?'review':'guide')+'</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'');
   document.getElementById('pSide').innerHTML=html;
   if(img)document.getElementById('ogImage').setAttribute('content',sized(img));
 }
