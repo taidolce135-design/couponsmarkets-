@@ -4,12 +4,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag("js", new Date());
   gtag("config", "G-S8TKFCCYL3");
+  /* Nap gtag.js sau: khi nguoi xem cham/cuon/go phim, hoac 3,5 giay sau khi trang tai xong. */
+  (function(){
+    if(location.hostname!=="defiocoupon.com")return;
+    var done=false;
+    function go(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3";document.head.appendChild(s);}
+    ["pointerdown","keydown","touchstart","scroll"].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});
+    addEventListener("load",function(){setTimeout(go,3500);});
+  })();
 </script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg?v=2">
@@ -29,9 +36,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13103A">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin="">
 <link rel="stylesheet" href="/assets/defio.min.css?v=4">
 <style>
 .p-hero{display:flex;align-items:center;gap:18px}
@@ -100,7 +105,7 @@
   <header class="wrap hd" id="siteHeader" data-active="codes"><a href="/" class="brand" aria-label="Defio Coupon home"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="dcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B7BFF"></stop><stop offset="1" stop-color="#5236E0"></stop></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#dcg)"></rect><path d="M33.5 12H48a4 4 0 0 1 4 4v14.5a4 4 0 0 1-1.2 2.8L33.3 50.8a4 4 0 0 1-5.6 0L13.2 36.3a4 4 0 0 1 0-5.6L30.7 13.2A4 4 0 0 1 33.5 12z" fill="#fff"></path><circle cx="42.5" cy="21.5" r="4.2" fill="#6246EA"></circle></svg>Defio<span class="brand-sub">Coupon</span></a><nav class="nav" aria-label="Main"><a href="/" aria-current="page">Codes</a><a href="/security">Security</a><a href="/blog">Blog</a><a href="/about">About</a></nav><form class="hd-search" action="/" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg><input type="search" name="q" value="" placeholder="Search stores and codes" aria-label="Search stores and codes"></form></header>
   <section class="wrap band">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/site/doorstepink" id="crumbBrand">DoorStepInk</a><span>/</span><span id="crumbTitle">10% Off First Order + Extra 5% When You Buy More</span></nav>
-    <div class="p-hero" id="pHero"><img class="plogo" src="https://doorstepink.com/cdn/shop/products/DSILogo2021_10babcb2-6f20-43c5-b077-a79475d5feaf_600x.png?v=1753394372" alt="DoorStepInk" onerror="this.outerHTML='&lt;span class=&quot;plogo fb&quot;&gt;D&lt;/span&gt;'"><div><h1>10% Off First Order + Extra 5% When You Buy More</h1><div class="meta"><a href="/site/doorstepink"><strong>DoorStepInk</strong></a> · 1 offer · <span class="ok">Verified</span></div></div></div>
+    <div class="p-hero" id="pHero"><img class="plogo" src="https://doorstepink.com/cdn/shop/products/DSILogo2021_10babcb2-6f20-43c5-b077-a79475d5feaf.png?v=1753394372&amp;width=200" alt="DoorStepInk" onerror="this.outerHTML='&lt;span class=&quot;plogo fb&quot;&gt;D&lt;/span&gt;'"><div><h1>10% Off First Order + Extra 5% When You Buy More</h1><div class="meta"><a href="/site/doorstepink"><strong>DoorStepInk</strong></a> · 1 offer · <span class="ok">Verified</span></div></div></div>
   </section>
 </div>
 
@@ -113,7 +118,7 @@
         <div id="offersList"><div class="panel offer-card"><div class="offer-disc"><span class="big">10%</span><span class="small">off</span></div><div style="min-width:0"><span class="offer-type">CODE</span><h3>10% Off First Order + Extra 5% When You Buy More</h3><div class="note"><span class="ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Verified</span><span>Copy the code, then paste it at checkout.</span></div></div><div class="offer-cta-group"><div class="code-preview"><span class="masked">•••••10</span><span class="full">First10</span></div><button type="button" class="offer-cta code-btn" data-code="First10">Get code</button><a class="offer-visit-link" href="https://doorstepink.com?sca_ref=8262363.Dn2dIZgIL1" target="_blank" rel="nofollow noopener sponsored">Visit store<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div></div>
       </section>
     </div>
-    <aside id="pSide"><div class="panel p-image"><img src="https://cdn.shopify.com/s/files/1/0438/7743/3507/files/609101.jpg?v=1789602432&amp;width=1200" alt="DoorStepInk"></div><div class="panel review"><h2>DoorStepInk at a glance</h2><div class="rating"><span class="stars" aria-hidden="true">★★★★★<span class="stars-fill" style="width:92%">★★★★★</span></span>4.6 / 5</div><p class="review-text">DoorStepInk Savings Intelligence</p><p class="review-text">DoorStepInk sells US-remanufactured ink and toner cartridges for HP, Canon, Epson, Lexmark, Dell and Brother printers, alongside genuine OEM stock. Remanufactured cartridges are original name-brand shells diverted from landfill, then cleaned, rebuilt, refilled and tested — the company claims savings up to 70% versus OEM. They run a free cartridge recycling program and a school fundraising scheme. Based in Chatsworth, California, with free shipping over $45 and 3-6 day delivery. We currently list 1 active code offering 10% off first orders.</p><p class="review-text">Top Savings Hacks</p><ul class="review-list"><li>🖨️ Buy More, Save More: Extra 5% stacks on larger orders</li><li>📦 Free Shipping Over $45: Two cartridges usually clears this</li><li>♻️ Free Recycling Program: Mail back used cartridges at no cost</li><li>👥 Referral Program: Earn rewards for referring others</li></ul></div><a class="panel read-review" href="/blog/doorstepink"><img src="https://cdn.shopify.com/s/files/1/0438/7743/3507/files/609101.jpg?v=1789602432&amp;width=1200" alt="DoorStepInk"><div><b>Read our review</b><span>DoorStepInk Review 2026: Cheaper Ink and Toner for Home and Office Printers</span></div></a></aside>
+    <aside id="pSide"><div class="panel p-image"><img src="https://cdn.shopify.com/s/files/1/0438/7743/3507/files/609101.jpg?v=1789602432&amp;width=540" srcset="https://cdn.shopify.com/s/files/1/0438/7743/3507/files/609101.jpg?v=1789602432&amp;width=360 360w, https://cdn.shopify.com/s/files/1/0438/7743/3507/files/609101.jpg?v=1789602432&amp;width=540 540w, https://cdn.shopify.com/s/files/1/0438/7743/3507/files/609101.jpg?v=1789602432&amp;width=720 720w, https://cdn.shopify.com/s/files/1/0438/7743/3507/files/609101.jpg?v=1789602432&amp;width=960 960w, https://cdn.shopify.com/s/files/1/0438/7743/3507/files/609101.jpg?v=1789602432&amp;width=1200 1200w" sizes="(max-width:640px) 92vw, 360px" alt="DoorStepInk"></div><div class="panel review"><h2>DoorStepInk at a glance</h2><div class="rating"><span class="stars" aria-hidden="true">★★★★★<span class="stars-fill" style="width:92%">★★★★★</span></span>4.6 / 5</div><p class="review-text">DoorStepInk Savings Intelligence</p><p class="review-text">DoorStepInk sells US-remanufactured ink and toner cartridges for HP, Canon, Epson, Lexmark, Dell and Brother printers, alongside genuine OEM stock. Remanufactured cartridges are original name-brand shells diverted from landfill, then cleaned, rebuilt, refilled and tested — the company claims savings up to 70% versus OEM. They run a free cartridge recycling program and a school fundraising scheme. Based in Chatsworth, California, with free shipping over $45 and 3-6 day delivery. We currently list 1 active code offering 10% off first orders.</p><p class="review-text">Top Savings Hacks</p><ul class="review-list"><li>🖨️ Buy More, Save More: Extra 5% stacks on larger orders</li><li>📦 Free Shipping Over $45: Two cartridges usually clears this</li><li>♻️ Free Recycling Program: Mail back used cartridges at no cost</li><li>👥 Referral Program: Earn rewards for referring others</li></ul></div><a class="panel read-review" href="/blog/doorstepink"><img src="https://cdn.shopify.com/s/files/1/0438/7743/3507/files/609101.jpg?v=1789602432&amp;width=540" srcset="https://cdn.shopify.com/s/files/1/0438/7743/3507/files/609101.jpg?v=1789602432&amp;width=360 360w, https://cdn.shopify.com/s/files/1/0438/7743/3507/files/609101.jpg?v=1789602432&amp;width=540 540w, https://cdn.shopify.com/s/files/1/0438/7743/3507/files/609101.jpg?v=1789602432&amp;width=720 720w, https://cdn.shopify.com/s/files/1/0438/7743/3507/files/609101.jpg?v=1789602432&amp;width=960 960w, https://cdn.shopify.com/s/files/1/0438/7743/3507/files/609101.jpg?v=1789602432&amp;width=1200 1200w" sizes="(max-width:640px) 92vw, 360px" alt="DoorStepInk"><div><b>Read our review</b><span>DoorStepInk Review 2026: Cheaper Ink and Toner for Home and Office Printers</span></div></a></aside>
   </div>
 </main>
 
@@ -166,9 +171,9 @@ function renderSide(){
   if(!current||(!POSTS.length&&document.querySelector('#pSide .panel')))return; /* cho du bai blog roi moi ve lai */
   var p=current, imgMap=blogImageMap(POSTS), img=productImage(p,imgMap);
   var post=POSTS.find(function(x){return normKey(x.title)===normKey(p.brand)});
-  var html=(img?'<div class="panel p-image"><img src="'+escapeHTML(sized(img))+'" alt="'+escapeHTML(p.brand)+'"></div>':'')
+  var html=(img?'<div class="panel p-image"><img'+imgAttrs(img,'panel')+' alt="'+escapeHTML(p.brand)+'"></div>':'')
     +reviewPanel(p)
-    +(post?'<a class="panel read-review" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0],400))+'" alt="'+escapeHTML(post.title)+'">':'')+'<div><b>Read our review</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'');
+    +(post?'<a class="panel read-review" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img'+imgAttrs(post.images[0],'panel')+' alt="'+escapeHTML(post.title)+'">':'')+'<div><b>Read our '+(/\breview\b/i.test(postHeadline(post).title)?'review':'guide')+'</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'');
   document.getElementById('pSide').innerHTML=html;
   if(img)document.getElementById('ogImage').setAttribute('content',sized(img));
 }

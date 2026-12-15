@@ -4,12 +4,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag("js", new Date());
   gtag("config", "G-S8TKFCCYL3");
+  /* Nap gtag.js sau: khi nguoi xem cham/cuon/go phim, hoac 3,5 giay sau khi trang tai xong. */
+  (function(){
+    if(location.hostname!=="defiocoupon.com")return;
+    var done=false;
+    function go(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3";document.head.appendChild(s);}
+    ["pointerdown","keydown","touchstart","scroll"].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});
+    addEventListener("load",function(){setTimeout(go,3500);});
+  })();
 </script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg?v=2">
@@ -29,9 +36,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13103A">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin="">
 <link rel="stylesheet" href="/assets/defio.min.css?v=4">
 <style>
 .p-hero{display:flex;align-items:center;gap:18px}
@@ -113,7 +118,7 @@
         <div id="offersList"><div class="panel offer-card"><div class="offer-disc"><span class="small">mystery box</span><span class="big">$79.99</span></div><div style="min-width:0"><span class="offer-type">DEAL</span><h3>Mystery Box: A NuPhy Keyboard Worth Up to $139.95 for $79.99</h3><div class="note"><span>No code needed. The discount applies on the store site.</span></div></div><div class="offer-cta-group"><a class="offer-cta deal-link" href="https://nuphy.com/?sca_ref=11346913.D1gNe9pfUr&amp;utm_source=affiliate&amp;utm_medium=kol&amp;utm_campaign=nuphy_affiliate" target="_blank" rel="nofollow noopener sponsored">Get deal<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div></div>
       </section>
     </div>
-    <aside id="pSide"><div class="panel p-image"><img src="https://cdn.shopify.com/s/files/1/0268/7297/1373/files/4.3_Air_v3_series.jpg?v=1775180788&amp;width=1200" alt="NuPhy"></div><div class="panel review"><h2>NuPhy at a glance</h2><div class="rating"><span class="stars" aria-hidden="true">★★★★★<span class="stars-fill" style="width:98.00000000000001%">★★★★★</span></span>4.9 / 5</div><p class="review-text">NuPhy Savings Intelligence</p><p class="review-text">NuPhy Studio makes premium wireless mechanical keyboards for Mac and Windows, best known for the low-profile Air series. The lineup runs from the Air75 V3 at $139.95 to Hall Effect gaming boards, plus custom keycap collaborations, switches and the NuPhy Console software. Free shipping applies to every order with no minimum. The Mystery Box is currently $79.99 and always contains one keyboard with a retail value equal to or greater than the price.</p><p class="review-text">Top Savings Hacks</p><ul class="review-list"><li>🎁 Try the Mystery Box: One keyboard worth up to $139.95 for $79.99 (final sale, cannot be combined with codes)</li><li>✉️ Sign Up for Emails: $5 off your first order over $59</li><li>🎓 Student Discount: Verify through Student Beans for an extra code</li><li>👥 Refer a Friend: Both sides get 10% off</li></ul></div><a class="panel read-review" href="/blog/nuphy"><img src="https://cdn.shopify.com/s/files/1/0268/7297/1373/files/4.3_Air_v3_series.jpg?v=1775180788&amp;width=1200" alt="NuPhy"><div><b>Read our review</b><span>NuPhy Keyboard Review 2026: Low-Profile Mechanical Keyboards for Work and Play</span></div></a></aside>
+    <aside id="pSide"><div class="panel p-image"><img src="https://cdn.shopify.com/s/files/1/0268/7297/1373/files/4.3_Air_v3_series.jpg?v=1775180788&amp;width=540" srcset="https://cdn.shopify.com/s/files/1/0268/7297/1373/files/4.3_Air_v3_series.jpg?v=1775180788&amp;width=360 360w, https://cdn.shopify.com/s/files/1/0268/7297/1373/files/4.3_Air_v3_series.jpg?v=1775180788&amp;width=540 540w, https://cdn.shopify.com/s/files/1/0268/7297/1373/files/4.3_Air_v3_series.jpg?v=1775180788&amp;width=720 720w, https://cdn.shopify.com/s/files/1/0268/7297/1373/files/4.3_Air_v3_series.jpg?v=1775180788&amp;width=960 960w, https://cdn.shopify.com/s/files/1/0268/7297/1373/files/4.3_Air_v3_series.jpg?v=1775180788&amp;width=1200 1200w" sizes="(max-width:640px) 92vw, 360px" alt="NuPhy"></div><div class="panel review"><h2>NuPhy at a glance</h2><div class="rating"><span class="stars" aria-hidden="true">★★★★★<span class="stars-fill" style="width:98.00000000000001%">★★★★★</span></span>4.9 / 5</div><p class="review-text">NuPhy Savings Intelligence</p><p class="review-text">NuPhy Studio makes premium wireless mechanical keyboards for Mac and Windows, best known for the low-profile Air series. The lineup runs from the Air75 V3 at $139.95 to Hall Effect gaming boards, plus custom keycap collaborations, switches and the NuPhy Console software. Free shipping applies to every order with no minimum. The Mystery Box is currently $79.99 and always contains one keyboard with a retail value equal to or greater than the price.</p><p class="review-text">Top Savings Hacks</p><ul class="review-list"><li>🎁 Try the Mystery Box: One keyboard worth up to $139.95 for $79.99 (final sale, cannot be combined with codes)</li><li>✉️ Sign Up for Emails: $5 off your first order over $59</li><li>🎓 Student Discount: Verify through Student Beans for an extra code</li><li>👥 Refer a Friend: Both sides get 10% off</li></ul></div><a class="panel read-review" href="/blog/nuphy"><img src="https://cdn.shopify.com/s/files/1/0268/7297/1373/files/4.3_Air_v3_series.jpg?v=1775180788&amp;width=540" srcset="https://cdn.shopify.com/s/files/1/0268/7297/1373/files/4.3_Air_v3_series.jpg?v=1775180788&amp;width=360 360w, https://cdn.shopify.com/s/files/1/0268/7297/1373/files/4.3_Air_v3_series.jpg?v=1775180788&amp;width=540 540w, https://cdn.shopify.com/s/files/1/0268/7297/1373/files/4.3_Air_v3_series.jpg?v=1775180788&amp;width=720 720w, https://cdn.shopify.com/s/files/1/0268/7297/1373/files/4.3_Air_v3_series.jpg?v=1775180788&amp;width=960 960w, https://cdn.shopify.com/s/files/1/0268/7297/1373/files/4.3_Air_v3_series.jpg?v=1775180788&amp;width=1200 1200w" sizes="(max-width:640px) 92vw, 360px" alt="NuPhy"><div><b>Read our review</b><span>NuPhy Keyboard Review 2026: Low-Profile Mechanical Keyboards for Work and Play</span></div></a></aside>
   </div>
 </main>
 
@@ -166,9 +171,9 @@ function renderSide(){
   if(!current||(!POSTS.length&&document.querySelector('#pSide .panel')))return; /* cho du bai blog roi moi ve lai */
   var p=current, imgMap=blogImageMap(POSTS), img=productImage(p,imgMap);
   var post=POSTS.find(function(x){return normKey(x.title)===normKey(p.brand)});
-  var html=(img?'<div class="panel p-image"><img src="'+escapeHTML(sized(img))+'" alt="'+escapeHTML(p.brand)+'"></div>':'')
+  var html=(img?'<div class="panel p-image"><img'+imgAttrs(img,'panel')+' alt="'+escapeHTML(p.brand)+'"></div>':'')
     +reviewPanel(p)
-    +(post?'<a class="panel read-review" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0],400))+'" alt="'+escapeHTML(post.title)+'">':'')+'<div><b>Read our review</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'');
+    +(post?'<a class="panel read-review" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img'+imgAttrs(post.images[0],'panel')+' alt="'+escapeHTML(post.title)+'">':'')+'<div><b>Read our '+(/\breview\b/i.test(postHeadline(post).title)?'review':'guide')+'</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'');
   document.getElementById('pSide').innerHTML=html;
   if(img)document.getElementById('ogImage').setAttribute('content',sized(img));
 }

@@ -4,12 +4,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag("js", new Date());
   gtag("config", "G-S8TKFCCYL3");
+  /* Nap gtag.js sau: khi nguoi xem cham/cuon/go phim, hoac 3,5 giay sau khi trang tai xong. */
+  (function(){
+    if(location.hostname!=="defiocoupon.com")return;
+    var done=false;
+    function go(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3";document.head.appendChild(s);}
+    ["pointerdown","keydown","touchstart","scroll"].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});
+    addEventListener("load",function(){setTimeout(go,3500);});
+  })();
 </script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg?v=2">
@@ -29,9 +36,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13103A">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin="">
 <link rel="stylesheet" href="/assets/defio.min.css?v=4">
 <style>
 .p-hero{display:flex;align-items:center;gap:18px}
@@ -113,7 +118,7 @@
         <div id="offersList"><div class="panel offer-card"><div class="offer-disc"><span class="big">10%</span><span class="small">off us store</span></div><div style="min-width:0"><span class="offer-type">CODE</span><h3>ENGWE E-Bikes — 10% Off Codes for US, EU and UK Stores</h3><div class="note"><span class="ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Verified</span><span>Copy the code, then paste it at checkout.</span></div></div><div class="offer-cta-group"><div class="code-preview"><span class="masked">•••••30</span><span class="full">RETURN30</span></div><button type="button" class="offer-cta code-btn" data-code="RETURN30">Get code</button><a class="offer-visit-link" href="https://www.awin1.com/awclick.php?mid=65774&amp;id=2944271" target="_blank" rel="nofollow noopener sponsored">Visit store<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div><div class="panel offer-card"><div class="offer-disc"><span class="big">10%</span><span class="small">off eu/uk stores</span></div><div style="min-width:0"><span class="offer-type">CODE</span><h3>ENGWE E-Bikes — 10% Off Codes for US, EU and UK Stores</h3><div class="note"><span class="ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Verified</span><span>Copy the code, then paste it at checkout.</span></div></div><div class="offer-cta-group"><div class="code-preview"><span class="masked">•••••ff</span><span class="full">influencer50off</span></div><button type="button" class="offer-cta code-btn" data-code="influencer50off">Get code</button><a class="offer-visit-link" href="https://www.awin1.com/awclick.php?mid=65774&amp;id=2944271" target="_blank" rel="nofollow noopener sponsored">Visit store<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div><div class="panel offer-card"><div class="offer-disc"><span class="big">$50</span><span class="small">off selected us models</span></div><div style="min-width:0"><span class="offer-type">CODE</span><h3>ENGWE E-Bikes — 10% Off Codes for US, EU and UK Stores</h3><div class="note"><span class="ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Verified</span><span>Copy the code, then paste it at checkout.</span></div></div><div class="offer-cta-group"><div class="code-preview"><span class="masked">•••••15</span><span class="full">RETURN15</span></div><button type="button" class="offer-cta code-btn" data-code="RETURN15">Get code</button><a class="offer-visit-link" href="https://www.awin1.com/awclick.php?mid=65774&amp;id=2944271" target="_blank" rel="nofollow noopener sponsored">Visit store<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div><div class="panel offer-card"><div class="offer-disc"><span class="big is-word">€50 off selected eu/uk models</span></div><div style="min-width:0"><span class="offer-type">CODE</span><h3>ENGWE E-Bikes — 10% Off Codes for US, EU and UK Stores</h3><div class="note"><span class="ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Verified</span><span>Copy the code, then paste it at checkout.</span></div></div><div class="offer-cta-group"><div class="code-preview"><span class="masked">•••••ff</span><span class="full">infuencer30off</span></div><button type="button" class="offer-cta code-btn" data-code="infuencer30off">Get code</button><a class="offer-visit-link" href="https://www.awin1.com/awclick.php?mid=65774&amp;id=2944271" target="_blank" rel="nofollow noopener sponsored">Visit store<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div></div>
       </section>
     </div>
-    <aside id="pSide"><div class="panel p-image"><img src="https://defiocoupon.com/assets/img/shop-engwe-1.jpg" alt="Engwe"></div><div class="panel review"><h2>Engwe at a glance</h2><p class="review-text">ENGWE Savings Intelligence</p><p class="review-text">ENGWE makes electric bikes, from folding models to full-suspension commuters, and runs separate stores for different regions.</p><p class="review-text">Top Savings Hacks</p><ul class="review-list"><li>🌍 Use the code that matches the store you buy from (US or EU/UK)</li><li>💶 On expensive bikes, a 10% code saves more than the fixed $50 or €50</li><li>🔋 Compare battery size and motor type before choosing on price alone</li></ul></div><a class="panel read-review" href="/blog/engwe"><img src="https://defiocoupon.com/assets/img/shop-engwe-1.jpg" alt="Engwe"><div><b>Read our review</b><span>ENGWE E-Bike Review 2026: Folding and City Electric Bikes</span></div></a></aside>
+    <aside id="pSide"><div class="panel p-image"><img src="https://defiocoupon.com/assets/img/card/shop-engwe-1.jpg" srcset="https://defiocoupon.com/assets/img/card/shop-engwe-1.jpg 480w, https://defiocoupon.com/assets/img/shop-engwe-1.jpg 900w" sizes="(max-width:640px) 92vw, 360px" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://defiocoupon.com/assets/img/shop-engwe-1.jpg'" alt="Engwe"></div><div class="panel review"><h2>Engwe at a glance</h2><p class="review-text">ENGWE Savings Intelligence</p><p class="review-text">ENGWE makes electric bikes, from folding models to full-suspension commuters, and runs separate stores for different regions.</p><p class="review-text">Top Savings Hacks</p><ul class="review-list"><li>🌍 Use the code that matches the store you buy from (US or EU/UK)</li><li>💶 On expensive bikes, a 10% code saves more than the fixed $50 or €50</li><li>🔋 Compare battery size and motor type before choosing on price alone</li></ul></div><a class="panel read-review" href="/blog/engwe"><img src="https://defiocoupon.com/assets/img/card/shop-engwe-1.jpg" srcset="https://defiocoupon.com/assets/img/card/shop-engwe-1.jpg 480w, https://defiocoupon.com/assets/img/shop-engwe-1.jpg 900w" sizes="(max-width:640px) 92vw, 360px" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://defiocoupon.com/assets/img/shop-engwe-1.jpg'" alt="Engwe"><div><b>Read our review</b><span>ENGWE E-Bike Review 2026: Folding and City Electric Bikes</span></div></a></aside>
   </div>
 </main>
 
@@ -166,9 +171,9 @@ function renderSide(){
   if(!current||(!POSTS.length&&document.querySelector('#pSide .panel')))return; /* cho du bai blog roi moi ve lai */
   var p=current, imgMap=blogImageMap(POSTS), img=productImage(p,imgMap);
   var post=POSTS.find(function(x){return normKey(x.title)===normKey(p.brand)});
-  var html=(img?'<div class="panel p-image"><img src="'+escapeHTML(sized(img))+'" alt="'+escapeHTML(p.brand)+'"></div>':'')
+  var html=(img?'<div class="panel p-image"><img'+imgAttrs(img,'panel')+' alt="'+escapeHTML(p.brand)+'"></div>':'')
     +reviewPanel(p)
-    +(post?'<a class="panel read-review" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0],400))+'" alt="'+escapeHTML(post.title)+'">':'')+'<div><b>Read our review</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'');
+    +(post?'<a class="panel read-review" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img'+imgAttrs(post.images[0],'panel')+' alt="'+escapeHTML(post.title)+'">':'')+'<div><b>Read our '+(/\breview\b/i.test(postHeadline(post).title)?'review':'guide')+'</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'');
   document.getElementById('pSide').innerHTML=html;
   if(img)document.getElementById('ogImage').setAttribute('content',sized(img));
 }

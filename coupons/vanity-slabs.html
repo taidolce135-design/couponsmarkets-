@@ -4,12 +4,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag("js", new Date());
   gtag("config", "G-S8TKFCCYL3");
+  /* Nap gtag.js sau: khi nguoi xem cham/cuon/go phim, hoac 3,5 giay sau khi trang tai xong. */
+  (function(){
+    if(location.hostname!=="defiocoupon.com")return;
+    var done=false;
+    function go(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3";document.head.appendChild(s);}
+    ["pointerdown","keydown","touchstart","scroll"].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});
+    addEventListener("load",function(){setTimeout(go,3500);});
+  })();
 </script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg?v=2">
@@ -29,9 +36,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13103A">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin="">
 <link rel="stylesheet" href="/assets/defio.min.css?v=4">
 <style>
 .p-hero{display:flex;align-items:center;gap:18px}
@@ -100,7 +105,7 @@
   <header class="wrap hd" id="siteHeader" data-active="codes"><a href="/" class="brand" aria-label="Defio Coupon home"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="dcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B7BFF"></stop><stop offset="1" stop-color="#5236E0"></stop></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#dcg)"></rect><path d="M33.5 12H48a4 4 0 0 1 4 4v14.5a4 4 0 0 1-1.2 2.8L33.3 50.8a4 4 0 0 1-5.6 0L13.2 36.3a4 4 0 0 1 0-5.6L30.7 13.2A4 4 0 0 1 33.5 12z" fill="#fff"></path><circle cx="42.5" cy="21.5" r="4.2" fill="#6246EA"></circle></svg>Defio<span class="brand-sub">Coupon</span></a><nav class="nav" aria-label="Main"><a href="/" aria-current="page">Codes</a><a href="/security">Security</a><a href="/blog">Blog</a><a href="/about">About</a></nav><form class="hd-search" action="/" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg><input type="search" name="q" value="" placeholder="Search stores and codes" aria-label="Search stores and codes"></form></header>
   <section class="wrap band">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/site/vanity-slabs" id="crumbBrand">Vanity Slabs</a><span>/</span><span id="crumbTitle">Save 10% Off Reusable Trading Card Slabs</span></nav>
-    <div class="p-hero" id="pHero"><img class="plogo" src="https://www.vanityslabs.com/cdn/shop/files/logo-footer_b16f8824-2537-4b0c-ade8-e2fb320c6977.png?v=1632013328" alt="Vanity Slabs" onerror="this.outerHTML='&lt;span class=&quot;plogo fb&quot;&gt;V&lt;/span&gt;'"><div><h1>Save 10% Off Reusable Trading Card Slabs</h1><div class="meta"><a href="/site/vanity-slabs"><strong>Vanity Slabs</strong></a> · 1 offer · <span class="ok">Verified</span></div></div></div>
+    <div class="p-hero" id="pHero"><img class="plogo" src="https://www.vanityslabs.com/cdn/shop/files/logo-footer_b16f8824-2537-4b0c-ade8-e2fb320c6977.png?v=1632013328&amp;width=200" alt="Vanity Slabs" onerror="this.outerHTML='&lt;span class=&quot;plogo fb&quot;&gt;V&lt;/span&gt;'"><div><h1>Save 10% Off Reusable Trading Card Slabs</h1><div class="meta"><a href="/site/vanity-slabs"><strong>Vanity Slabs</strong></a> · 1 offer · <span class="ok">Verified</span></div></div></div>
   </section>
 </div>
 
@@ -113,7 +118,7 @@
         <div id="offersList"><div class="panel offer-card"><div class="offer-disc"><span class="big">10%</span><span class="small">off</span></div><div style="min-width:0"><span class="offer-type">CODE</span><h3>Save 10% Off Reusable Trading Card Slabs</h3><div class="note"><span class="ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Verified</span><span class="excl"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" fill="currentColor" stroke="none"></path></svg>Defio exclusive</span><span>Copy the code, then paste it at checkout.</span></div></div><div class="offer-cta-group"><div class="code-preview"><span class="masked">•••IO</span><span class="full">DEFIO</span></div><button type="button" class="offer-cta code-btn" data-code="DEFIO">Get code</button><a class="offer-visit-link" href="https://www.vanityslabs.com/tran-vantai" target="_blank" rel="nofollow noopener sponsored">Visit store<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div></div>
       </section>
     </div>
-    <aside id="pSide"><div class="panel p-image"><img src="https://cdn.shopify.com/s/files/1/0555/5827/5271/files/IMG-1812.png?v=1789701212&amp;width=1200" alt="Vanity Slabs"></div><div class="panel review"><h2>Vanity Slabs at a glance</h2><div class="rating"><span class="stars" aria-hidden="true">★★★★★<span class="stars-fill" style="width:94%">★★★★★</span></span>4.7 / 5</div><p class="review-text">Vanity Slabs Savings Intelligence</p><p class="review-text">Vanity Slabs is a Florida-based maker of patent-pending reusable slabs that protect trading cards from dust, moisture and scratches without permanent encapsulation. They cover everything from 35pt standard cards up to 360pt wax packs, plus custom label design tools and mystery card packs. We currently list 1 active code offering 10% off.</p><p class="review-text">Top Savings Hacks</p><ul class="review-list"><li>🏷️ Shop Sale Items: Mystery packs often drop from $79.95 to around $40</li><li>📐 Buy Slab Bundles: Multi-packs cost less per slab than singles</li><li>🎨 Free Label Downloads: Grab free label designs instead of paying for custom</li><li>📬 Sign Up for Emails: Get notified before sale events end</li></ul></div><a class="panel read-review" href="/blog/vanity-slabs"><img src="https://cdn.shopify.com/s/files/1/0555/5827/5271/files/IMG-1812.png?v=1789701212&amp;width=1200" alt="Vanity Slabs"><div><b>Read our review</b><span>Vanity Slabs Review 2026: Reusable Card Slabs, Mystery Packs and Custom Collectibles</span></div></a></aside>
+    <aside id="pSide"><div class="panel p-image"><img src="https://cdn.shopify.com/s/files/1/0555/5827/5271/files/IMG-1812.png?v=1789701212&amp;width=540" srcset="https://cdn.shopify.com/s/files/1/0555/5827/5271/files/IMG-1812.png?v=1789701212&amp;width=360 360w, https://cdn.shopify.com/s/files/1/0555/5827/5271/files/IMG-1812.png?v=1789701212&amp;width=540 540w, https://cdn.shopify.com/s/files/1/0555/5827/5271/files/IMG-1812.png?v=1789701212&amp;width=720 720w, https://cdn.shopify.com/s/files/1/0555/5827/5271/files/IMG-1812.png?v=1789701212&amp;width=960 960w, https://cdn.shopify.com/s/files/1/0555/5827/5271/files/IMG-1812.png?v=1789701212&amp;width=1200 1200w" sizes="(max-width:640px) 92vw, 360px" alt="Vanity Slabs"></div><div class="panel review"><h2>Vanity Slabs at a glance</h2><div class="rating"><span class="stars" aria-hidden="true">★★★★★<span class="stars-fill" style="width:94%">★★★★★</span></span>4.7 / 5</div><p class="review-text">Vanity Slabs Savings Intelligence</p><p class="review-text">Vanity Slabs is a Florida-based maker of patent-pending reusable slabs that protect trading cards from dust, moisture and scratches without permanent encapsulation. They cover everything from 35pt standard cards up to 360pt wax packs, plus custom label design tools and mystery card packs. We currently list 1 active code offering 10% off.</p><p class="review-text">Top Savings Hacks</p><ul class="review-list"><li>🏷️ Shop Sale Items: Mystery packs often drop from $79.95 to around $40</li><li>📐 Buy Slab Bundles: Multi-packs cost less per slab than singles</li><li>🎨 Free Label Downloads: Grab free label designs instead of paying for custom</li><li>📬 Sign Up for Emails: Get notified before sale events end</li></ul></div><a class="panel read-review" href="/blog/vanity-slabs"><img src="https://cdn.shopify.com/s/files/1/0555/5827/5271/files/IMG-1812.png?v=1789701212&amp;width=540" srcset="https://cdn.shopify.com/s/files/1/0555/5827/5271/files/IMG-1812.png?v=1789701212&amp;width=360 360w, https://cdn.shopify.com/s/files/1/0555/5827/5271/files/IMG-1812.png?v=1789701212&amp;width=540 540w, https://cdn.shopify.com/s/files/1/0555/5827/5271/files/IMG-1812.png?v=1789701212&amp;width=720 720w, https://cdn.shopify.com/s/files/1/0555/5827/5271/files/IMG-1812.png?v=1789701212&amp;width=960 960w, https://cdn.shopify.com/s/files/1/0555/5827/5271/files/IMG-1812.png?v=1789701212&amp;width=1200 1200w" sizes="(max-width:640px) 92vw, 360px" alt="Vanity Slabs"><div><b>Read our review</b><span>Vanity Slabs Review 2026: Reusable Card Slabs, Mystery Packs and Custom Collectibles</span></div></a></aside>
   </div>
 </main>
 
@@ -166,9 +171,9 @@ function renderSide(){
   if(!current||(!POSTS.length&&document.querySelector('#pSide .panel')))return; /* cho du bai blog roi moi ve lai */
   var p=current, imgMap=blogImageMap(POSTS), img=productImage(p,imgMap);
   var post=POSTS.find(function(x){return normKey(x.title)===normKey(p.brand)});
-  var html=(img?'<div class="panel p-image"><img src="'+escapeHTML(sized(img))+'" alt="'+escapeHTML(p.brand)+'"></div>':'')
+  var html=(img?'<div class="panel p-image"><img'+imgAttrs(img,'panel')+' alt="'+escapeHTML(p.brand)+'"></div>':'')
     +reviewPanel(p)
-    +(post?'<a class="panel read-review" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0],400))+'" alt="'+escapeHTML(post.title)+'">':'')+'<div><b>Read our review</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'');
+    +(post?'<a class="panel read-review" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img'+imgAttrs(post.images[0],'panel')+' alt="'+escapeHTML(post.title)+'">':'')+'<div><b>Read our '+(/\breview\b/i.test(postHeadline(post).title)?'review':'guide')+'</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'');
   document.getElementById('pSide').innerHTML=html;
   if(img)document.getElementById('ogImage').setAttribute('content',sized(img));
 }

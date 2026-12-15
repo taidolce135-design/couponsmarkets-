@@ -4,12 +4,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag("js", new Date());
   gtag("config", "G-S8TKFCCYL3");
+  /* Nap gtag.js sau: khi nguoi xem cham/cuon/go phim, hoac 3,5 giay sau khi trang tai xong. */
+  (function(){
+    if(location.hostname!=="defiocoupon.com")return;
+    var done=false;
+    function go(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3";document.head.appendChild(s);}
+    ["pointerdown","keydown","touchstart","scroll"].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});
+    addEventListener("load",function(){setTimeout(go,3500);});
+  })();
 </script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg?v=2">
@@ -29,9 +36,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13103A">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin="">
 <link rel="stylesheet" href="/assets/defio.min.css?v=4">
 <style>
 .p-hero{display:flex;align-items:center;gap:18px}
@@ -113,7 +118,7 @@
         <div id="offersList"><div class="panel offer-card"><div class="offer-disc"><span class="small">from</span><span class="big">$3.99</span></div><div style="min-width:0"><span class="offer-type">DEAL</span><h3>Travel eSIM Plans From $3.99 — 190+ Countries</h3><div class="note"><span>No code needed. The discount applies on the store site.</span></div></div><div class="offer-cta-group"><a class="offer-cta deal-link" href="https://breezesim.com?sca_ref=10716330.wkrIg6EIwN&amp;utm_source=uppromote&amp;utm_medium=affiliate&amp;utm_campaign=linh-tran-van" target="_blank" rel="nofollow noopener sponsored">Get deal<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div></div>
       </section>
     </div>
-    <aside id="pSide"><div class="panel p-image"><img src="https://cdn.shopify.com/s/files/1/0760/1104/5158/files/Europe_8bb35ccbb7_1d83c489-71ca-408b-88de-8860f390dc73.jpg?v=1762525954&amp;width=1200" alt="Breeze eSIM"></div><div class="panel review"><h2>Breeze eSIM at a glance</h2><div class="rating"><span class="stars" aria-hidden="true">★★★★★<span class="stars-fill" style="width:86%">★★★★★</span></span>4.3 / 5</div><p class="review-text">Breeze eSIM Savings Intelligence</p><p class="review-text">Breeze is a UK-based travel eSIM provider covering 190+ countries with data-only plans from $3.99. Plans come as fixed-data or unlimited, every plan has a hard cap so there is no bill shock, and validity runs up to six months from purchase rather than activation — useful if you book ahead. Their Europe plan covers 34 countries on one install. Rated 4.3 on Trustpilot. Note that plans are data-only, with no voice calls or SMS.</p><p class="review-text">Top Savings Hacks</p><ul class="review-list"><li>🌍 Buy the Regional Plan: Europe covers 34 countries — cheaper than separate country plans</li><li>📅 Buy Early: Validity runs from purchase, so lock in a plan up to six months ahead</li><li>🔄 Top Up Instead of Rebuying: Your eSIM profile stays active for 12 months</li><li>📱 Check Compatibility First: Use their checker before buying — no refunds on wrong devices</li></ul></div><a class="panel read-review" href="/blog/breeze-esim"><img src="https://cdn.shopify.com/s/files/1/0760/1104/5158/files/Europe_8bb35ccbb7_1d83c489-71ca-408b-88de-8860f390dc73.jpg?v=1762525954&amp;width=1200" alt="Breeze eSIM"><div><b>Read our review</b><span>Breeze eSIM Review 2026: Cheap Travel Data in 190+ Countries Without Roaming Fees</span></div></a></aside>
+    <aside id="pSide"><div class="panel p-image"><img src="https://cdn.shopify.com/s/files/1/0760/1104/5158/files/Europe_8bb35ccbb7_1d83c489-71ca-408b-88de-8860f390dc73.jpg?v=1762525954&amp;width=540" srcset="https://cdn.shopify.com/s/files/1/0760/1104/5158/files/Europe_8bb35ccbb7_1d83c489-71ca-408b-88de-8860f390dc73.jpg?v=1762525954&amp;width=360 360w, https://cdn.shopify.com/s/files/1/0760/1104/5158/files/Europe_8bb35ccbb7_1d83c489-71ca-408b-88de-8860f390dc73.jpg?v=1762525954&amp;width=540 540w, https://cdn.shopify.com/s/files/1/0760/1104/5158/files/Europe_8bb35ccbb7_1d83c489-71ca-408b-88de-8860f390dc73.jpg?v=1762525954&amp;width=720 720w, https://cdn.shopify.com/s/files/1/0760/1104/5158/files/Europe_8bb35ccbb7_1d83c489-71ca-408b-88de-8860f390dc73.jpg?v=1762525954&amp;width=960 960w, https://cdn.shopify.com/s/files/1/0760/1104/5158/files/Europe_8bb35ccbb7_1d83c489-71ca-408b-88de-8860f390dc73.jpg?v=1762525954&amp;width=1200 1200w" sizes="(max-width:640px) 92vw, 360px" alt="Breeze eSIM"></div><div class="panel review"><h2>Breeze eSIM at a glance</h2><div class="rating"><span class="stars" aria-hidden="true">★★★★★<span class="stars-fill" style="width:86%">★★★★★</span></span>4.3 / 5</div><p class="review-text">Breeze eSIM Savings Intelligence</p><p class="review-text">Breeze is a UK-based travel eSIM provider covering 190+ countries with data-only plans from $3.99. Plans come as fixed-data or unlimited, every plan has a hard cap so there is no bill shock, and validity runs up to six months from purchase rather than activation — useful if you book ahead. Their Europe plan covers 34 countries on one install. Rated 4.3 on Trustpilot. Note that plans are data-only, with no voice calls or SMS.</p><p class="review-text">Top Savings Hacks</p><ul class="review-list"><li>🌍 Buy the Regional Plan: Europe covers 34 countries — cheaper than separate country plans</li><li>📅 Buy Early: Validity runs from purchase, so lock in a plan up to six months ahead</li><li>🔄 Top Up Instead of Rebuying: Your eSIM profile stays active for 12 months</li><li>📱 Check Compatibility First: Use their checker before buying — no refunds on wrong devices</li></ul></div><a class="panel read-review" href="/blog/breeze-esim"><img src="https://cdn.shopify.com/s/files/1/0760/1104/5158/files/Europe_8bb35ccbb7_1d83c489-71ca-408b-88de-8860f390dc73.jpg?v=1762525954&amp;width=540" srcset="https://cdn.shopify.com/s/files/1/0760/1104/5158/files/Europe_8bb35ccbb7_1d83c489-71ca-408b-88de-8860f390dc73.jpg?v=1762525954&amp;width=360 360w, https://cdn.shopify.com/s/files/1/0760/1104/5158/files/Europe_8bb35ccbb7_1d83c489-71ca-408b-88de-8860f390dc73.jpg?v=1762525954&amp;width=540 540w, https://cdn.shopify.com/s/files/1/0760/1104/5158/files/Europe_8bb35ccbb7_1d83c489-71ca-408b-88de-8860f390dc73.jpg?v=1762525954&amp;width=720 720w, https://cdn.shopify.com/s/files/1/0760/1104/5158/files/Europe_8bb35ccbb7_1d83c489-71ca-408b-88de-8860f390dc73.jpg?v=1762525954&amp;width=960 960w, https://cdn.shopify.com/s/files/1/0760/1104/5158/files/Europe_8bb35ccbb7_1d83c489-71ca-408b-88de-8860f390dc73.jpg?v=1762525954&amp;width=1200 1200w" sizes="(max-width:640px) 92vw, 360px" alt="Breeze eSIM"><div><b>Read our review</b><span>Breeze eSIM Review 2026: Cheap Travel Data in 190+ Countries Without Roaming Fees</span></div></a></aside>
   </div>
 </main>
 
@@ -166,9 +171,9 @@ function renderSide(){
   if(!current||(!POSTS.length&&document.querySelector('#pSide .panel')))return; /* cho du bai blog roi moi ve lai */
   var p=current, imgMap=blogImageMap(POSTS), img=productImage(p,imgMap);
   var post=POSTS.find(function(x){return normKey(x.title)===normKey(p.brand)});
-  var html=(img?'<div class="panel p-image"><img src="'+escapeHTML(sized(img))+'" alt="'+escapeHTML(p.brand)+'"></div>':'')
+  var html=(img?'<div class="panel p-image"><img'+imgAttrs(img,'panel')+' alt="'+escapeHTML(p.brand)+'"></div>':'')
     +reviewPanel(p)
-    +(post?'<a class="panel read-review" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0],400))+'" alt="'+escapeHTML(post.title)+'">':'')+'<div><b>Read our review</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'');
+    +(post?'<a class="panel read-review" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img'+imgAttrs(post.images[0],'panel')+' alt="'+escapeHTML(post.title)+'">':'')+'<div><b>Read our '+(/\breview\b/i.test(postHeadline(post).title)?'review':'guide')+'</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'');
   document.getElementById('pSide').innerHTML=html;
   if(img)document.getElementById('ogImage').setAttribute('content',sized(img));
 }
