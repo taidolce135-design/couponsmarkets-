@@ -75,6 +75,13 @@ function sized(u,w){
   if(!u||!/cdn\.shopify\.com|\/cdn\/shop\//.test(u)||/[?&]width=/.test(u)) return u||'';
   return u+(u.indexOf('?')===-1?'?':'&')+'width='+(w||1200);
 }
+/* Anh cho the (trang chu, /blog): anh shop tren web minh -> ban nho assets/img/card/<ten>.jpg (tao bang .claude/make-cards.ps1).
+   Thieu ban nho thi onerror quay ve anh goc. Anh Shopify xin ban 640px. */
+function cardImg(u){
+  var m=/^(?:https:\/\/defiocoupon\.com)?\/assets\/img\/(shop-[A-Za-z0-9._-]+?)\.(?:jpe?g|png)$/i.exec(u||'');
+  if(m&&!/-logo$/i.test(m[1]))return ' src="https://defiocoupon.com/assets/img/card/'+m[1]+'.jpg" onerror="this.onerror=null;this.src=\''+u+'\'"';
+  return ' src="'+escapeHTML(sized(u,640))+'"';
+}
 function logoHTML(p,cls,fb){
   var init=escapeHTML(p.brand.charAt(0));
   return p.logo?'<img class="'+cls+'" src="'+escapeHTML(p.logo)+'" alt="'+escapeHTML(p.brand)+' logo" loading="lazy" onerror="this.outerHTML=\'<span class=&quot;'+cls+' '+fb+'&quot;>'+init+'</span>\'">':'<span class="'+cls+' '+fb+'">'+init+'</span>';
@@ -104,7 +111,7 @@ function productImage(p,imgMap){return p.image||(imgMap&&imgMap[normKey(p.brand)
 function dealCardHTML(p,img,first,hide,isNew){
   var d=fmtDisc(discOf(p)), code=codeOf(p);
   return '<a class="dcard" href="'+productHref(p)+'"'+(hide?' hidden':'')+'>'
-    +'<div class="dcard-img'+(img?'':' no-photo')+'">'+(img||p.logo?'<img src="'+escapeHTML(sized(img||p.logo,800))+'" alt="'+escapeHTML(p.brand)+'"'+(first?' fetchpriority="high"':' loading="lazy"')+'>':'<b class="dcard-fb">'+escapeHTML(p.brand.charAt(0))+'</b>')+(isNew?'<span class="dcard-new">New</span>':'')+'<span class="dcard-badge">'+(d.word?escapeHTML(d.big):(d.pre?escapeHTML(d.pre)+' ':'')+'<b>'+escapeHTML(d.big)+'</b>'+(d.post?' '+escapeHTML(d.post):''))+'</span></div>'
+    +'<div class="dcard-img'+(img?'':' no-photo')+'">'+(img||p.logo?'<img'+cardImg(img||p.logo)+' alt="'+escapeHTML(p.brand)+'"'+(first?' fetchpriority="high"':' loading="lazy"')+'>':'<b class="dcard-fb">'+escapeHTML(p.brand.charAt(0))+'</b>')+(isNew?'<span class="dcard-new">New</span>':'')+'<span class="dcard-badge">'+(d.word?escapeHTML(d.big):(d.pre?escapeHTML(d.pre)+' ':'')+'<b>'+escapeHTML(d.big)+'</b>'+(d.post?' '+escapeHTML(d.post):''))+'</span></div>'
     +'<div class="dcard-body"><div class="dcard-brand">'+(p.logo?'<img src="'+escapeHTML(p.logo)+'" alt="'+escapeHTML(p.brand)+' logo" loading="lazy" onerror="this.remove()">':'')+'<strong>'+escapeHTML(p.brand)+'</strong>'+(code?'<span class="ok">'+CHECK+'Verified</span>':'')+'</div>'
     +'<h3>'+escapeHTML(p.title)+'</h3>'
     +'<div class="dcard-foot">'+(code?'<span class="code">'+escapeHTML(mask(code))+'</span><span class="go">Get code</span>':'<span>No code needed</span><span class="go">See deal</span>')+'</div></div></a>';
@@ -121,7 +128,7 @@ function postHeadline(post){
 function postCardHTML(post){
   var h=postHeadline(post);
   return '<a class="pcard" href="/blog/'+encodeURIComponent(post.slug)+'">'
-    +(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0],800))+'" alt="'+escapeHTML(post.title)+'" loading="lazy">':'')
+    +(post.images[0]?'<img'+cardImg(post.images[0])+' alt="'+escapeHTML(post.title)+'" loading="lazy">':'')
     +'<div><b>'+escapeHTML(post.title)+'</b><span>'+escapeHTML(h.title)+'</span>'+(h.desc?'<p>'+escapeHTML(h.desc)+'</p>':'')+'</div></a>';
 }
 
