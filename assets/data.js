@@ -322,8 +322,8 @@ function fixImg(u){ u=u||''; for(var i=0;i<IMG_FIX.length;i++){ if(u.indexOf(IMG
 
 /* ===== Anh vua co (responsive) - dung cho MOI trang =====
    - Shopify (cdn.shopify.com hoac /cdn/shop/): doi tham so width (link trong Sheet hay co san width=1200).
-   - Anh shop tren web minh (assets/img/shop-*.jpg|png): co ban nho assets/img/card/<ten>.jpg (480px, tao bang
-     .claude/make-cards.ps1); trinh duyet tu chon ban nho hoac ban goc (<=900px). Thieu ban nho -> onerror ve ban goc.
+   - Anh shop tren web minh (assets/img/shop-*.jpg|png|webp): co ban nho card-s/<ten>.jpg (240px) va card/<ten>.jpg
+     (480px), tao bang .claude/make-cards.ps1; trinh duyet tu chon 240/480/ban goc (<=900px). Thieu ban nho -> onerror ve ban goc.
    - Anh web khac: giu nguyen.
    kind = kich co khung hien thi (do thuc te 15/12/2026, dien thoai 412px va may tinh 1366px). */
 function isShopifyImg(u){ return /cdn\.shopify\.com|\/cdn\/shop\//.test(u||''); }
@@ -335,20 +335,25 @@ function imgW(u,w){
   var base=strip(u.slice(0,q)), ps=u.slice(q+1).split('&').filter(function(p){return p && !/^width=/i.test(p)});
   ps.push('width='+w); return base+'?'+ps.join('&');
 }
+/* Moi khung deu object-fit:contain, nen anh vuong (pho bien nhat) hien rong = CHIEU CAO khung.
+   sizes = chieu cao khung (do 15/12: dien thoai 412px, may tinh 1366px). Dat theo be ngang khung la sai:
+   trinh duyet tuong can anh to, chon ban goc 900px thay vi ban card 480px (PageSpeed bao du ~375 KiB). */
 var IMG_SIZES={
-  card:'(max-width:640px) 92vw, 280px',     /* the deal, the bai (trang chu, /blog) */
-  lead:'(max-width:760px) 92vw, 650px',     /* bai noi bat dau /blog */
-  panel:'(max-width:640px) 92vw, 360px',    /* khung anh ben canh o trang coupon/site */
-  hero:'(max-width:760px) 92vw, 700px',     /* anh dau bai va anh trong bai */
-  thumb:'(max-width:640px) 45vw, 130px',    /* o anh nho trong bai */
-  related:'(max-width:640px) 92vw, 260px'   /* the bai lien quan cuoi bai */
+  card:'(max-width:640px) 66vw, 210px',     /* the deal trang chu: khung 363x272 / 274x206 */
+  post:'(max-width:640px) 55vw, 175px',     /* the bai (trang chu, /blog): khung 363x227 / 274x171 */
+  lead:'(max-width:760px) 66vw, 480px',     /* bai noi bat dau /blog: 363x272 / 650x488 */
+  panel:'(max-width:640px) 66vw, 270px',    /* khung anh trang coupon/site: 363x272 / 358x269 */
+  hero:'(max-width:760px) 55vw, 435px',     /* anh dau bai: 365x228 / 692x433 */
+  figure:'(max-width:760px) 66vw, 520px',   /* anh giua bai: 365x274 / 692x519 */
+  thumb:'(max-width:640px) 43vw, 128px',    /* o anh nho trong bai: 176 / 128 */
+  related:'(max-width:640px) 55vw, 160px'   /* the bai lien quan cuoi bai: 363x227 / 249x156 */
 };
 function imgAttrs(u,kind){
   u=fixImg(u); var sz=IMG_SIZES[kind]||IMG_SIZES.card;
-  var m=/^(?:https:\/\/defiocoupon\.com)?\/assets\/img\/(shop-[A-Za-z0-9._-]+?)\.(?:jpe?g|png)$/i.exec(u);
+  var m=/^(?:https:\/\/defiocoupon\.com)?\/assets\/img\/(shop-[A-Za-z0-9._-]+?)\.(?:jpe?g|png|webp)$/i.exec(u);
   if(m && !/-logo$/i.test(m[1])){
-    var card='https://defiocoupon.com/assets/img/card/'+m[1]+'.jpg';
-    return ' src="'+card+'" srcset="'+card+' 480w, '+u+' 900w" sizes="'+sz+'" onerror="this.onerror=null;this.removeAttribute(\'srcset\');this.src=\''+u+'\'"';
+    var cs='https://defiocoupon.com/assets/img/card-s/'+m[1]+'.jpg', card='https://defiocoupon.com/assets/img/card/'+m[1]+'.jpg';
+    return ' src="'+card+'" srcset="'+cs+' 240w, '+card+' 480w, '+u+' 900w" sizes="'+sz+'" onerror="this.onerror=null;this.removeAttribute(\'srcset\');this.src=\''+u+'\'"';
   }
   if(isShopifyImg(u)){
     var set=[360,540,720,960,1200].map(function(w){return escapeHTML(imgW(u,w))+' '+w+'w'}).join(', ');

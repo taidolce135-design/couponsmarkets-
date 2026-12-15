@@ -120,7 +120,7 @@ function postHeadline(post){
 function postCardHTML(post){
   var h=postHeadline(post);
   return '<a class="pcard" href="/blog/'+encodeURIComponent(post.slug)+'">'
-    +(post.images[0]?'<img'+cardImg(post.images[0])+' alt="'+escapeHTML(post.title)+'" loading="lazy">':'')
+    +(post.images[0]?'<img'+imgAttrs(post.images[0],'post')+' alt="'+escapeHTML(post.title)+'" loading="lazy">':'')
     +'<div><b>'+escapeHTML(post.title)+'</b><span>'+escapeHTML(h.title)+'</span>'+(h.desc?'<p>'+escapeHTML(h.desc)+'</p>':'')+'</div></a>';
 }
 
