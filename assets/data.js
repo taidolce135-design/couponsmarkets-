@@ -288,8 +288,17 @@ function showToast(msg){
   clearTimeout(window._t);window._t=setTimeout(function(){toast.classList.remove('show')},1800);
 }
 
-/* Logo tu cdn.brandfetch.io cam dan thang: dung ban luu tren web. Doi logo trong Sheet thi dong nay tu het tac dung. */
-function fixLogo(u){ return u.indexOf('cdn.brandfetch.io/heliumdeploy.io')!==-1 ? '/assets/img/shop-helium-deploy-logo.png' : u; }
+/* Logo trong Sheet tro toi anh ngoai qua to (hoac cam dan thang): dung ban nho luu tren web (200px).
+   Khoa = mot doan trong link logo o Sheet. Doi logo trong Sheet thi dong tuong ung tu het tac dung. */
+var LOGO_FIX=[
+  ['cdn.brandfetch.io/heliumdeploy.io','/assets/img/shop-helium-deploy-logo.png'],
+  ['ead9de714a1e0a471310e4a44170b1d6','https://defiocoupon.com/assets/img/shop-joystar-logo.jpg'],
+  ['ae1f0bbf-9fb9-40f1-998d-516cd92fd36b','https://defiocoupon.com/assets/img/shop-maono-logo.jpg'],
+  ['ac33d61b-79cd-48fb-bc8f-1d96e5641def','https://defiocoupon.com/assets/img/shop-revomadic-logo.png'],
+  ['/moosend-hero-.webp','https://defiocoupon.com/assets/img/shop-moosend-logo.png'],
+  ['6bfa4ecf3fef4fd8bbbffb0c8f191ce5.thumbnail','https://defiocoupon.com/assets/img/shop-haloplasma-logo.jpg']
+];
+function fixLogo(u){ for(var i=0;i<LOGO_FIX.length;i++){ if(u.indexOf(LOGO_FIX[i][0])!==-1) return LOGO_FIX[i][1]; } return u; }
 
 function fetchData(){
   if(!SHEET_COUPONS_URL){
