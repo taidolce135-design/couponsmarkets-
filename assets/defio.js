@@ -70,18 +70,10 @@ function codeOf(p){var o=p.offers.find(function(o){return o.code});return o?o.co
 function isExclusive(p){return p.offers.some(function(o){return /defio/i.test(o.code||'')})}
 function mask(c){return c.length<=3?'•••':'•'.repeat(Math.min(5,c.length-2))+c.slice(-2)}
 function productHref(p){return '/coupons/'+encodeURIComponent(p.slug)}
-/* Anh Shopify: xin ban 1200px cho nhe */
-function sized(u,w){
-  if(!u||!/cdn\.shopify\.com|\/cdn\/shop\//.test(u)||/[?&]width=/.test(u)) return u||'';
-  return u+(u.indexOf('?')===-1?'?':'&')+'width='+(w||1200);
-}
-/* Anh cho the (trang chu, /blog): anh shop tren web minh -> ban nho assets/img/card/<ten>.jpg (tao bang .claude/make-cards.ps1).
-   Thieu ban nho thi onerror quay ve anh goc. Anh Shopify xin ban 640px. */
-function cardImg(u){
-  var m=/^(?:https:\/\/defiocoupon\.com)?\/assets\/img\/(shop-[A-Za-z0-9._-]+?)\.(?:jpe?g|png)$/i.exec(u||'');
-  if(m&&!/-logo$/i.test(m[1]))return ' src="https://defiocoupon.com/assets/img/card/'+m[1]+'.jpg" onerror="this.onerror=null;this.src=\''+u+'\'"';
-  return ' src="'+escapeHTML(sized(u,640))+'"';
-}
+/* Anh Shopify co do rong w (mac dinh 1200) - DOI tham so width co san trong link (imgW o data.js). */
+function sized(u,w){ return imgW(fixImg(u||''),w||1200); }
+/* Anh cho the (trang chu, /blog): dung imgAttrs (data.js) - ban nho card/ hoac Shopify vua khung. */
+function cardImg(u){ return imgAttrs(u,'card'); }
 function logoHTML(p,cls,fb){
   var init=escapeHTML(p.brand.charAt(0));
   return p.logo?'<img class="'+cls+'" src="'+escapeHTML(p.logo)+'" alt="'+escapeHTML(p.brand)+' logo" loading="lazy" onerror="this.outerHTML=\'<span class=&quot;'+cls+' '+fb+'&quot;>'+init+'</span>\'">':'<span class="'+cls+' '+fb+'">'+init+'</span>';

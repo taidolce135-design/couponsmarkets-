@@ -296,9 +296,81 @@ var LOGO_FIX=[
   ['ae1f0bbf-9fb9-40f1-998d-516cd92fd36b','https://defiocoupon.com/assets/img/shop-maono-logo.jpg'],
   ['ac33d61b-79cd-48fb-bc8f-1d96e5641def','https://defiocoupon.com/assets/img/shop-revomadic-logo.png'],
   ['/moosend-hero-.webp','https://defiocoupon.com/assets/img/shop-moosend-logo.png'],
-  ['6bfa4ecf3fef4fd8bbbffb0c8f191ce5.thumbnail','https://defiocoupon.com/assets/img/shop-haloplasma-logo.jpg']
+  ['6bfa4ecf3fef4fd8bbbffb0c8f191ce5.thumbnail','https://defiocoupon.com/assets/img/shop-haloplasma-logo.jpg'],
+  ['vidu-video-3488283751768918-0424137d.webp','https://defiocoupon.com/assets/img/shop-vidu-logo.jpg'],
+  ['/tpd/logos/659c5fd46cc2e159edfdbffd/','https://defiocoupon.com/assets/img/shop-dewbu-logo.png'],
+  ['whatconverts.com/wp-content/uploads/2026/02/sitewide-image.png','https://defiocoupon.com/assets/img/shop-whatconverts-logo.jpg'],
+  ['getweave.com/images/open-graph/fallback-light-primary.jpg','https://defiocoupon.com/assets/img/shop-weave-logo.jpg'],
+  ['foxit.com/assets/images/og-images/pdf-editor/thumb.webp','https://defiocoupon.com/assets/img/shop-foxit-logo.jpg'],
+  ['ANd9GcQFenwtmuxAH2n6blYiKx9M3J4bmrO4vdKYUBksvWVG6P3z-mmHc2yxzA7-','https://defiocoupon.com/assets/img/shop-eeboo-logo.jpg']
 ];
-function fixLogo(u){ for(var i=0;i<LOGO_FIX.length;i++){ if(u.indexOf(LOGO_FIX[i][0])!==-1) return LOGO_FIX[i][1]; } return u; }
+/* Logo: dung ban luu tren web neu co trong LOGO_FIX; logo Shopify xin ban 200px (logo chi hien 22-72px). */
+function fixLogo(u){
+  for(var i=0;i<LOGO_FIX.length;i++){ if(u.indexOf(LOGO_FIX[i][0])!==-1) return LOGO_FIX[i][1]; }
+  return isShopifyImg(u) ? imgW(u,200) : u;
+}
+/* Anh san pham/bai viet o web ngoai qua to: dung ban luu tren web. Khoa = mot doan trong link o Sheet. */
+var IMG_FIX=[
+  ['tenable.com/themes/custom/tenable/images-new/products/nessus/shared-tabs/Zero-in-on-threats.png','https://defiocoupon.com/assets/img/shop-tenable-1.jpg'],
+  ['tenable.com/themes/custom/tenable/images-new/products/nessus/shared-tabs/nessus-screencap-top-10-report.png','https://defiocoupon.com/assets/img/shop-tenable-2.jpg'],
+  ['tenable.com/themes/custom/tenable/images-new/products/nessus/shared-tabs/canakit-1.png','https://defiocoupon.com/assets/img/shop-tenable-3.jpg'],
+  ['/moosend-hero-.webp','https://defiocoupon.com/assets/img/shop-moosend-1.jpg'],
+  ['vidu-video-3488283751768918-0424137d.webp','https://defiocoupon.com/assets/img/shop-vidu-1.jpg'],
+  ['whatconverts.com/wp-content/uploads/2026/02/sitewide-image.png','https://defiocoupon.com/assets/img/shop-whatconverts-1.jpg']
+];
+function fixImg(u){ u=u||''; for(var i=0;i<IMG_FIX.length;i++){ if(u.indexOf(IMG_FIX[i][0])!==-1) return IMG_FIX[i][1]; } return u; }
+
+/* ===== Anh vua co (responsive) - dung cho MOI trang =====
+   - Shopify (cdn.shopify.com hoac /cdn/shop/): doi tham so width (link trong Sheet hay co san width=1200).
+   - Anh shop tren web minh (assets/img/shop-*.jpg|png): co ban nho assets/img/card/<ten>.jpg (480px, tao bang
+     .claude/make-cards.ps1); trinh duyet tu chon ban nho hoac ban goc (<=900px). Thieu ban nho -> onerror ve ban goc.
+   - Anh web khac: giu nguyen.
+   kind = kich co khung hien thi (do thuc te 15/12/2026, dien thoai 412px va may tinh 1366px). */
+function isShopifyImg(u){ return /cdn\.shopify\.com|\/cdn\/shop\//.test(u||''); }
+function imgW(u,w){
+  u=u||''; if(!isShopifyImg(u)) return u;
+  /* bo duoi co cu trong ten file (vd _600x, _300x300_crop_center) - neu con thi Shopify bo qua width */
+  var strip=function(b){return b.replace(/_(?:\d+x\d*|x\d+)(?:_crop_[a-z]+)?(?=\.(?:jpe?g|png|gif|webp)$)/i,'')};
+  var q=u.indexOf('?'); if(q===-1) return strip(u)+'?width='+w;
+  var base=strip(u.slice(0,q)), ps=u.slice(q+1).split('&').filter(function(p){return p && !/^width=/i.test(p)});
+  ps.push('width='+w); return base+'?'+ps.join('&');
+}
+var IMG_SIZES={
+  card:'(max-width:640px) 92vw, 280px',     /* the deal, the bai (trang chu, /blog) */
+  lead:'(max-width:760px) 92vw, 650px',     /* bai noi bat dau /blog */
+  panel:'(max-width:640px) 92vw, 360px',    /* khung anh ben canh o trang coupon/site */
+  hero:'(max-width:760px) 92vw, 700px',     /* anh dau bai va anh trong bai */
+  thumb:'(max-width:640px) 45vw, 130px',    /* o anh nho trong bai */
+  related:'(max-width:640px) 92vw, 260px'   /* the bai lien quan cuoi bai */
+};
+function imgAttrs(u,kind){
+  u=fixImg(u); var sz=IMG_SIZES[kind]||IMG_SIZES.card;
+  var m=/^(?:https:\/\/defiocoupon\.com)?\/assets\/img\/(shop-[A-Za-z0-9._-]+?)\.(?:jpe?g|png)$/i.exec(u);
+  if(m && !/-logo$/i.test(m[1])){
+    var card='https://defiocoupon.com/assets/img/card/'+m[1]+'.jpg';
+    return ' src="'+card+'" srcset="'+card+' 480w, '+u+' 900w" sizes="'+sz+'" onerror="this.onerror=null;this.removeAttribute(\'srcset\');this.src=\''+u+'\'"';
+  }
+  if(isShopifyImg(u)){
+    var set=[360,540,720,960,1200].map(function(w){return escapeHTML(imgW(u,w))+' '+w+'w'}).join(', ');
+    return ' src="'+escapeHTML(imgW(u,(kind==='hero'||kind==='lead')?960:540))+'" srcset="'+set+'" sizes="'+sz+'"';
+  }
+  return ' src="'+escapeHTML(u)+'"';
+}
+
+/* Goi opensheet SAU khi trang da tai xong (trang da co san noi dung dung san), tu dung neu qua 15 giay.
+   Muc dich: khong tranh bang thong luc mo trang va khong de loi het gio hien trong console. */
+function afterLoad(){
+  return new Promise(function(res){
+    function idle(){ (window.requestIdleCallback||function(f){setTimeout(f,300)})(function(){res()},{timeout:1500}); }
+    if(document.readyState==='complete') idle(); else addEventListener('load',idle,{once:true});
+  });
+}
+function sheetFetch(url){
+  return afterLoad().then(function(){
+    var ctl=window.AbortController?new AbortController():null, t=ctl?setTimeout(function(){ctl.abort()},15000):0;
+    return fetch(url,ctl?{signal:ctl.signal}:undefined).then(function(r){clearTimeout(t);return r.json()},function(e){clearTimeout(t);throw e});
+  });
+}
 
 function fetchData(){
   if(!SHEET_COUPONS_URL){
@@ -311,8 +383,8 @@ function fetchData(){
     });
   }
   return Promise.all([
-    fetch(SHEET_COUPONS_URL).then(function(r){return r.json()}),
-    SHEET_BRANDS_URL ? fetch(SHEET_BRANDS_URL).then(function(r){return r.json()}).catch(function(){return []}) : Promise.resolve([])
+    sheetFetch(SHEET_COUPONS_URL),
+    SHEET_BRANDS_URL ? sheetFetch(SHEET_BRANDS_URL).catch(function(){return []}) : Promise.resolve([])
   ]).then(function(res){
     if(!Array.isArray(res[0])) throw new Error('coupon data unavailable');
     const rowsC=res[0], rowsB=Array.isArray(res[1])?res[1]:[];
@@ -327,7 +399,7 @@ function fetchData(){
         url:(r[COL.url]||"#").trim(),
         discount:(r[COL.discount]||"").trim(),
         categoryRaw:(r[COL.category]||"").trim(),
-        image:(r[COL.image]||"").trim(),
+        image:fixImg((r[COL.image]||"").trim()),
         rating:(r[COL.rating]||"").toString().trim().replace(',', '.'),
         review:(r[COL.review]||"").trim()
       };
@@ -344,7 +416,7 @@ function fetchData(){
 function fetchPage(slug){
   const fallback = FALLBACK_PAGES[slug] || null;
   if(!SHEET_PAGES_URL) return Promise.resolve(fallback);
-  return fetch(SHEET_PAGES_URL).then(function(r){return r.json()}).then(function(rows){
+  return sheetFetch(SHEET_PAGES_URL).then(function(rows){
     const row=(rows||[]).find(function(r){return (r[PAGE_COL.slug]||"").trim().toLowerCase()===slug;});
     if(!row || !(row[PAGE_COL.content]||"").trim()) return fallback;
     return {
@@ -375,7 +447,7 @@ function linkify(t){
    o 1 dong bat ky trong nhom, dong khac de trong. */
 function fetchBlogPosts(){
   if(!SHEET_BLOG_URL) return Promise.resolve([]);
-  return fetch(SHEET_BLOG_URL).then(function(r){return r.json()}).then(function(rows){
+  return sheetFetch(SHEET_BLOG_URL).then(function(rows){
     const map={}, order=[];
     (rows||[]).forEach(function(r){
       const project=(r[BLOG_COL.project]||"").trim();
@@ -387,7 +459,7 @@ function fetchBlogPosts(){
         map[key]={slug:key, title:project, content:"", images:[]};
         order.push(key);
       }
-      if(image) map[key].images.push(image);
+      if(image) map[key].images.push(fixImg(image));
       if(!map[key].content && content) map[key].content=content;
     });
     return order.map(function(k){return map[k]});
@@ -396,7 +468,7 @@ function fetchBlogPosts(){
 
 function blogCardHTML(post, t){
   const cover=post.images[0]
-    ? '<img class="blog-cover" src="'+escapeHTML(post.images[0])+'" alt="'+escapeHTML(post.title)+'" loading="lazy">'
+    ? '<img class="blog-cover"'+imgAttrs(post.images[0],'card')+' alt="'+escapeHTML(post.title)+'" loading="lazy">'
     : '';
   return '<a class="blog-card" href="/blog/'+encodeURIComponent(post.slug)+'">'+cover+'<h3>'+escapeHTML(post.title)+'</h3></a>';
 }
@@ -404,7 +476,7 @@ function blogCardHTML(post, t){
 function blogGalleryHTML(images){
   if(!images.length) return '';
   return '<div class="blog-gallery">'+images.map(function(img){
-    return '<img src="'+escapeHTML(img)+'" alt="Product photo" loading="lazy">';
+    return '<img'+imgAttrs(img,'thumb')+' alt="Product photo" loading="lazy">';
   }).join('')+'</div>';
 }
 
