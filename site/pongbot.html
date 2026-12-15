@@ -4,12 +4,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag("js", new Date());
   gtag("config", "G-S8TKFCCYL3");
+  /* Nap gtag.js sau: khi nguoi xem cham/cuon/go phim, hoac 3,5 giay sau khi trang tai xong. */
+  (function(){
+    if(location.hostname!=="defiocoupon.com")return;
+    var done=false;
+    function go(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3";document.head.appendChild(s);}
+    ["pointerdown","keydown","touchstart","scroll"].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});
+    addEventListener("load",function(){setTimeout(go,3500);});
+  })();
 </script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg?v=2">
@@ -28,9 +35,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13103A">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin="">
 <link rel="stylesheet" href="/assets/defio.min.css?v=4">
 <style>
 .s-hero{display:flex;align-items:center;gap:18px}
@@ -61,7 +66,7 @@
       <div class="section-head"><div><h2>Codes and deals</h2><p id="listCount">1 offer</p></div></div>
       <div class="table"><div id="rows"><a class="row" href="/coupons/pongbot"><div class="cell-store"><img class="logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST_zYi8RLDtTBLenzzMeC0JetGt5XB_oBGg906XS0Mpz8D6kwYnlCtSqnc&amp;s=10" alt="PONGBOT logo" loading="lazy" onerror="this.outerHTML='&lt;span class=&quot;logo fallback&quot;&gt;P&lt;/span&gt;'"><div style="min-width:0"><div class="meta"><strong>PONGBOT</strong></div><h3>Table Tennis Robots From $299 — Free US &amp; EU Shipping</h3></div></div><div class="disc"><span class="small">from</span><span class="big">$299</span></div><span class="cta deal"><span class="go">See deal<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></span></span></a></div></div><div id="shopAbout"><div class="panel prose" style="margin-top:24px"><h2>About PONGBOT</h2><p>PONGBOT makes app-controlled ball robots for table tennis, with other machines for tennis, pickleball and padel. They serve repeatable balls with set spin, speed and placement, which helps solo practice.</p><h2>Questions shoppers ask</h2><h3>Who benefits from a ball robot?</h3><p>Players who want repetition without a partner, from beginners drilling one stroke to advanced players working on footwork.</p><h3>What else might I need?</h3><p>A catch net and extra balls make sessions much easier.</p></div></div>
     </section>
-    <aside class="s-side" id="sSide"><a class="panel" href="/blog/pongbot" style="display:block"><img src="https://cdn.shopify.com/s/files/1/0773/9867/1613/files/1_b81e3bdf-1329-4eaa-ae87-54f18c5676ce.png?v=1789023705&amp;width=1200" alt="PONGBOT"><div><b>Read our PONGBOT review</b><span>PONGBOT Review 2026: AI Table Tennis Robots and Tennis Ball Machines Compared</span></div></a></aside>
+    <aside class="s-side" id="sSide"><a class="panel" href="/blog/pongbot" style="display:block"><img src="https://cdn.shopify.com/s/files/1/0773/9867/1613/files/1_b81e3bdf-1329-4eaa-ae87-54f18c5676ce.png?v=1789023705&amp;width=540" srcset="https://cdn.shopify.com/s/files/1/0773/9867/1613/files/1_b81e3bdf-1329-4eaa-ae87-54f18c5676ce.png?v=1789023705&amp;width=360 360w, https://cdn.shopify.com/s/files/1/0773/9867/1613/files/1_b81e3bdf-1329-4eaa-ae87-54f18c5676ce.png?v=1789023705&amp;width=540 540w, https://cdn.shopify.com/s/files/1/0773/9867/1613/files/1_b81e3bdf-1329-4eaa-ae87-54f18c5676ce.png?v=1789023705&amp;width=720 720w, https://cdn.shopify.com/s/files/1/0773/9867/1613/files/1_b81e3bdf-1329-4eaa-ae87-54f18c5676ce.png?v=1789023705&amp;width=960 960w, https://cdn.shopify.com/s/files/1/0773/9867/1613/files/1_b81e3bdf-1329-4eaa-ae87-54f18c5676ce.png?v=1789023705&amp;width=1200 1200w" sizes="(max-width:640px) 92vw, 360px" alt="PONGBOT" fetchpriority="high"><div><b>Read our PONGBOT review</b><span>PONGBOT Review 2026: AI Table Tennis Robots and Tennis Ball Machines Compared</span></div></a></aside>
   </div>
 </main>
 
@@ -87,7 +92,7 @@ if(!prebuilt)document.getElementById('rows').innerHTML=skeletonRows(3);
 function renderSide(){
   if(!brand||(!POSTS.length&&document.querySelector('#sSide .panel')))return;
   var post=POSTS.find(function(x){return normKey(x.title)===normKey(brand)});
-  document.getElementById('sSide').innerHTML=post?'<a class="panel" href="/blog/'+encodeURIComponent(post.slug)+'" style="display:block">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0]))+'" alt="'+escapeHTML(brand)+'">':'')+'<div><b>Read our '+escapeHTML(brand)+' review</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'';
+  document.getElementById('sSide').innerHTML=post?'<a class="panel" href="/blog/'+encodeURIComponent(post.slug)+'" style="display:block">'+(post.images[0]?'<img'+imgAttrs(post.images[0],'panel')+' alt="'+escapeHTML(brand)+'" fetchpriority="high">':'')+'<div><b>Read our '+escapeHTML(brand)+(/\breview\b/i.test(postHeadline(post).title)?' review':' guide')+'</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'';
 }
 
 loadCoupons(function(data){

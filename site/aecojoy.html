@@ -4,12 +4,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag("js", new Date());
   gtag("config", "G-S8TKFCCYL3");
+  /* Nap gtag.js sau: khi nguoi xem cham/cuon/go phim, hoac 3,5 giay sau khi trang tai xong. */
+  (function(){
+    if(location.hostname!=="defiocoupon.com")return;
+    var done=false;
+    function go(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3";document.head.appendChild(s);}
+    ["pointerdown","keydown","touchstart","scroll"].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});
+    addEventListener("load",function(){setTimeout(go,3500);});
+  })();
 </script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg?v=2">
@@ -28,9 +35,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13103A">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin="">
 <link rel="stylesheet" href="/assets/defio.min.css?v=4">
 <style>
 .s-hero{display:flex;align-items:center;gap:18px}
@@ -51,7 +56,7 @@
   <header class="wrap hd" id="siteHeader" data-active="stores"><a href="/" class="brand" aria-label="Defio Coupon home"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="dcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B7BFF"></stop><stop offset="1" stop-color="#5236E0"></stop></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#dcg)"></rect><path d="M33.5 12H48a4 4 0 0 1 4 4v14.5a4 4 0 0 1-1.2 2.8L33.3 50.8a4 4 0 0 1-5.6 0L13.2 36.3a4 4 0 0 1 0-5.6L30.7 13.2A4 4 0 0 1 33.5 12z" fill="#fff"></path><circle cx="42.5" cy="21.5" r="4.2" fill="#6246EA"></circle></svg>Defio<span class="brand-sub">Coupon</span></a><nav class="nav" aria-label="Main"><a href="/">Codes</a><a href="/security">Security</a><a href="/blog">Blog</a><a href="/about">About</a></nav><form class="hd-search" action="/" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg><input type="search" name="q" value="" placeholder="Search stores and codes" aria-label="Search stores and codes"></form></header>
   <section class="wrap band">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/#stores">Stores</a><span>/</span><span id="crumbStore">AECOJOY</span></nav>
-    <div class="s-hero" id="sHero"><img class="slogo" src="https://cdn.shopify.com/s/files/1/0889/7629/4257/files/8_a5bae9da-0eb4-4699-9ff1-f59a5992d291.jpg?v=1771063548" alt="AECOJOY" onerror="this.outerHTML='&lt;span class=&quot;slogo fb&quot;&gt;A&lt;/span&gt;'"><div><h1>AECOJOY coupons &amp; promo codes</h1><p>Verified AECOJOY codes and deals, updated regularly.</p></div></div>
+    <div class="s-hero" id="sHero"><img class="slogo" src="https://cdn.shopify.com/s/files/1/0889/7629/4257/files/8_a5bae9da-0eb4-4699-9ff1-f59a5992d291.jpg?v=1771063548&amp;width=200" alt="AECOJOY" onerror="this.outerHTML='&lt;span class=&quot;slogo fb&quot;&gt;A&lt;/span&gt;'"><div><h1>AECOJOY coupons &amp; promo codes</h1><p>Verified AECOJOY codes and deals, updated regularly.</p></div></div>
   </section>
 </div>
 
@@ -59,9 +64,9 @@
   <div class="s-layout">
     <section>
       <div class="section-head"><div><h2>Codes and deals</h2><p id="listCount">1 offer</p></div></div>
-      <div class="table"><div id="rows"><a class="row" href="/coupons/aecojoy"><div class="cell-store"><img class="logo" src="https://cdn.shopify.com/s/files/1/0889/7629/4257/files/8_a5bae9da-0eb4-4699-9ff1-f59a5992d291.jpg?v=1771063548" alt="AECOJOY logo" loading="lazy" onerror="this.outerHTML='&lt;span class=&quot;logo fallback&quot;&gt;A&lt;/span&gt;'"><div style="min-width:0"><div class="meta"><strong>AECOJOY</strong><span class="ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Verified</span></div><h3>Save 15% Off Gazebos, Sheds &amp; Outdoor Living</h3></div></div><div class="disc"><span class="big">15%</span><span class="small">off</span></div><span class="cta"><span class="code">•••••EO</span><span class="go">Get code</span></span></a></div></div><div id="shopAbout"><div class="panel prose" style="margin-top:24px"><h2>About AECOJOY</h2><p>AECOJOY sells outdoor living products such as gazebos, storage sheds and patio furniture at budget-friendly prices.</p><h2>Questions shoppers ask</h2><h3>What should I check before ordering a gazebo?</h3><p>The footprint, the height, how it anchors and whether your ground is level.</p><h3>Is assembly required?</h3><p>Expect to assemble large outdoor items, usually with a second person.</p></div></div>
+      <div class="table"><div id="rows"><a class="row" href="/coupons/aecojoy"><div class="cell-store"><img class="logo" src="https://cdn.shopify.com/s/files/1/0889/7629/4257/files/8_a5bae9da-0eb4-4699-9ff1-f59a5992d291.jpg?v=1771063548&amp;width=200" alt="AECOJOY logo" loading="lazy" onerror="this.outerHTML='&lt;span class=&quot;logo fallback&quot;&gt;A&lt;/span&gt;'"><div style="min-width:0"><div class="meta"><strong>AECOJOY</strong><span class="ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Verified</span></div><h3>Save 15% Off Gazebos, Sheds &amp; Outdoor Living</h3></div></div><div class="disc"><span class="big">15%</span><span class="small">off</span></div><span class="cta"><span class="code">•••••EO</span><span class="go">Get code</span></span></a></div></div><div id="shopAbout"><div class="panel prose" style="margin-top:24px"><h2>About AECOJOY</h2><p>AECOJOY sells outdoor living products such as gazebos, storage sheds and patio furniture at budget-friendly prices.</p><h2>Questions shoppers ask</h2><h3>What should I check before ordering a gazebo?</h3><p>The footprint, the height, how it anchors and whether your ground is level.</p><h3>Is assembly required?</h3><p>Expect to assemble large outdoor items, usually with a second person.</p></div></div>
     </section>
-    <aside class="s-side" id="sSide"><a class="panel" href="/blog/aecojoy" style="display:block"><img src="https://cdn.shopify.com/s/files/1/0889/7629/4257/files/8_a5bae9da-0eb4-4699-9ff1-f59a5992d291.jpg?v=1771063548&amp;width=1200" alt="AECOJOY"><div><b>Read our AECOJOY review</b><span>AECOJOY Review: Are These Budget Gazebos and Sheds Actually Worth It? (2026)</span></div></a></aside>
+    <aside class="s-side" id="sSide"><a class="panel" href="/blog/aecojoy" style="display:block"><img src="https://cdn.shopify.com/s/files/1/0889/7629/4257/files/8_a5bae9da-0eb4-4699-9ff1-f59a5992d291.jpg?v=1771063548&amp;width=540" srcset="https://cdn.shopify.com/s/files/1/0889/7629/4257/files/8_a5bae9da-0eb4-4699-9ff1-f59a5992d291.jpg?v=1771063548&amp;width=360 360w, https://cdn.shopify.com/s/files/1/0889/7629/4257/files/8_a5bae9da-0eb4-4699-9ff1-f59a5992d291.jpg?v=1771063548&amp;width=540 540w, https://cdn.shopify.com/s/files/1/0889/7629/4257/files/8_a5bae9da-0eb4-4699-9ff1-f59a5992d291.jpg?v=1771063548&amp;width=720 720w, https://cdn.shopify.com/s/files/1/0889/7629/4257/files/8_a5bae9da-0eb4-4699-9ff1-f59a5992d291.jpg?v=1771063548&amp;width=960 960w, https://cdn.shopify.com/s/files/1/0889/7629/4257/files/8_a5bae9da-0eb4-4699-9ff1-f59a5992d291.jpg?v=1771063548&amp;width=1200 1200w" sizes="(max-width:640px) 92vw, 360px" alt="AECOJOY" fetchpriority="high"><div><b>Read our AECOJOY review</b><span>AECOJOY Review: Are These Budget Gazebos and Sheds Actually Worth It? (2026)</span></div></a></aside>
   </div>
 </main>
 
@@ -87,7 +92,7 @@ if(!prebuilt)document.getElementById('rows').innerHTML=skeletonRows(3);
 function renderSide(){
   if(!brand||(!POSTS.length&&document.querySelector('#sSide .panel')))return;
   var post=POSTS.find(function(x){return normKey(x.title)===normKey(brand)});
-  document.getElementById('sSide').innerHTML=post?'<a class="panel" href="/blog/'+encodeURIComponent(post.slug)+'" style="display:block">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0]))+'" alt="'+escapeHTML(brand)+'">':'')+'<div><b>Read our '+escapeHTML(brand)+' review</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'';
+  document.getElementById('sSide').innerHTML=post?'<a class="panel" href="/blog/'+encodeURIComponent(post.slug)+'" style="display:block">'+(post.images[0]?'<img'+imgAttrs(post.images[0],'panel')+' alt="'+escapeHTML(brand)+'" fetchpriority="high">':'')+'<div><b>Read our '+escapeHTML(brand)+(/\breview\b/i.test(postHeadline(post).title)?' review':' guide')+'</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'';
 }
 
 loadCoupons(function(data){

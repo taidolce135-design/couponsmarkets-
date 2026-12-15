@@ -4,12 +4,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag("js", new Date());
   gtag("config", "G-S8TKFCCYL3");
+  /* Nap gtag.js sau: khi nguoi xem cham/cuon/go phim, hoac 3,5 giay sau khi trang tai xong. */
+  (function(){
+    if(location.hostname!=="defiocoupon.com")return;
+    var done=false;
+    function go(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3";document.head.appendChild(s);}
+    ["pointerdown","keydown","touchstart","scroll"].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});
+    addEventListener("load",function(){setTimeout(go,3500);});
+  })();
 </script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg?v=2">
@@ -28,9 +35,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13103A">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin="">
 <link rel="stylesheet" href="/assets/defio.min.css?v=4">
 <style>
 .s-hero{display:flex;align-items:center;gap:18px}
@@ -61,7 +66,7 @@
       <div class="section-head"><div><h2>Codes and deals</h2><p id="listCount">1 offer</p></div></div>
       <div class="table"><div id="rows"><a class="row" href="/coupons/tenable"><div class="cell-store"><img class="logo" src="https://www.tenable.com/themes/custom/tenable/img/social/tenable-generic.png" alt="Tenable logo" loading="lazy" onerror="this.outerHTML='&lt;span class=&quot;logo fallback&quot;&gt;T&lt;/span&gt;'"><div style="min-width:0"><div class="meta"><strong>Tenable</strong></div><h3>Nessus Professional Vulnerability Scanner — 7-Day Free Trial</h3></div></div><div class="disc"><span class="big is-word">Free trial</span></div><span class="cta deal"><span class="go">See deal<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></span></span></a></div></div><div id="shopAbout"><div class="panel prose" style="margin-top:24px"><h2>About Tenable</h2><p>Tenable makes Nessus, a vulnerability scanner that checks systems for known weaknesses and configuration problems.</p><h2>Questions shoppers ask</h2><h3>Professional or Expert?</h3><p>Professional covers standard vulnerability assessment; Expert adds further coverage. Compare the current editions on the store page.</p><h3>May I scan any network?</h3><p>Only scan systems you own or have written permission to test.</p></div></div>
     </section>
-    <aside class="s-side" id="sSide"><a class="panel" href="/blog/tenable" style="display:block"><img src="https://www.tenable.com/themes/custom/tenable/images-new/products/nessus/shared-tabs/Zero-in-on-threats.png" alt="Tenable"><div><b>Read our Tenable review</b><span>Tenable Nessus Review 2026: Is It Worth It for Small Security Teams?</span></div></a></aside>
+    <aside class="s-side" id="sSide"><a class="panel" href="/blog/tenable" style="display:block"><img src="https://defiocoupon.com/assets/img/card/shop-tenable-1.jpg" srcset="https://defiocoupon.com/assets/img/card/shop-tenable-1.jpg 480w, https://defiocoupon.com/assets/img/shop-tenable-1.jpg 900w" sizes="(max-width:640px) 92vw, 360px" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://defiocoupon.com/assets/img/shop-tenable-1.jpg'" alt="Tenable" fetchpriority="high"><div><b>Read our Tenable review</b><span>Tenable Nessus Review 2026: Is It Worth It for Small Security Teams?</span></div></a></aside>
   </div>
 </main>
 
@@ -87,7 +92,7 @@ if(!prebuilt)document.getElementById('rows').innerHTML=skeletonRows(3);
 function renderSide(){
   if(!brand||(!POSTS.length&&document.querySelector('#sSide .panel')))return;
   var post=POSTS.find(function(x){return normKey(x.title)===normKey(brand)});
-  document.getElementById('sSide').innerHTML=post?'<a class="panel" href="/blog/'+encodeURIComponent(post.slug)+'" style="display:block">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0]))+'" alt="'+escapeHTML(brand)+'">':'')+'<div><b>Read our '+escapeHTML(brand)+' review</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'';
+  document.getElementById('sSide').innerHTML=post?'<a class="panel" href="/blog/'+encodeURIComponent(post.slug)+'" style="display:block">'+(post.images[0]?'<img'+imgAttrs(post.images[0],'panel')+' alt="'+escapeHTML(brand)+'" fetchpriority="high">':'')+'<div><b>Read our '+escapeHTML(brand)+(/\breview\b/i.test(postHeadline(post).title)?' review':' guide')+'</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'';
 }
 
 loadCoupons(function(data){

@@ -4,12 +4,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag("js", new Date());
   gtag("config", "G-S8TKFCCYL3");
+  /* Nap gtag.js sau: khi nguoi xem cham/cuon/go phim, hoac 3,5 giay sau khi trang tai xong. */
+  (function(){
+    if(location.hostname!=="defiocoupon.com")return;
+    var done=false;
+    function go(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3";document.head.appendChild(s);}
+    ["pointerdown","keydown","touchstart","scroll"].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});
+    addEventListener("load",function(){setTimeout(go,3500);});
+  })();
 </script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg?v=2">
@@ -28,9 +35,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13103A">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin="">
 <link rel="stylesheet" href="/assets/defio.min.css?v=4">
 <style>
 .s-hero{display:flex;align-items:center;gap:18px}
@@ -61,7 +66,7 @@
       <div class="section-head"><div><h2>Codes and deals</h2><p id="listCount">1 offer</p></div></div>
       <div class="table"><div id="rows"><a class="row" href="/coupons/taste-flavor-co"><div class="cell-store"><img class="logo" src="https://images.nosh.com/logos/771170887.logo.fb.png" alt="Taste Flavor Co logo" loading="lazy" onerror="this.outerHTML='&lt;span class=&quot;logo fallback&quot;&gt;T&lt;/span&gt;'"><div style="min-width:0"><div class="meta"><strong>Taste Flavor Co</strong><span class="ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Verified</span><span class="excl"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" fill="currentColor" stroke="none"></path></svg>Defio exclusive</span></div><h3>10% Off Sauces — Free Shipping Over $40</h3></div></div><div class="disc"><span class="big">10%</span><span class="small">off</span></div><span class="cta"><span class="code">•••IO</span><span class="go">Get code</span></span></a></div></div><div id="shopAbout"><div class="panel prose" style="margin-top:24px"><h2>About Taste Flavor Co</h2><p>Taste Flavor Co makes low-calorie sauces, around 5 to 15 calories per serving according to the brand, with many options that are sugar-free, gluten-free or seed oil-free. It suits people who count calories or macros but do not want plain food.</p><h2>Questions shoppers ask</h2><h3>Are all the sauces sugar-free?</h3><p>Many are, but not necessarily all. Check the label of each flavour.</p><h3>Is a bundle worth it?</h3><p>Bundles make sense if you want to try several flavours at once instead of ordering single bottles.</p></div></div>
     </section>
-    <aside class="s-side" id="sSide"><a class="panel" href="/blog/taste-flavor-co" style="display:block"><img src="https://cdn.shopify.com/s/files/1/0249/6639/8042/files/household-favorites-bundle1.png?v=1785587859&amp;width=1200" alt="Taste Flavor Co"><div><b>Read our Taste Flavor Co guide</b><span>Taste Flavor Co Guide 2026: Flavors, Calories and Prices</span></div></a></aside>
+    <aside class="s-side" id="sSide"><a class="panel" href="/blog/taste-flavor-co" style="display:block"><img src="https://cdn.shopify.com/s/files/1/0249/6639/8042/files/household-favorites-bundle1.png?v=1785587859&amp;width=540" srcset="https://cdn.shopify.com/s/files/1/0249/6639/8042/files/household-favorites-bundle1.png?v=1785587859&amp;width=360 360w, https://cdn.shopify.com/s/files/1/0249/6639/8042/files/household-favorites-bundle1.png?v=1785587859&amp;width=540 540w, https://cdn.shopify.com/s/files/1/0249/6639/8042/files/household-favorites-bundle1.png?v=1785587859&amp;width=720 720w, https://cdn.shopify.com/s/files/1/0249/6639/8042/files/household-favorites-bundle1.png?v=1785587859&amp;width=960 960w, https://cdn.shopify.com/s/files/1/0249/6639/8042/files/household-favorites-bundle1.png?v=1785587859&amp;width=1200 1200w" sizes="(max-width:640px) 92vw, 360px" alt="Taste Flavor Co" fetchpriority="high"><div><b>Read our Taste Flavor Co guide</b><span>Taste Flavor Co Guide 2026: Flavors, Calories and Prices</span></div></a></aside>
   </div>
 </main>
 
@@ -87,7 +92,7 @@ if(!prebuilt)document.getElementById('rows').innerHTML=skeletonRows(3);
 function renderSide(){
   if(!brand||(!POSTS.length&&document.querySelector('#sSide .panel')))return;
   var post=POSTS.find(function(x){return normKey(x.title)===normKey(brand)});
-  document.getElementById('sSide').innerHTML=post?'<a class="panel" href="/blog/'+encodeURIComponent(post.slug)+'" style="display:block">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0]))+'" alt="'+escapeHTML(brand)+'">':'')+'<div><b>Read our '+escapeHTML(brand)+(/\breview\b/i.test(postHeadline(post).title)?' review':' guide')+'</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'';
+  document.getElementById('sSide').innerHTML=post?'<a class="panel" href="/blog/'+encodeURIComponent(post.slug)+'" style="display:block">'+(post.images[0]?'<img'+imgAttrs(post.images[0],'panel')+' alt="'+escapeHTML(brand)+'" fetchpriority="high">':'')+'<div><b>Read our '+escapeHTML(brand)+(/\breview\b/i.test(postHeadline(post).title)?' review':' guide')+'</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'';
 }
 
 loadCoupons(function(data){
