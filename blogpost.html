@@ -5,12 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag("js", new Date());
   gtag("config", "G-S8TKFCCYL3");
+  /* Nap gtag.js sau: khi nguoi xem cham/cuon/go phim, hoac 3,5 giay sau khi trang tai xong. */
+  (function(){
+    if(location.hostname!=="defiocoupon.com")return;
+    var done=false;
+    function go(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3";document.head.appendChild(s);}
+    ["pointerdown","keydown","touchstart","scroll"].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});
+    addEventListener("load",function(){setTimeout(go,3500);});
+  })();
 </script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg?v=2">
@@ -29,10 +36,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13103A">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:"Geist";font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/geist-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Geist";font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/geist-latin.woff2) format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Geist Mono";font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/geist-mono-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Geist Mono";font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/geist-mono-latin.woff2) format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 :root{
   --night:#13103A;
   --violet:#6246EA;
@@ -201,11 +210,9 @@ function currentPostSlug(){
   return p.has('slug') ? p.get('slug').toLowerCase() : '';
 }
 function norm(s){return (s||'').toLowerCase().replace(/[^a-z0-9]/g,'')}
-/* Anh Shopify: xin ban 1200px cho nhe (anh goc co file vai MB) */
-function sized(u){
-  if(!/cdn\.shopify\.com|\/cdn\/shop\//.test(u)||/[?&]width=/.test(u)) return u;
-  return u+(u.indexOf('?')===-1?'?':'&')+'width=1200';
-}
+/* Anh Shopify 1200px (DOI width co san trong link) - dung cho anh phong to va og:image.
+   Anh hien trong trang dung imgAttrs (data.js) de trinh duyet tu chon co vua khung. */
+function sized(u){ return imgW(fixImg(u||''),1200); }
 
 /* Dinh dang noi dung bai trong Sheet:
    dong 1 = tieu de SEO, "Meta description: ..." = mo ta (khong in ra bai),
@@ -236,7 +243,7 @@ function bodyHTML(blocks, imgs){
   blocks.forEach(function(b){
     if(b.t!=='li'&&open){html+='</ul>';open=false}
     if(b.t==='h2'){
-      if(h2>0&&h2%2===0&&imgs[next]){html+='<figure><img src="'+escapeHTML(sized(imgs[next]))+'" alt="'+escapeHTML(post.title)+' product photo" loading="lazy"></figure>';next++}
+      if(h2>0&&h2%2===0&&imgs[next]){html+='<figure><img'+imgAttrs(imgs[next],'hero')+' alt="'+escapeHTML(post.title)+' product photo" loading="lazy"></figure>';next++}
       h2++;html+='<h2>'+escapeHTML(b.s)+'</h2>';
     }else if(b.t==='li'){
       if(!open){html+='<ul>';open=true}
@@ -268,17 +275,17 @@ function renderPost(post, posts){
     +'<h1>'+escapeHTML(d.title)+'</h1>'
     +(d.meta?'<p class="dek">'+escapeHTML(d.meta)+'</p>':'')
     +'<div class="byline"><b>Defio Coupon</b><span>'+escapeHTML(post.title)+(/\breview\b/i.test(d.title)?' review':' guide')+'</span></div>'
-    +(post.images[0]?'<img class="hero-img" src="'+escapeHTML(sized(post.images[0]))+'" alt="'+escapeHTML(post.title)+'">':'')
+    +(post.images[0]?'<img class="hero-img"'+imgAttrs(post.images[0],'hero')+' alt="'+escapeHTML(post.title)+'" fetchpriority="high">':'')
     +'<div id="dealSlot">'+oldDeal+'</div>'
     +'<div class="body">'+bodyHTML(d.blocks, post.images)+'</div>'
-    +(post.images.length>1?'<h2 class="gallery-title">Photos from '+escapeHTML(post.title)+'</h2><div class="gallery">'+post.images.map(function(u){return '<button type="button" data-src="'+escapeHTML(sized(u))+'" aria-label="View larger image"><img src="'+escapeHTML(sized(u))+'" alt="'+escapeHTML(post.title)+' photo" loading="lazy"></button>'}).join('')+'</div>':'')
+    +(post.images.length>1?'<h2 class="gallery-title">Photos from '+escapeHTML(post.title)+'</h2><div class="gallery">'+post.images.map(function(u){return '<button type="button" data-src="'+escapeHTML(sized(u))+'" aria-label="View larger image"><img'+imgAttrs(u,'thumb')+' alt="'+escapeHTML(post.title)+' photo" loading="lazy"></button>'}).join('')+'</div>':'')
     +'<p class="note">Product images: '+escapeHTML(post.title)+' official store. We may earn a commission when you buy through our links.</p>';
 
   var others=posts.filter(function(p){return p.slug!==post.slug&&p.images.length}).slice(0,6);
   if(others.length){
     document.getElementById('moreCards').innerHTML=others.map(function(p){
       var t=parsePost(p.content,p.title).title;
-      return '<a class="card" href="/blog/'+encodeURIComponent(p.slug)+'"><img src="'+escapeHTML(sized(p.images[0]))+'" alt="'+escapeHTML(p.title)+'" loading="lazy"><div><b>'+escapeHTML(p.title)+'</b><span>'+escapeHTML(t)+'</span></div></a>';
+      return '<a class="card" href="/blog/'+encodeURIComponent(p.slug)+'"><img'+imgAttrs(p.images[0],'related')+' alt="'+escapeHTML(p.title)+'" loading="lazy"><div><b>'+escapeHTML(p.title)+'</b><span>'+escapeHTML(t)+'</span></div></a>';
     }).join('');
     document.getElementById('more').hidden=false;
   }
