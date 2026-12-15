@@ -100,7 +100,7 @@
   <header class="wrap hd" id="siteHeader" data-active="codes"><a href="/" class="brand" aria-label="Defio Coupon home"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="dcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B7BFF"></stop><stop offset="1" stop-color="#5236E0"></stop></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#dcg)"></rect><path d="M33.5 12H48a4 4 0 0 1 4 4v14.5a4 4 0 0 1-1.2 2.8L33.3 50.8a4 4 0 0 1-5.6 0L13.2 36.3a4 4 0 0 1 0-5.6L30.7 13.2A4 4 0 0 1 33.5 12z" fill="#fff"></path><circle cx="42.5" cy="21.5" r="4.2" fill="#6246EA"></circle></svg>Defio<span class="brand-sub">Coupon</span></a><nav class="nav" aria-label="Main"><a href="/" aria-current="page">Codes</a><a href="/security">Security</a><a href="/blog">Blog</a><a href="/about">About</a></nav><form class="hd-search" action="/" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg><input type="search" name="q" value="" placeholder="Search stores and codes" aria-label="Search stores and codes"></form></header>
   <section class="wrap band">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/site/revomadic" id="crumbBrand">Revomadic</a><span>/</span><span id="crumbTitle">Smart Cupping Massagers From $55</span></nav>
-    <div class="p-hero" id="pHero"><img class="plogo" src="https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/ac33d61b-79cd-48fb-bc8f-1d96e5641def._RO299,1,0,0,0,0,0,0,0,0,15_FMpng_.png" alt="Revomadic" onerror="this.outerHTML='&lt;span class=&quot;plogo fb&quot;&gt;R&lt;/span&gt;'"><div><h1>Smart Cupping Massagers From $55</h1><div class="meta"><a href="/site/revomadic"><strong>Revomadic</strong></a> · 1 offer</div></div></div>
+    <div class="p-hero" id="pHero"><img class="plogo" src="https://defiocoupon.com/assets/img/shop-revomadic-logo.png" alt="Revomadic" onerror="this.outerHTML='&lt;span class=&quot;plogo fb&quot;&gt;R&lt;/span&gt;'"><div><h1>Smart Cupping Massagers From $55</h1><div class="meta"><a href="/site/revomadic"><strong>Revomadic</strong></a> · 1 offer</div></div></div>
   </section>
 </div>
 
@@ -168,7 +168,7 @@ function renderSide(){
   var post=POSTS.find(function(x){return normKey(x.title)===normKey(p.brand)});
   var html=(img?'<div class="panel p-image"><img src="'+escapeHTML(sized(img))+'" alt="'+escapeHTML(p.brand)+'"></div>':'')
     +reviewPanel(p)
-    +(post?'<a class="panel read-review" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0],400))+'" alt="'+escapeHTML(post.title)+'">':'')+'<div><b>Read our review</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'');
+    +(post?'<a class="panel read-review" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img src="'+escapeHTML(sized(post.images[0],400))+'" alt="'+escapeHTML(post.title)+'">':'')+'<div><b>Read our '+(/\breview\b/i.test(postHeadline(post).title)?'review':'guide')+'</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'');
   document.getElementById('pSide').innerHTML=html;
   if(img)document.getElementById('ogImage').setAttribute('content',sized(img));
 }
