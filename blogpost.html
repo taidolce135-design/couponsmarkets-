@@ -243,7 +243,7 @@ function bodyHTML(blocks, imgs){
   blocks.forEach(function(b){
     if(b.t!=='li'&&open){html+='</ul>';open=false}
     if(b.t==='h2'){
-      if(h2>0&&h2%2===0&&imgs[next]){html+='<figure><img'+imgAttrs(imgs[next],'hero')+' alt="'+escapeHTML(post.title)+' product photo" loading="lazy"></figure>';next++}
+      if(h2>0&&h2%2===0&&imgs[next]){html+='<figure><img'+imgAttrs(imgs[next],'figure')+' alt="'+escapeHTML(post.title)+' product photo" loading="lazy"></figure>';next++}
       h2++;html+='<h2>'+escapeHTML(b.s)+'</h2>';
     }else if(b.t==='li'){
       if(!open){html+='<ul>';open=true}
