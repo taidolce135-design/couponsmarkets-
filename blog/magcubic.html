@@ -24,13 +24,13 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png?v=2">
 
 <!-- Cac the SEO duoi day duoc JS ghi de theo tung bai blog sau khi tai du lieu -->
-<title id="metaTitle">Magcubic Projector Review 2026: Budget Mini and Home Theater Projectors Compared | Defio Coupon</title>
-<meta id="metaDesc" name="description" content="Magcubic makes budget portable and home theater projectors with Android, WiFi 6 and auto keystone, many under $150. We compare the HY300, HY310, HY350 and HY450 lines and show how to save 16%.">
+<title id="metaTitle">Magcubic Projector Review 2026: HY300, HY310, HY350 Compared</title>
+<meta id="metaDesc" name="description" content="Magcubic projector review: budget portable and home theater projectors with Android and WiFi 6, many under $150. HY300, HY310 and HY350 compared.">
 <meta name="robots" content="index, follow">
 <link id="metaCanonical" rel="canonical" href="https://defiocoupon.com/blog/magcubic">
 <meta property="og:type" content="article">
-<meta id="ogTitle" property="og:title" content="Magcubic Projector Review 2026: Budget Mini and Home Theater Projectors Compared">
-<meta id="ogDesc" property="og:description" content="Magcubic makes budget portable and home theater projectors with Android, WiFi 6 and auto keystone, many under $150. We compare the HY300, HY310, HY350 and HY450 lines and show how to save 16%.">
+<meta id="ogTitle" property="og:title" content="Magcubic Projector Review 2026: HY300, HY310, HY350 Compared">
+<meta id="ogDesc" property="og:description" content="Magcubic projector review: budget portable and home theater projectors with Android and WiFi 6, many under $150. HY300, HY310 and HY350 compared.">
 <meta id="ogImage" property="og:image" content="https://cdn.shopify.com/s/files/1/0669/8706/5529/files/20260921152443_303_307.png?v=1789975707&amp;width=1200">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13103A">
@@ -192,7 +192,8 @@ footer a:hover{color:#fff}
   </div>
 </footer>
 
-<script src="/assets/data.min.js?v=24"></script>
+<script src="/assets/data.min.js?v=25"></script>
+<script src="/assets/blog-seo.js?v=1"></script>
 <script>
 var postEl=document.getElementById('post');
 document.getElementById('footCats').innerHTML=CATEGORIES.map(function(c){return '<a href="/category/'+c.slug+'">'+escapeHTML(c.en)+'</a>'}).join('');
@@ -257,7 +258,11 @@ function bodyHTML(blocks, imgs){
   return html;
 }
 function setMeta(title, desc, img, slug){
-  document.getElementById('metaTitle').textContent=title+' | Defio Coupon';
+  /* Tieu de/mo ta SEO rieng (assets/blog-seo.js) neu dong 1 trong Sheet qua dai; ten web chi them khi tong <= 65 ky tu */
+  var o=(window.BLOG_SEO||{})[slug];
+  if(o){if(o[0])title=o[0];if(o[1])desc=o[1];}
+  if(desc&&desc.length>158)desc=desc.slice(0,155).replace(/\s+\S*$/,'')+'…';
+  document.getElementById('metaTitle').textContent=(title+' | Defio Coupon').length<=65?title+' | Defio Coupon':title;
   document.getElementById('ogTitle').setAttribute('content',title);
   document.getElementById('metaDesc').setAttribute('content',desc);
   document.getElementById('ogDesc').setAttribute('content',desc);

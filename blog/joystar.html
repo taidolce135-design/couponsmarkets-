@@ -24,13 +24,13 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png?v=2">
 
 <!-- Cac the SEO duoi day duoc JS ghi de theo tung bai blog sau khi tai du lieu -->
-<title id="metaTitle">JOYSTAR Kids Bike Review 2026: Balance Bikes, First Bikes and Kids Mountain Bikes | Defio Coupon</title>
-<meta id="metaDesc" name="description" content="JOYSTAR makes kids balance bikes, training-wheel bikes, BMX and mountain bikes for ages 2 to 12, with a lifetime frame warranty. Here is how to pick the right size and save 10% when you buy two.">
+<title id="metaTitle">JOYSTAR Kids Bike Review 2026: Sizes, Ages and Models</title>
+<meta id="metaDesc" name="description" content="JOYSTAR kids bike review: balance bikes, training-wheel bikes, BMX and mountain bikes for ages 2 to 12. How to pick the right size and how to save.">
 <meta name="robots" content="index, follow">
 <link id="metaCanonical" rel="canonical" href="https://defiocoupon.com/blog/joystar">
 <meta property="og:type" content="article">
-<meta id="ogTitle" property="og:title" content="JOYSTAR Kids Bike Review 2026: Balance Bikes, First Bikes and Kids Mountain Bikes">
-<meta id="ogDesc" property="og:description" content="JOYSTAR makes kids balance bikes, training-wheel bikes, BMX and mountain bikes for ages 2 to 12, with a lifetime frame warranty. Here is how to pick the right size and save 10% when you buy two.">
+<meta id="ogTitle" property="og:title" content="JOYSTAR Kids Bike Review 2026: Sizes, Ages and Models">
+<meta id="ogDesc" property="og:description" content="JOYSTAR kids bike review: balance bikes, training-wheel bikes, BMX and mountain bikes for ages 2 to 12. How to pick the right size and how to save.">
 <meta id="ogImage" property="og:image" content="https://cdn.shopify.com/s/files/1/0565/2689/7338/files/BIKE025gr-12-2.webp?v=1789957399&amp;width=1200">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13103A">
@@ -192,7 +192,8 @@ footer a:hover{color:#fff}
   </div>
 </footer>
 
-<script src="/assets/data.min.js?v=24"></script>
+<script src="/assets/data.min.js?v=25"></script>
+<script src="/assets/blog-seo.js?v=1"></script>
 <script>
 var postEl=document.getElementById('post');
 document.getElementById('footCats').innerHTML=CATEGORIES.map(function(c){return '<a href="/category/'+c.slug+'">'+escapeHTML(c.en)+'</a>'}).join('');
@@ -257,7 +258,11 @@ function bodyHTML(blocks, imgs){
   return html;
 }
 function setMeta(title, desc, img, slug){
-  document.getElementById('metaTitle').textContent=title+' | Defio Coupon';
+  /* Tieu de/mo ta SEO rieng (assets/blog-seo.js) neu dong 1 trong Sheet qua dai; ten web chi them khi tong <= 65 ky tu */
+  var o=(window.BLOG_SEO||{})[slug];
+  if(o){if(o[0])title=o[0];if(o[1])desc=o[1];}
+  if(desc&&desc.length>158)desc=desc.slice(0,155).replace(/\s+\S*$/,'')+'…';
+  document.getElementById('metaTitle').textContent=(title+' | Defio Coupon').length<=65?title+' | Defio Coupon':title;
   document.getElementById('ogTitle').setAttribute('content',title);
   document.getElementById('metaDesc').setAttribute('content',desc);
   document.getElementById('ogDesc').setAttribute('content',desc);

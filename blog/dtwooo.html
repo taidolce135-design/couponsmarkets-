@@ -24,13 +24,13 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png?v=2">
 
 <!-- Cac the SEO duoi day duoc JS ghi de theo tung bai blog sau khi tai du lieu -->
-<title id="metaTitle">DTWOOO Review 2026: Performance Golf Apparel That Works On and Off the Course | Defio Coupon</title>
-<meta id="metaDesc" name="description" content="DTWOOO makes stretchy, moisture-wicking golf hoodies, quarter-zips and polos from around $42. Here is what the range offers, which pieces to buy first, and how to save 15% with our code.">
+<title id="metaTitle">DTWOOO Golf Reviews 2026: Hoodies, Polos and Quarter-Zips</title>
+<meta id="metaDesc" name="description" content="DTWOOO golf reviews: stretchy, moisture-wicking golf hoodies, quarter-zips and polos from about $42. What the range offers and which pieces to buy first.">
 <meta name="robots" content="index, follow">
 <link id="metaCanonical" rel="canonical" href="https://defiocoupon.com/blog/dtwooo">
 <meta property="og:type" content="article">
-<meta id="ogTitle" property="og:title" content="DTWOOO Review 2026: Performance Golf Apparel That Works On and Off the Course">
-<meta id="ogDesc" property="og:description" content="DTWOOO makes stretchy, moisture-wicking golf hoodies, quarter-zips and polos from around $42. Here is what the range offers, which pieces to buy first, and how to save 15% with our code.">
+<meta id="ogTitle" property="og:title" content="DTWOOO Golf Reviews 2026: Hoodies, Polos and Quarter-Zips">
+<meta id="ogDesc" property="og:description" content="DTWOOO golf reviews: stretchy, moisture-wicking golf hoodies, quarter-zips and polos from about $42. What the range offers and which pieces to buy first.">
 <meta id="ogImage" property="og:image" content="https://cdn.shopify.com/s/files/1/0684/5808/6707/files/2-2_6fdf1cb0-30e0-4ac6-8330-06687a9694ad.jpg?v=1786945360&amp;width=1200">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13103A">
@@ -192,7 +192,8 @@ footer a:hover{color:#fff}
   </div>
 </footer>
 
-<script src="/assets/data.min.js?v=24"></script>
+<script src="/assets/data.min.js?v=25"></script>
+<script src="/assets/blog-seo.js?v=1"></script>
 <script>
 var postEl=document.getElementById('post');
 document.getElementById('footCats').innerHTML=CATEGORIES.map(function(c){return '<a href="/category/'+c.slug+'">'+escapeHTML(c.en)+'</a>'}).join('');
@@ -257,7 +258,11 @@ function bodyHTML(blocks, imgs){
   return html;
 }
 function setMeta(title, desc, img, slug){
-  document.getElementById('metaTitle').textContent=title+' | Defio Coupon';
+  /* Tieu de/mo ta SEO rieng (assets/blog-seo.js) neu dong 1 trong Sheet qua dai; ten web chi them khi tong <= 65 ky tu */
+  var o=(window.BLOG_SEO||{})[slug];
+  if(o){if(o[0])title=o[0];if(o[1])desc=o[1];}
+  if(desc&&desc.length>158)desc=desc.slice(0,155).replace(/\s+\S*$/,'')+'…';
+  document.getElementById('metaTitle').textContent=(title+' | Defio Coupon').length<=65?title+' | Defio Coupon':title;
   document.getElementById('ogTitle').setAttribute('content',title);
   document.getElementById('metaDesc').setAttribute('content',desc);
   document.getElementById('ogDesc').setAttribute('content',desc);

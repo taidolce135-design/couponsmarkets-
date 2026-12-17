@@ -24,13 +24,13 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png?v=2">
 
 <!-- Cac the SEO duoi day duoc JS ghi de theo tung bai blog sau khi tai du lieu -->
-<title id="metaTitle">Planet Beauty Review: 200+ Prestige Brands in One US Beauty Store (2026) | Defio Coupon</title>
-<meta id="metaDesc" name="description" content="Planet Beauty is a US retailer stocking 200+ prestige beauty brands — Dermalogica, Olaplex, GHD, Kiehl's, MoroccanOil and more — across makeup, skincare, haircare and fragrance. A full look at the store and how to save 20% with code 6J3AH.">
+<title id="metaTitle">Planet Beauty Reviews 2026: 200+ Prestige Beauty Brands</title>
+<meta id="metaDesc" name="description" content="Planet Beauty reviews: a US store with 200+ prestige brands such as Dermalogica, Olaplex and GHD across skincare, hair and makeup, and how to save.">
 <meta name="robots" content="index, follow">
 <link id="metaCanonical" rel="canonical" href="https://defiocoupon.com/blog/planet-beauty">
 <meta property="og:type" content="article">
-<meta id="ogTitle" property="og:title" content="Planet Beauty Review: 200+ Prestige Brands in One US Beauty Store (2026)">
-<meta id="ogDesc" property="og:description" content="Planet Beauty is a US retailer stocking 200+ prestige beauty brands — Dermalogica, Olaplex, GHD, Kiehl's, MoroccanOil and more — across makeup, skincare, haircare and fragrance. A full look at the store and how to save 20% with code 6J3AH.">
+<meta id="ogTitle" property="og:title" content="Planet Beauty Reviews 2026: 200+ Prestige Beauty Brands">
+<meta id="ogDesc" property="og:description" content="Planet Beauty reviews: a US store with 200+ prestige brands such as Dermalogica, Olaplex and GHD across skincare, hair and makeup, and how to save.">
 <meta id="ogImage" property="og:image" content="https://cdn.shopify.com/s/files/1/0568/4484/5206/files/GHDDuetPink2_0d48a5b6-8feb-4676-a502-f81987808dcc.jpg?v=1787004716&amp;width=1200">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13103A">
@@ -192,7 +192,8 @@ footer a:hover{color:#fff}
   </div>
 </footer>
 
-<script src="/assets/data.min.js?v=24"></script>
+<script src="/assets/data.min.js?v=25"></script>
+<script src="/assets/blog-seo.js?v=1"></script>
 <script>
 var postEl=document.getElementById('post');
 document.getElementById('footCats').innerHTML=CATEGORIES.map(function(c){return '<a href="/category/'+c.slug+'">'+escapeHTML(c.en)+'</a>'}).join('');
@@ -257,7 +258,11 @@ function bodyHTML(blocks, imgs){
   return html;
 }
 function setMeta(title, desc, img, slug){
-  document.getElementById('metaTitle').textContent=title+' | Defio Coupon';
+  /* Tieu de/mo ta SEO rieng (assets/blog-seo.js) neu dong 1 trong Sheet qua dai; ten web chi them khi tong <= 65 ky tu */
+  var o=(window.BLOG_SEO||{})[slug];
+  if(o){if(o[0])title=o[0];if(o[1])desc=o[1];}
+  if(desc&&desc.length>158)desc=desc.slice(0,155).replace(/\s+\S*$/,'')+'…';
+  document.getElementById('metaTitle').textContent=(title+' | Defio Coupon').length<=65?title+' | Defio Coupon':title;
   document.getElementById('ogTitle').setAttribute('content',title);
   document.getElementById('metaDesc').setAttribute('content',desc);
   document.getElementById('ogDesc').setAttribute('content',desc);

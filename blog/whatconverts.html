@@ -24,12 +24,12 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png?v=2">
 
 <!-- Cac the SEO duoi day duoc JS ghi de theo tung bai blog sau khi tai du lieu -->
-<title id="metaTitle">WhatConverts Review 2026: Which Marketing Actually Brings in Leads? | Defio Coupon</title>
+<title id="metaTitle">WhatConverts Reviews 2026: Call and Lead Tracking | Defio Coupon</title>
 <meta id="metaDesc" name="description" content="WhatConverts tracks calls, forms, chats and sales back to the campaign and keyword behind them. Features, plan pricing, the 14-day free trial and who it fits.">
 <meta name="robots" content="index, follow">
 <link id="metaCanonical" rel="canonical" href="https://defiocoupon.com/blog/whatconverts">
 <meta property="og:type" content="article">
-<meta id="ogTitle" property="og:title" content="WhatConverts Review 2026: Which Marketing Actually Brings in Leads?">
+<meta id="ogTitle" property="og:title" content="WhatConverts Reviews 2026: Call and Lead Tracking">
 <meta id="ogDesc" property="og:description" content="WhatConverts tracks calls, forms, chats and sales back to the campaign and keyword behind them. Features, plan pricing, the 14-day free trial and who it fits.">
 <meta id="ogImage" property="og:image" content="https://www.whatconverts.com/wp-content/uploads/2026/11/home-c-hero-1170.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -192,7 +192,8 @@ footer a:hover{color:#fff}
   </div>
 </footer>
 
-<script src="/assets/data.min.js?v=24"></script>
+<script src="/assets/data.min.js?v=25"></script>
+<script src="/assets/blog-seo.js?v=1"></script>
 <script>
 var postEl=document.getElementById('post');
 document.getElementById('footCats').innerHTML=CATEGORIES.map(function(c){return '<a href="/category/'+c.slug+'">'+escapeHTML(c.en)+'</a>'}).join('');
@@ -257,7 +258,11 @@ function bodyHTML(blocks, imgs){
   return html;
 }
 function setMeta(title, desc, img, slug){
-  document.getElementById('metaTitle').textContent=title+' | Defio Coupon';
+  /* Tieu de/mo ta SEO rieng (assets/blog-seo.js) neu dong 1 trong Sheet qua dai; ten web chi them khi tong <= 65 ky tu */
+  var o=(window.BLOG_SEO||{})[slug];
+  if(o){if(o[0])title=o[0];if(o[1])desc=o[1];}
+  if(desc&&desc.length>158)desc=desc.slice(0,155).replace(/\s+\S*$/,'')+'…';
+  document.getElementById('metaTitle').textContent=(title+' | Defio Coupon').length<=65?title+' | Defio Coupon':title;
   document.getElementById('ogTitle').setAttribute('content',title);
   document.getElementById('metaDesc').setAttribute('content',desc);
   document.getElementById('ogDesc').setAttribute('content',desc);

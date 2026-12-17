@@ -24,13 +24,13 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png?v=2">
 
 <!-- Cac the SEO duoi day duoc JS ghi de theo tung bai blog sau khi tai du lieu -->
-<title id="metaTitle">Weave Review 2026: Is One Platform Really Cheaper Than Five Tools? | Defio Coupon</title>
-<meta id="metaDesc" name="description" content="Weave bundles a phone system, patient texting, reminders, reviews, scheduling and payments into one platform for dental, vet, optometry and medical practices. A look at features, pricing from $199/month, and who it actually fits.">
+<title id="metaTitle">Weave Reviews 2026: Practice Phones, Texting and Payments</title>
+<meta id="metaDesc" name="description" content="Weave reviews: phones, patient texting, reminders, reviews, scheduling and payments in one platform for dental, vet and medical practices, from $199/mo.">
 <meta name="robots" content="index, follow">
 <link id="metaCanonical" rel="canonical" href="https://defiocoupon.com/blog/weave">
 <meta property="og:type" content="article">
-<meta id="ogTitle" property="og:title" content="Weave Review 2026: Is One Platform Really Cheaper Than Five Tools?">
-<meta id="ogDesc" property="og:description" content="Weave bundles a phone system, patient texting, reminders, reviews, scheduling and payments into one platform for dental, vet, optometry and medical practices. A look at features, pricing from $199/month, and who it actually fits.">
+<meta id="ogTitle" property="og:title" content="Weave Reviews 2026: Practice Phones, Texting and Payments">
+<meta id="ogDesc" property="og:description" content="Weave reviews: phones, patient texting, reminders, reviews, scheduling and payments in one platform for dental, vet and medical practices, from $199/mo.">
 <meta id="ogImage" property="og:image" content="https://www.getweave.com/images/open-graph/fallback-light-primary.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13103A">
@@ -192,7 +192,8 @@ footer a:hover{color:#fff}
   </div>
 </footer>
 
-<script src="/assets/data.min.js?v=24"></script>
+<script src="/assets/data.min.js?v=25"></script>
+<script src="/assets/blog-seo.js?v=1"></script>
 <script>
 var postEl=document.getElementById('post');
 document.getElementById('footCats').innerHTML=CATEGORIES.map(function(c){return '<a href="/category/'+c.slug+'">'+escapeHTML(c.en)+'</a>'}).join('');
@@ -257,7 +258,11 @@ function bodyHTML(blocks, imgs){
   return html;
 }
 function setMeta(title, desc, img, slug){
-  document.getElementById('metaTitle').textContent=title+' | Defio Coupon';
+  /* Tieu de/mo ta SEO rieng (assets/blog-seo.js) neu dong 1 trong Sheet qua dai; ten web chi them khi tong <= 65 ky tu */
+  var o=(window.BLOG_SEO||{})[slug];
+  if(o){if(o[0])title=o[0];if(o[1])desc=o[1];}
+  if(desc&&desc.length>158)desc=desc.slice(0,155).replace(/\s+\S*$/,'')+'…';
+  document.getElementById('metaTitle').textContent=(title+' | Defio Coupon').length<=65?title+' | Defio Coupon':title;
   document.getElementById('ogTitle').setAttribute('content',title);
   document.getElementById('metaDesc').setAttribute('content',desc);
   document.getElementById('ogDesc').setAttribute('content',desc);
