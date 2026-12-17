@@ -150,13 +150,13 @@ html{scroll-behavior:smooth}
 </div>
 
 <main class="wrap">
-  <nav class="p-tabs" id="pTabs" aria-label="On this page"><a href="#codes">Codes</a><a href="#how">How to use</a><a href="#faq">FAQ</a><a href="#guide">Guide</a><a class="vbtn" href="https://murphyandmcneil.com?sca_ref=8558372.VFPGBlhqjQ" target="_blank" rel="nofollow noopener sponsored">Visit Murphy and McNeil</a></nav>
+  <nav class="p-tabs" id="pTabs" aria-label="On this page"><a href="#codes">Codes</a><a href="#how">How to use</a><a href="#faq">FAQ</a><a href="#guide">Guide</a><a class="vbtn" href="/go/murphy-and-mcneil?b=tab" target="_blank" rel="sponsored nofollow noopener">Visit Murphy and McNeil</a></nav>
   <div class="p-layout v2" id="pLayout">
     <div>
       <p class="panel p-desc" id="pDesc">Traditional wet shaving soaps, aftershaves and colognes. Free samples available with any soap order.</p>
       <section class="offers p-sec" id="codes" style="margin-top:0">
         <h2>Murphy and McNeil coupon codes and deals</h2>
-        <div id="offersList"><div class="panel offer-card"><div class="offer-disc"><span class="big">10%</span><span class="small">off</span></div><div style="min-width:0"><span class="offer-type">CODE</span><h3>Murphy and McNeil promo code: 10% Off</h3><div class="note"><span class="ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Verified</span><span class="excl"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" fill="currentColor" stroke="none"></path></svg>Defio exclusive</span><span>Copy the code, then paste it at checkout.</span></div></div><div class="offer-cta-group"><div class="code-preview"><span class="masked">•••IO</span><span class="full">DEFIO</span></div><button type="button" class="offer-cta code-btn" data-code="DEFIO">Get code</button><a class="offer-visit-link" href="https://murphyandmcneil.com?sca_ref=8558372.VFPGBlhqjQ" target="_blank" rel="nofollow noopener sponsored">Visit store<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div></div>
+        <div id="offersList"><div class="panel offer-card"><div class="offer-disc"><span class="big">10%</span><span class="small">off</span></div><div style="min-width:0"><span class="offer-type">CODE</span><h3>Murphy and McNeil promo code: 10% Off</h3><div class="note"><span class="ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Verified</span><span class="excl"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" fill="currentColor" stroke="none"></path></svg>Defio exclusive</span><span>Copy the code, then paste it at checkout.</span></div></div><div class="offer-cta-group"><div class="code-preview"><span class="masked">•••IO</span><span class="full">DEFIO</span></div><button type="button" class="offer-cta code-btn" data-code="DEFIO">Get code</button><a class="offer-visit-link" href="/go/murphy-and-mcneil?b=visit" target="_blank" rel="sponsored nofollow noopener">Visit store<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div></div>
       </section>
       <div id="pExtra"><section class="p-sec" id="how"><h2>How to use a Murphy and McNeil promo code</h2><ol class="panel steps"><li><span>Click Get code above and copy the code.</span></li><li><span>Open Murphy and McNeil and add your items to the cart.</span></li><li><span>Paste the code in the discount box at checkout.</span></li></ol></section><section class="p-sec" id="about"><h2>About Murphy and McNeil</h2><div class="panel prose"><p>Murphy and McNeil is a shop for traditional wet shaving: artisan shaving soaps, aftershaves, colognes and grooming products from a number of makers.</p></div></section><section class="p-sec" id="faq"><h2>Murphy and McNeil coupon FAQ</h2><div class="panel faq"><details><summary>What do I need to start wet shaving?</summary><p>A razor, a brush, a shaving soap and something for after the shave.</p></details><details><summary>Can I try a scent first?</summary><p>The store offers samples with soap orders; check the current terms.</p></details></div></section></div>
     </div>
@@ -212,13 +212,21 @@ function offerHTML(o, p, i, v){
       +'<div class="offer-cta-group">'
         +'<div class="code-preview"><span class="masked">'+escapeHTML(mask(o.code))+'</span><span class="full">'+escapeHTML(o.code)+'</span></div>'
         +'<button type="button" class="offer-cta code-btn" data-code="'+escapeHTML(o.code)+'">Get code</button>'
-        +'<a class="offer-visit-link" href="'+escapeHTML(o.url)+'" target="_blank" rel="nofollow noopener sponsored">Visit store'+ARROW+'</a>'
+        +'<a class="offer-visit-link" href="'+escapeHTML(goHref(p,o,'visit'))+'" target="_blank" rel="sponsored nofollow noopener">Visit store'+ARROW+'</a>'
       +'</div></div>';
   }
   return '<div class="panel offer-card">'+disc+info
-    +'<div class="offer-cta-group"><a class="offer-cta deal-link" href="'+escapeHTML(o.url)+'" target="_blank" rel="nofollow noopener sponsored">Get deal'+ARROW+'</a></div></div>';
+    +'<div class="offer-cta-group"><a class="offer-cta deal-link" href="'+escapeHTML(goHref(p,o,'deal'))+'" target="_blank" rel="sponsored nofollow noopener">Get deal'+ARROW+'</a></div></div>';
 }
 
+/* Link ra shop di qua /go/<id> (middleware.js dem luot bam roi chuyen 302). Id tinh giong middleware:
+   link dau tien cua shop = p.slug, link khac thu n = p.slug+'--'+n. b = nut nao (chi de thong ke). */
+function goHref(p, o, b){
+  if(!o||!o.url||!/^https?:\/\//i.test(o.url))return '#';
+  var u=[];p.offers.forEach(function(x){if(x.url&&/^https?:\/\//i.test(x.url)&&u.indexOf(x.url)===-1)u.push(x.url)});
+  var i=u.indexOf(o.url);
+  return '/go/'+encodeURIComponent(p.slug+(i>0?'--'+(i+1):''))+'?b='+b;
+}
 /* Tieu de rieng cho tung the: "AlorAir promo code: 4% Off Galaxy 85P", "AlorAir deal: Up to 24% off" */
 function offerTitle(o, p){
   var l=discLabel(o.discount);
@@ -252,7 +260,7 @@ function tabsHTML(p, v){
   if(v&&v.pol&&v.pol.length)t.push(['policies','Policies']);
   if(faqOf(p,v).length)t.push(['faq','FAQ']);
   var o=p.offers.find(function(x){return x.url&&x.url!=='#'});
-  return t.map(function(x){return '<a href="#'+x[0]+'">'+x[1]+'</a>'}).join('')+(o?'<a class="vbtn" href="'+escapeHTML(o.url)+'" target="_blank" rel="nofollow noopener sponsored">Visit '+escapeHTML(p.brand)+'</a>':'');
+  return t.map(function(x){return '<a href="#'+x[0]+'">'+x[1]+'</a>'}).join('')+(o?'<a class="vbtn" href="'+escapeHTML(goHref(p,o,'tab'))+'" target="_blank" rel="sponsored nofollow noopener">Visit '+escapeHTML(p.brand)+'</a>':'');
 }
 function similarHTML(p){
   var c=(p.categories||[]);

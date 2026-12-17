@@ -150,13 +150,13 @@ html{scroll-behavior:smooth}
 </div>
 
 <main class="wrap">
-  <nav class="p-tabs" id="pTabs" aria-label="On this page"><a href="#codes">Codes</a><a href="#faq">FAQ</a><a href="#guide">Guide</a><a class="vbtn" href="https://bandscostraps.com?sca_ref=11887759.BNorlqPnBe9u6I" target="_blank" rel="nofollow noopener sponsored">Visit BandsCo Straps</a></nav>
+  <nav class="p-tabs" id="pTabs" aria-label="On this page"><a href="#codes">Codes</a><a href="#faq">FAQ</a><a href="#guide">Guide</a><a class="vbtn" href="/go/bandsco-straps?b=tab" target="_blank" rel="sponsored nofollow noopener">Visit BandsCo Straps</a></nav>
   <div class="p-layout v2" id="pLayout">
     <div>
       <p class="panel p-desc" id="pDesc">Replacement smartwatch bands and straps for Apple Watch, Garmin, Samsung, Fitbit, OnePlus and more — leather, nylon and silicone. Up to 30% off with free worldwide shipping and 100-day returns.</p>
       <section class="offers p-sec" id="codes" style="margin-top:0">
         <h2>BandsCo Straps deals</h2>
-        <div id="offersList"><div class="panel offer-card"><div class="offer-disc"><span class="small">up to</span><span class="big">30%</span><span class="small">off</span></div><div style="min-width:0"><span class="offer-type">DEAL</span><h3>BandsCo Straps deal: Up to 30% Off</h3><div class="note"><span>No code needed. The discount applies on the store site.</span></div></div><div class="offer-cta-group"><a class="offer-cta deal-link" href="https://bandscostraps.com?sca_ref=11887759.BNorlqPnBe9u6I" target="_blank" rel="nofollow noopener sponsored">Get deal<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div></div>
+        <div id="offersList"><div class="panel offer-card"><div class="offer-disc"><span class="small">up to</span><span class="big">30%</span><span class="small">off</span></div><div style="min-width:0"><span class="offer-type">DEAL</span><h3>BandsCo Straps deal: Up to 30% Off</h3><div class="note"><span>No code needed. The discount applies on the store site.</span></div></div><div class="offer-cta-group"><a class="offer-cta deal-link" href="/go/bandsco-straps?b=deal" target="_blank" rel="sponsored nofollow noopener">Get deal<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div></div>
       </section>
       <div id="pExtra"><section class="p-sec" id="about"><h2>About BandsCo Straps</h2><div class="panel prose"><p>BandsCo Straps sells replacement watch bands in leather, nylon, silicone, rubber and metal, including Apple Watch and Garmin QuickFit bands and straps sized by lug width.</p></div></section><section class="p-sec" id="faq"><h2>BandsCo Straps coupon FAQ</h2><div class="panel faq"><details><summary>How do I know a band will fit?</summary><p>Apple Watch bands are grouped by case size. For other watches, check the connector type and measure the gap between the lugs in millimetres.</p></details><details><summary>Which material for sport?</summary><p>Silicone and nylon cope with sweat better than leather.</p></details></div></section></div>
     </div>
@@ -212,13 +212,21 @@ function offerHTML(o, p, i, v){
       +'<div class="offer-cta-group">'
         +'<div class="code-preview"><span class="masked">'+escapeHTML(mask(o.code))+'</span><span class="full">'+escapeHTML(o.code)+'</span></div>'
         +'<button type="button" class="offer-cta code-btn" data-code="'+escapeHTML(o.code)+'">Get code</button>'
-        +'<a class="offer-visit-link" href="'+escapeHTML(o.url)+'" target="_blank" rel="nofollow noopener sponsored">Visit store'+ARROW+'</a>'
+        +'<a class="offer-visit-link" href="'+escapeHTML(goHref(p,o,'visit'))+'" target="_blank" rel="sponsored nofollow noopener">Visit store'+ARROW+'</a>'
       +'</div></div>';
   }
   return '<div class="panel offer-card">'+disc+info
-    +'<div class="offer-cta-group"><a class="offer-cta deal-link" href="'+escapeHTML(o.url)+'" target="_blank" rel="nofollow noopener sponsored">Get deal'+ARROW+'</a></div></div>';
+    +'<div class="offer-cta-group"><a class="offer-cta deal-link" href="'+escapeHTML(goHref(p,o,'deal'))+'" target="_blank" rel="sponsored nofollow noopener">Get deal'+ARROW+'</a></div></div>';
 }
 
+/* Link ra shop di qua /go/<id> (middleware.js dem luot bam roi chuyen 302). Id tinh giong middleware:
+   link dau tien cua shop = p.slug, link khac thu n = p.slug+'--'+n. b = nut nao (chi de thong ke). */
+function goHref(p, o, b){
+  if(!o||!o.url||!/^https?:\/\//i.test(o.url))return '#';
+  var u=[];p.offers.forEach(function(x){if(x.url&&/^https?:\/\//i.test(x.url)&&u.indexOf(x.url)===-1)u.push(x.url)});
+  var i=u.indexOf(o.url);
+  return '/go/'+encodeURIComponent(p.slug+(i>0?'--'+(i+1):''))+'?b='+b;
+}
 /* Tieu de rieng cho tung the: "AlorAir promo code: 4% Off Galaxy 85P", "AlorAir deal: Up to 24% off" */
 function offerTitle(o, p){
   var l=discLabel(o.discount);
@@ -252,7 +260,7 @@ function tabsHTML(p, v){
   if(v&&v.pol&&v.pol.length)t.push(['policies','Policies']);
   if(faqOf(p,v).length)t.push(['faq','FAQ']);
   var o=p.offers.find(function(x){return x.url&&x.url!=='#'});
-  return t.map(function(x){return '<a href="#'+x[0]+'">'+x[1]+'</a>'}).join('')+(o?'<a class="vbtn" href="'+escapeHTML(o.url)+'" target="_blank" rel="nofollow noopener sponsored">Visit '+escapeHTML(p.brand)+'</a>':'');
+  return t.map(function(x){return '<a href="#'+x[0]+'">'+x[1]+'</a>'}).join('')+(o?'<a class="vbtn" href="'+escapeHTML(goHref(p,o,'tab'))+'" target="_blank" rel="sponsored nofollow noopener">Visit '+escapeHTML(p.brand)+'</a>':'');
 }
 function similarHTML(p){
   var c=(p.categories||[]);

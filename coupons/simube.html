@@ -150,13 +150,13 @@ html{scroll-behavior:smooth}
 </div>
 
 <main class="wrap">
-  <nav class="p-tabs" id="pTabs" aria-label="On this page"><a href="#codes">Codes</a><a href="#faq">FAQ</a><a href="#guide">Guide</a><a class="vbtn" href="https://simube.com/collections/new-arrivals?sca_ref=10716197.cNxlpW0f8toQnogG" target="_blank" rel="nofollow noopener sponsored">Visit Simube</a></nav>
+  <nav class="p-tabs" id="pTabs" aria-label="On this page"><a href="#codes">Codes</a><a href="#faq">FAQ</a><a href="#guide">Guide</a><a class="vbtn" href="/go/simube?b=tab" target="_blank" rel="sponsored nofollow noopener">Visit Simube</a></nav>
   <div class="p-layout v2" id="pLayout">
     <div>
       <p class="panel p-desc" id="pDesc">CNC aluminum quick releases, hubs and paddle modules for Fanatec bases. Same quality, half the price.</p>
       <section class="offers p-sec" id="codes" style="margin-top:0">
         <h2>Simube deals</h2>
-        <div id="offersList"><div class="panel offer-card"><div class="offer-disc"><span class="big is-word">Shop deal</span></div><div style="min-width:0"><span class="offer-type">DEAL</span><h3>Sim Racing Wheel Parts at a Fraction of OEM Prices</h3><div class="note"><span>No code needed. The discount applies on the store site.</span></div></div><div class="offer-cta-group"><a class="offer-cta deal-link" href="https://simube.com/collections/new-arrivals?sca_ref=10716197.cNxlpW0f8toQnogG" target="_blank" rel="nofollow noopener sponsored">Get deal<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div></div>
+        <div id="offersList"><div class="panel offer-card"><div class="offer-disc"><span class="big is-word">Shop deal</span></div><div style="min-width:0"><span class="offer-type">DEAL</span><h3>Sim Racing Wheel Parts at a Fraction of OEM Prices</h3><div class="note"><span>No code needed. The discount applies on the store site.</span></div></div><div class="offer-cta-group"><a class="offer-cta deal-link" href="/go/simube?b=deal" target="_blank" rel="sponsored nofollow noopener">Get deal<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div></div>
       </section>
       <div id="pExtra"><section class="p-sec" id="about"><h2>About Simube</h2><div class="panel prose"><p>Simube makes CNC aluminum parts for sim racing rigs, such as quick releases, hubs, paddle modules and dashboard displays, positioned as a cheaper alternative to big-brand accessories.</p></div></section><section class="p-sec" id="faq"><h2>Simube coupon FAQ</h2><div class="panel faq"><details><summary>Will the parts fit my wheel base?</summary><p>Check compatibility on the product page for your exact base and rim before ordering.</p></details><details><summary>What is a DDU?</summary><p>A dashboard display unit that shows speed, gear, lap times and other data from the game.</p></details></div></section></div>
     </div>
@@ -212,13 +212,21 @@ function offerHTML(o, p, i, v){
       +'<div class="offer-cta-group">'
         +'<div class="code-preview"><span class="masked">'+escapeHTML(mask(o.code))+'</span><span class="full">'+escapeHTML(o.code)+'</span></div>'
         +'<button type="button" class="offer-cta code-btn" data-code="'+escapeHTML(o.code)+'">Get code</button>'
-        +'<a class="offer-visit-link" href="'+escapeHTML(o.url)+'" target="_blank" rel="nofollow noopener sponsored">Visit store'+ARROW+'</a>'
+        +'<a class="offer-visit-link" href="'+escapeHTML(goHref(p,o,'visit'))+'" target="_blank" rel="sponsored nofollow noopener">Visit store'+ARROW+'</a>'
       +'</div></div>';
   }
   return '<div class="panel offer-card">'+disc+info
-    +'<div class="offer-cta-group"><a class="offer-cta deal-link" href="'+escapeHTML(o.url)+'" target="_blank" rel="nofollow noopener sponsored">Get deal'+ARROW+'</a></div></div>';
+    +'<div class="offer-cta-group"><a class="offer-cta deal-link" href="'+escapeHTML(goHref(p,o,'deal'))+'" target="_blank" rel="sponsored nofollow noopener">Get deal'+ARROW+'</a></div></div>';
 }
 
+/* Link ra shop di qua /go/<id> (middleware.js dem luot bam roi chuyen 302). Id tinh giong middleware:
+   link dau tien cua shop = p.slug, link khac thu n = p.slug+'--'+n. b = nut nao (chi de thong ke). */
+function goHref(p, o, b){
+  if(!o||!o.url||!/^https?:\/\//i.test(o.url))return '#';
+  var u=[];p.offers.forEach(function(x){if(x.url&&/^https?:\/\//i.test(x.url)&&u.indexOf(x.url)===-1)u.push(x.url)});
+  var i=u.indexOf(o.url);
+  return '/go/'+encodeURIComponent(p.slug+(i>0?'--'+(i+1):''))+'?b='+b;
+}
 /* Tieu de rieng cho tung the: "AlorAir promo code: 4% Off Galaxy 85P", "AlorAir deal: Up to 24% off" */
 function offerTitle(o, p){
   var l=discLabel(o.discount);
@@ -252,7 +260,7 @@ function tabsHTML(p, v){
   if(v&&v.pol&&v.pol.length)t.push(['policies','Policies']);
   if(faqOf(p,v).length)t.push(['faq','FAQ']);
   var o=p.offers.find(function(x){return x.url&&x.url!=='#'});
-  return t.map(function(x){return '<a href="#'+x[0]+'">'+x[1]+'</a>'}).join('')+(o?'<a class="vbtn" href="'+escapeHTML(o.url)+'" target="_blank" rel="nofollow noopener sponsored">Visit '+escapeHTML(p.brand)+'</a>':'');
+  return t.map(function(x){return '<a href="#'+x[0]+'">'+x[1]+'</a>'}).join('')+(o?'<a class="vbtn" href="'+escapeHTML(goHref(p,o,'tab'))+'" target="_blank" rel="sponsored nofollow noopener">Visit '+escapeHTML(p.brand)+'</a>':'');
 }
 function similarHTML(p){
   var c=(p.categories||[]);
