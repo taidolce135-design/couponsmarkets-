@@ -101,6 +101,8 @@ h1{font:600 clamp(30px,4.4vw,44px)/1.1 var(--sans);letter-spacing:-.035em;margin
 
 .body h2{font:600 25px/1.25 var(--sans);letter-spacing:-.02em;margin:42px 0 12px}
 .body p{font:400 19px/1.72 var(--serif);margin:0 0 18px}
+.body a{color:var(--violet-deep);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.body a:hover{color:var(--violet)}
 .body ul{margin:0 0 22px;padding:0;list-style:none}
 .body li{font:400 18px/1.65 var(--serif);padding:12px 0 12px 22px;border-top:1px solid var(--line);position:relative}
 .body li:last-child{border-bottom:1px solid var(--line)}
@@ -238,6 +240,13 @@ function parsePost(raw, fallbackTitle){
   if(!meta){var fp=blocks.find(function(b){return b.t==='p'});meta=fp?fp.s.slice(0,158):''}
   return {title:title,meta:meta,blocks:blocks};
 }
+/* Link nguon trong bai: [chu](https://...). Chi nhan https, mo tab moi.
+   Chu va link deu escape; phan con lai giu nguyen nhu chu thuong. */
+function inl(s){
+  var out='', re=/\[([^\[\]]{1,120})\]\((https:\/\/[^\s()<>"]+)\)/g, last=0, m;
+  while((m=re.exec(s))){out+=escapeHTML(s.slice(last,m.index))+'<a href="'+escapeHTML(m[2])+'" target="_blank" rel="noopener">'+escapeHTML(m[1])+'</a>';last=re.lastIndex}
+  return out+escapeHTML(s.slice(last));
+}
 function bodyHTML(blocks, imgs){
   var html='', open=false, h2=0, next=1;
   blocks.forEach(function(b){
@@ -247,9 +256,9 @@ function bodyHTML(blocks, imgs){
       h2++;html+='<h2>'+escapeHTML(b.s)+'</h2>';
     }else if(b.t==='li'){
       if(!open){html+='<ul>';open=true}
-      var m=b.s.match(/^([^:]{2,70}):\s(.*)$/);
-      html+='<li>'+(m?'<strong>'+escapeHTML(m[1])+':</strong> '+escapeHTML(m[2]):escapeHTML(b.s))+'</li>';
-    }else html+='<p>'+escapeHTML(b.s)+'</p>';
+      var m=b.s.match(/^([^:\[\]()]{2,70}):\s(.*)$/);
+      html+='<li>'+(m?'<strong>'+escapeHTML(m[1])+':</strong> '+inl(m[2]):inl(b.s))+'</li>';
+    }else html+='<p>'+inl(b.s)+'</p>';
   });
   if(open)html+='</ul>';
   return html;
