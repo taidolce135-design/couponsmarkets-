@@ -388,16 +388,33 @@ offersList.addEventListener('click',function(e){
   location.href=btn.dataset.go;
 },true);
 attachCodeEvents(offersList);
-/* Tab moi mo tu "Get code": hien ma da chon, keo toi the do, ghi chu shop da mo o tab kia */
-var REVEAL=(location.search.match(/[?&]reveal=(\d+)/)||[])[1];
+/* Tab moi mo tu "Get code": hien TAT CA ma cua trang (anh dan 17/12/2026: khach lay them ma thi chi bam Copy,
+   khong bi nhay sang shop them lan nao). Ma vua bam duoc to vien, keo toi, thu copy; ghi chu shop da mo o tab kia.
+   Nho trong sessionStorage cua tab: tai lai trang van hien het ma. */
+var REVEAL=(location.search.match(/[?&]reveal=(\d+)/)||[])[1], RKEY='defio_rev:'+location.pathname, revealDone=false;
+try{if(REVEAL!=null)sessionStorage.setItem(RKEY,'1')}catch(x){}
+function revealedBefore(){try{return sessionStorage.getItem(RKEY)==='1'}catch(x){return false}}
+function revealAll(){
+  var t=UI[lang], box=offersList.querySelector('.more-box');
+  if(box){box.hidden=false;var mb=offersList.querySelector('.more-btn');if(mb)mb.remove();}
+  [].forEach.call(offersList.querySelectorAll('.code-btn'),function(b){
+    if(b.classList.contains('revealed'))return;
+    var c=b.closest('.offer-card'); b.classList.add('revealed'); b.textContent=t.copy;
+    var pv=c&&c.querySelector('.code-preview'), vl=c&&c.querySelector('.offer-visit-link');
+    if(pv)pv.classList.add('revealed'); if(vl)vl.classList.add('revealed');
+  });
+}
 function applyReveal(){
+  if(REVEAL==null&&!revealedBefore())return;
+  revealAll();
   if(REVEAL==null)return;
   var b=offersList.querySelectorAll('.code-btn')[+REVEAL]; if(!b)return;
-  var box=b.closest('.more-box'); if(box){box.hidden=false;var mb=offersList.querySelector('.more-btn');if(mb)mb.remove();}
-  if(!b.classList.contains('revealed'))b.click();
   var card=b.closest('.offer-card'); card.classList.add('just-revealed');
+  if(revealDone)return; /* ve lai sau khi tai du lieu: chi giu trang thai, khong copy/keo lan nua */
+  revealDone=true;
+  b.click(); /* da hien roi nen chi copy + bao */
   if(!document.getElementById('revealNote')){var n=document.createElement('div');n.id='revealNote';n.className='panel reveal-note';
-    n.innerHTML='<b>Your code is ready: <span class="rc">'+escapeHTML(b.dataset.code)+'</span></b><span>The store opened in your other tab. Copy the code and paste it at checkout.</span>';
+    n.innerHTML='<b>Your code is ready: <span class="rc">'+escapeHTML(b.dataset.code)+'</span></b><span>The store opened in your other tab. All codes on this page are shown below. Copy any code and paste it at checkout.</span>';
     offersList.parentNode.insertBefore(n,offersList);}
   card.scrollIntoView({block:'center'});
   if(history.replaceState)history.replaceState(null,'',location.pathname+location.search.replace(/[?&]reveal=\d+/,'').replace(/^&/,'?')+location.hash);
