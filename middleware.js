@@ -12,7 +12,7 @@ export const config = { matcher: ['/', '/index.md', '/mcp', '/go/:path*'] };
    - Link dich CHI lay tu Sheet (cot "Link affiliate"); KHONG BAO GIO nhan URL dich tu tham so (chong open redirect).
      Id khong co trong danh sach -> 404.
    - Luot bam gui sang Google Analytics 4 (Measurement Protocol) neu co bien moi truong GA_API_SECRET tren Vercel.
-     Thieu bien do thi van chuyen huong binh thuong, chi khong ghi. */
+     Thieu bien do thi van chuyen huong binh thuong, chi khong ghi. (Anh da dat GA_API_SECRET tren Vercel 17/12/2026.) */
 const GA_MEASUREMENT_ID = 'G-S8TKFCCYL3';
 const BOT_UA = /bot|crawl|spider|slurp|facebookexternalhit|preview|monitor|curl|wget|python|headless|lighthouse/i;
 let goCache = { at: 0, map: null };
