@@ -29,7 +29,7 @@ async function loadStores() {
     const name = String(r['Brand'] || '').trim();
     const slug = slugify(name);
     if (!slug) continue;
-    if (!map.has(slug)) map.set(slug, { store: name, url: SITE + '/site/' + slug, categories: [], offers: [] });
+    if (!map.has(slug)) map.set(slug, { store: name, url: SITE + '/coupons/' + slug, categories: [], offers: [] });
     const store = map.get(slug);
     for (const c of String(r['Category'] || '').split(',')) {
       const cat = c.trim();

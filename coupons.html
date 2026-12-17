@@ -167,9 +167,10 @@ html{scroll-behavior:smooth}
 
 <footer class="site-foot" id="siteFooter"></footer>
 
-<script src="/assets/data.min.js?v=24"></script>
+<script src="/assets/data.min.js?v=25"></script>
 <script src="/assets/defio.min.js?v=4"></script>
 <script src="/assets/shop-v2.js?v=1"></script>
+<script src="/assets/shop-info.min.js?v=3"></script>
 <script>
 var offersList=document.getElementById('offersList'), current=null, POSTS=[], ALL=[];
 var IC={
@@ -180,6 +181,15 @@ chg:'<path d="M4 20h4L19 9l-4-4L4 16z"/>',
 tag:'<path d="M3 12 12 3h8v8l-9 9z"/><circle cx="15.5" cy="8.5" r="1.3"/>'};
 function ico(k){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(IC[k]||IC.tag)+'</svg>'}
 function shopV2(p){return (window.SHOP_V2||{})[p.slug]||null}
+/* Nhan uu dai tu cot "% Giam" goc (giu hoa/thuong ten mau: "4% OFF Galaxy 85P" -> "4% Off Galaxy 85P").
+   Chi ha chu cac tu chung viet hoa toan bo; ma mau/ten rieng giu nguyen. */
+var LOW_W=/^(OFF|UP|TO|FREE|SHIPPING|STOREWIDE|SITEWIDE|FIRST|ORDER|ORDERS|OVER|SELECTED|MODELS?|STORES?|ON|YOUR|ALL|AND|WITH|FOR)$/;
+function discLabel(raw){
+  var s=String(raw||'').replace(/\s+/g,' ').trim(); if(!s)return '';
+  s=s.split(' ').map(function(w){return LOW_W.test(w)?w.toLowerCase():w}).join(' ');
+  s=s.replace(/\boff\b/,'Off').replace(/\bfree shipping\b/,'Free Shipping');
+  return s.charAt(0).toUpperCase()+s.slice(1);
+}
 
 function currentCouponSlug(){
   var parts=location.pathname.split('/').filter(Boolean);
@@ -196,7 +206,7 @@ function offerHTML(o, p, i, v){
   var d=fmtDisc(o.discount);
   var disc='<div class="offer-disc">'+(d.pre?'<span class="small">'+escapeHTML(d.pre)+'</span>':'')+'<span class="big'+(d.word?' is-word':'')+'">'+escapeHTML(d.big)+'</span>'+(d.post?'<span class="small">'+escapeHTML(d.post)+'</span>':'')+'</div>';
   var exp=v&&v.exp&&o.code?v.exp[o.code]:'', chk=v&&v.chk?'Checked '+v.chk:'Verified';
-  var info='<div style="min-width:0">'+(v&&i===0?'<span class="top-pick">Top pick</span>':'')+'<span class="offer-type">'+(o.code?'CODE':'DEAL')+'</span><h3>'+escapeHTML(p.title)+'</h3>'
+  var info='<div style="min-width:0">'+(v&&i===0?'<span class="top-pick">Top pick</span>':'')+'<span class="offer-type">'+(o.code?'CODE':'DEAL')+'</span><h3>'+escapeHTML(offerTitle(o,p))+'</h3>'
     +'<div class="note">'+(o.code?'<span class="ok">'+CHECK+escapeHTML(chk)+'</span>':'')+(exp?'<span>Ends '+escapeHTML(exp)+'</span>':'')+(/defio/i.test(o.code||'')?'<span class="excl">'+STAR+'Defio exclusive</span>':'')+'<span>'+(o.code?'Copy the code, then paste it at checkout.':'No code needed. The discount applies on the store site.')+'</span></div></div>';
   if(o.code){
     return '<div class="panel offer-card">'+disc+info
@@ -210,6 +220,12 @@ function offerHTML(o, p, i, v){
     +'<div class="offer-cta-group"><a class="offer-cta deal-link" href="'+escapeHTML(o.url)+'" target="_blank" rel="nofollow noopener sponsored">Get deal'+ARROW+'</a></div></div>';
 }
 
+/* Tieu de rieng cho tung the: "AlorAir promo code: 4% Off Galaxy 85P", "AlorAir deal: Up to 24% off" */
+function offerTitle(o, p){
+  var l=discLabel(o.discount);
+  if(o.code)return p.brand+' promo code'+(l?': '+l:'');
+  return l?p.brand+' deal: '+l:p.title;
+}
 function offersHTML(p, v){
   var h=p.offers.map(function(o,i){return offerHTML(o,p,i,v)});
   if(h.length<=3)return h.join('');
@@ -218,16 +234,24 @@ function offersHTML(p, v){
 function extraHTML(p, v){
   var h='';
   if(v&&v.deals&&v.deals.length)h+='<section class="p-sec" id="deals"><h2>Deals without a code</h2><div class="dl-grid">'+v.deals.map(function(x){return '<div class="panel dl-item">'+ico(x[0])+'<b>'+escapeHTML(x[1])+'</b><span>'+escapeHTML(x[2])+'</span></div>'}).join('')+'</div></section>';
-  if(codeOf(p))h+='<section class="p-sec" id="how"><h2>How to use a '+escapeHTML(p.brand)+' promo code</h2><ol class="panel steps"><li><span>Click Get code above and copy the code.</span></li><li><span>Open '+escapeHTML(p.brand)+' and add your items to the cart.</span></li><li><span>Paste the code in the discount box at checkout.</span></li></ol></section>';
+  if(codeOf(p))h+='<section class="p-sec" id="how"><h2>How to use '+(/^[aeiou]/i.test(p.brand)?'an ':'a ')+escapeHTML(p.brand)+' promo code</h2><ol class="panel steps"><li><span>Click Get code above and copy the code.</span></li><li><span>Open '+escapeHTML(p.brand)+' and add your items to the cart.</span></li><li><span>Paste the code in the discount box at checkout.</span></li></ol></section>';
   if(v&&v.pol&&v.pol.length)h+='<section class="p-sec" id="policies"><h2>'+escapeHTML(p.brand)+' policies at a glance</h2><div class="pol-grid">'+v.pol.map(function(x){return '<div class="panel pol-item">'+ico(x[0])+'<b>'+escapeHTML(x[1])+'</b><span>'+escapeHTML(x[2])+'</span></div>'}).join('')+'</div></section>';
-  if(v&&v.f&&v.f.length)h+='<section class="p-sec" id="faq"><h2>'+escapeHTML(p.brand)+' coupon FAQ</h2><div class="panel faq">'+v.f.map(function(x){return '<details><summary>'+escapeHTML(x[0])+'</summary><p>'+escapeHTML(x[1])+'</p></details>'}).join('')+'</div></section>';
+  var info=shopInfo(p), fq=faqOf(p,v);
+  if(info&&info.a)h+='<section class="p-sec" id="about"><h2>About '+escapeHTML(p.brand)+'</h2><div class="panel prose"><p>'+escapeHTML(info.a)+'</p></div></section>';
+  if(fq.length)h+='<section class="p-sec" id="faq"><h2>'+escapeHTML(p.brand)+' coupon FAQ</h2><div class="panel faq">'+fq.map(function(x){return '<details><summary>'+escapeHTML(x[0])+'</summary><p>'+escapeHTML(x[1])+'</p></details>'}).join('')+'</div></section>';
   return h;
+}
+/* Gioi thieu + hoi dap tu shop-info.js (truoc day chi hien o /site/, nay gop vao trang coupon) */
+function shopInfo(p){var I=window.SHOP_INFO||{};return I[p.slug]||I[slugify(p.brand)]||null}
+function faqOf(p,v){
+  if(v&&v.f&&v.f.length)return v.f;
+  var i=shopInfo(p); return i&&i.q&&i.q.length?i.q:[];
 }
 function tabsHTML(p, v){
   var t=[['codes','Codes']];
   if(codeOf(p))t.push(['how','How to use']);
   if(v&&v.pol&&v.pol.length)t.push(['policies','Policies']);
-  if(v&&v.f&&v.f.length)t.push(['faq','FAQ']);
+  if(faqOf(p,v).length)t.push(['faq','FAQ']);
   var o=p.offers.find(function(x){return x.url&&x.url!=='#'});
   return t.map(function(x){return '<a href="#'+x[0]+'">'+x[1]+'</a>'}).join('')+(o?'<a class="vbtn" href="'+escapeHTML(o.url)+'" target="_blank" rel="nofollow noopener sponsored">Visit '+escapeHTML(p.brand)+'</a>':'');
 }
@@ -265,18 +289,19 @@ function renderSide(){
 
 function renderProduct(p){
   current=p;
-  var brandUrl='/site/'+slugify(p.brand);
-  document.getElementById('crumbBrand').textContent=p.brand;document.getElementById('crumbBrand').style.display='';
-  document.getElementById('crumbBrand').href=brandUrl;
-  document.getElementById('crumbTitle').textContent=p.title;
+  /* Trang /site/ da gop vao /coupons/ (17/12/2026): duong dan la Home > Danh muc > Shop */
+  var cat=(p.categories||[])[0]||'other', catUrl='/category/'+cat, catName=categoryLabel(cat), crumbName=p.brand+' coupons';
+  document.getElementById('crumbBrand').textContent=catName;document.getElementById('crumbBrand').style.display='';
+  document.getElementById('crumbBrand').href=catUrl;
+  document.getElementById('crumbTitle').textContent=crumbName;
   var init=escapeHTML(p.brand.charAt(0));
   var logo=p.logo?'<img class="plogo" src="'+escapeHTML(p.logo)+'" alt="'+escapeHTML(p.brand)+' logo" onerror="this.outerHTML=\'<span class=&quot;plogo fb&quot;>'+init+'</span>\'">':'<span class="plogo fb">'+init+'</span>';
   var n=p.offers.length, v=shopV2(p), hasCode=!!codeOf(p);
   var mon=new Date().toLocaleString('en-US',{month:'long',year:'numeric'}), mS=new Date().toLocaleString('en-US',{month:'short',year:'numeric'});
   var fc=p.offers.find(function(o){return o.code}), d0=fc?fmtDisc(fc.discount):null;
-  var bestTxt=d0?((d0.pre?d0.pre+' ':'')+d0.big+(d0.post?' '+d0.post:'')).replace(/\s+/g,' ').trim():'';
+  var bestTxt=fc?discLabel(fc.discount):'';
   var h1=p.brand+(hasCode?' coupon codes and promo codes, ':' promo codes and deals, ')+mon;
-  var meta='<a href="'+brandUrl+'"><strong>'+escapeHTML(p.brand)+'</strong></a>'+(bestTxt?' · Best code: '+escapeHTML(bestTxt):'')
+  var meta='<strong>'+escapeHTML(p.brand)+'</strong>'+(bestTxt?' · Best code: '+escapeHTML(bestTxt):'')
     +(v&&v.chk?' · Checked '+escapeHTML(v.chk):(hasCode?' · <span class="ok">Verified</span>':''))+(v&&v.hero?' · '+escapeHTML(v.hero):'')+(!hasCode?' · '+n+(n===1?' offer':' offers'):'');
   document.getElementById('pHero').innerHTML=logo+'<div><h1>'+escapeHTML(h1)+'</h1><div class="meta">'+meta+'</div></div>';
   var desc=document.getElementById('pDesc'); desc.textContent=p.desc; desc.hidden=!p.desc;
@@ -289,8 +314,19 @@ function renderProduct(p){
   renderSide();
 
   var url=location.origin+'/coupons/'+p.slug;
-  var bestT=bestTxt.replace(/\s+(over|on|for|with|when|at|sitewide|storewide|orders?|your|first)\b.*$/i,'').replace(/\boff\b/i,'Off'); if(bestT)bestT=bestT.charAt(0).toUpperCase()+bestT.slice(1);
-  var title=p.brand+(hasCode?' Coupon Code'+(bestT?': '+bestT:'')+' Promo Code, ':' Promo Codes and Deals, ')+mS+' | Defio Coupon';
+  /* Tieu de <= 65 ky tu (Google cat khoang 60-65): thu tu dai den ngan, lay mau dau tien vua */
+  var bestT=fc?discLabel(fc.discount).replace(/\s+(over|on|for|with|when|at|sitewide|storewide|orders?|your|first)\b.*$/i,''):'';
+  var bestS=bestT.replace(/^(.*?\bOff)\b.*$/,'$1');
+  var tc=hasCode?[
+    p.brand+' Coupon Code'+(bestT?': '+bestT:'')+' Promo Code, '+mS+' | Defio Coupon',
+    p.brand+' Coupon Code'+(bestT?': '+bestT:'')+', '+mS+' | Defio Coupon',
+    p.brand+' Coupon Code'+(bestS?': '+bestS:'')+', '+mS+' | Defio Coupon',
+    p.brand+' Coupon Code'+(bestS?': '+bestS:'')+', '+mS,
+    p.brand+' Coupon Code, '+mS]:[
+    p.brand+' Promo Codes and Deals, '+mS+' | Defio Coupon',
+    p.brand+' Promo Codes, '+mS+' | Defio Coupon',
+    p.brand+' Promo Codes and Deals, '+mS];
+  var title=tc.find(function(t){return t.length<=65})||tc[tc.length-1];
   var metaDesc=v&&v.d?v.d:(hasCode?'Latest '+p.brand+' coupon code and promo codes for '+mon+(bestTxt?': '+bestTxt:'')+'. Reveal the '+p.brand+' discount code, copy it and paste it at checkout.':'Current '+p.brand+' promo codes and deals for '+mon+'. '+(p.desc||''));
   if(metaDesc.length>158)metaDesc=metaDesc.slice(0,155).replace(/\s+\S*$/,'')+'…';
   document.getElementById('metaTitle').textContent=title;
@@ -305,12 +341,13 @@ function renderProduct(p){
     "@context":"https://schema.org","@type":"BreadcrumbList",
     "itemListElement":[
       {"@type":"ListItem","position":1,"name":"Home","item":location.origin+'/'},
-      {"@type":"ListItem","position":2,"name":p.brand,"item":location.origin+brandUrl},
-      {"@type":"ListItem","position":3,"name":p.title,"item":url}
+      {"@type":"ListItem","position":2,"name":catName,"item":location.origin+catUrl},
+      {"@type":"ListItem","position":3,"name":crumbName,"item":url}
     ]
   },'breadcrumb-jsonld');
   var fq=document.getElementById('faq-jsonld'); if(fq)fq.remove();
-  if(v&&v.f&&v.f.length)injectJsonLd({"@context":"https://schema.org","@type":"FAQPage","mainEntity":v.f.map(function(q){return {"@type":"Question","name":q[0],"acceptedAnswer":{"@type":"Answer","text":q[1]}}})},'faq-jsonld');
+  var fqs=faqOf(p,v);
+  if(fqs.length)injectJsonLd({"@context":"https://schema.org","@type":"FAQPage","mainEntity":fqs.map(function(q){return {"@type":"Question","name":q[0],"acceptedAnswer":{"@type":"Answer","text":q[1]}}})},'faq-jsonld');
 }
 
 function renderNotFound(){

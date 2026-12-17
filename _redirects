@@ -1,4 +1,4 @@
-/site/*     /site.html      200
+/site/*     /coupons/:splat 301
 /product/*  /coupons/:splat 301
 /coupons/*  /coupons.html   200
 /category/* /category.html  200

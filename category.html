@@ -44,6 +44,10 @@
 .cat-chips a:hover{border-color:var(--violet)}
 .cat-chips a[aria-current="page"]{background:var(--violet-soft);border-color:var(--violet);color:var(--violet-deep)}
 .cat-chips svg.i{width:16px;height:16px;color:var(--ink-soft)}
+#catStores{margin-top:22px}
+.cat-stores h3{font-size:16px;margin:16px 0 4px}
+.cat-stores h3 a{color:var(--violet-deep)}
+.cat-stores p{margin:0}
 </style>
 </head>
 <body>
@@ -66,13 +70,15 @@
     </div>
     <button class="more" id="more" hidden>Show more codes</button>
   </section>
+  <div id="catStores"></div>
   <div id="catAbout"></div>
 </main>
 
 <footer class="site-foot" id="siteFooter"></footer>
 
-<script src="/assets/data.min.js?v=24"></script>
+<script src="/assets/data.min.js?v=25"></script>
 <script src="/assets/defio.min.js?v=4"></script>
+<script src="/assets/shop-info.min.js?v=3"></script>
 <script>
 var STEP=20, shown=STEP, LIST=[];
 /* Huong dan ngan cho tung danh muc. Khong ghi ma hay muc giam. */
@@ -118,7 +124,9 @@ if(!cat){
   document.getElementById('rows').removeAttribute('aria-busy');
   document.getElementById('rows').innerHTML='<div class="state"><a href="/">Browse all current codes</a></div>';
 }else{
-  var title=cat.en+' Coupons & Promo Codes 2026 | Defio Coupon';
+  var mS=new Date().toLocaleString('en-US',{month:'short',year:'numeric'}), mon=new Date().toLocaleString('en-US',{month:'long',year:'numeric'});
+  var tc=[cat.en+' Coupons & Promo Codes, '+mS+' | Defio Coupon',cat.en+' Coupons & Promo Codes | Defio Coupon',cat.en+' Coupons & Promo Codes, '+mS];
+  var title=tc.find(function(t){return t.length<=65})||tc[tc.length-1];
   var desc='Verified '+cat.en+' coupons and promo codes from independent brands, updated regularly. Click to reveal and save.';
   var url=location.origin+'/category/'+slug;
   document.getElementById('metaTitle').textContent=title;
@@ -136,6 +144,18 @@ if(!cat){
     LIST=groupToProducts(data.coupons).filter(function(p){return p.categories.indexOf(slug)!==-1}).reverse();
     document.getElementById('rows').removeAttribute('aria-busy');
     render();
+    /* Mo ta + doan mo dau theo tu khoa "<danh muc> coupons / promo codes / discount codes", ghi ten shop that */
+    if(LIST.length){
+      var names=LIST.map(function(p){return p.brand}), few=names.slice(0,3), cl=cat.en.toLowerCase();
+      var list=few.length>1?few.slice(0,-1).join(', ')+' and '+few[few.length-1]:few[0];
+      var d2=cat.en+' coupons, promo codes and discount codes for '+mon+' from '+LIST.length+(LIST.length===1?' store':' stores')+', including '+list+'.';
+      if(d2.length<=158){desc=d2;document.getElementById('metaDesc').setAttribute('content',desc);}
+      document.getElementById('catSub').textContent=LIST.length+' '+cl+' coupons, promo codes and deals from stores such as '+list+'. Updated '+mon+'.';
+      var I=window.SHOP_INFO||{};
+      document.getElementById('catStores').innerHTML='<div class="panel prose cat-stores"><h2>'+escapeHTML(cat.en)+' stores with coupon codes</h2>'
+        +LIST.map(function(p){var a=(I[p.slug]||I[slugify(p.brand)]||{}).a||p.desc||'', s=(a.match(/^.*?[.!?](\s|$)/)||[a])[0].trim();
+          return '<h3><a href="/coupons/'+encodeURIComponent(p.slug)+'">'+escapeHTML(p.brand)+' coupons</a></h3>'+(s?'<p>'+escapeHTML(s)+'</p>':'')}).join('')+'</div>';
+    }
     if(LIST.length)injectJsonLd({"@context":"https://schema.org","@type":"CollectionPage","name":title,"url":url,
       "mainEntity":{"@type":"ItemList","itemListElement":LIST.map(function(p,i){return {"@type":"ListItem","position":i+1,"name":p.title,"url":location.origin+'/coupons/'+p.slug}})}},'category-jsonld');
   },function(){if(!prebuilt)document.getElementById('rows').innerHTML='<div class="state">Codes could not load. Refresh the page to try again.</div>';});

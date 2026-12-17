@@ -84,7 +84,7 @@ $categorySlugs = @(
 $urls = @()
 $urls += "  <url>`n    <loc>$BaseUrl/</loc>`n    <lastmod>$today</lastmod>`n    <changefreq>daily</changefreq>`n    <priority>1.0</priority>`n  </url>"
 
-foreach ($slug in @("about","privacy-policy","terms-of-use","contact")) {
+foreach ($slug in @("about","security","privacy-policy","terms-of-use","contact")) {
     $urls += "  <url>`n    <loc>$BaseUrl/$slug</loc>`n    <lastmod>$today</lastmod>`n    <changefreq>monthly</changefreq>`n    <priority>0.3</priority>`n  </url>"
 }
 
@@ -92,14 +92,10 @@ foreach ($slug in $categorySlugs) {
     $urls += "  <url>`n    <loc>$BaseUrl/category/$slug</loc>`n    <lastmod>$today</lastmod>`n    <changefreq>weekly</changefreq>`n    <priority>0.5</priority>`n  </url>"
 }
 
-foreach ($b in $brands) {
-    $slug = Slugify $b
-    if ($slug -eq "") { continue }
-    $urls += "  <url>`n    <loc>$BaseUrl/site/$slug</loc>`n    <lastmod>$today</lastmod>`n    <changefreq>weekly</changefreq>`n    <priority>0.7</priority>`n  </url>"
-}
+# /site/<shop> da gop vao /coupons/<shop> (chuyen huong 301 trong vercel.json, 17/12/2026) nen khong dua vao sitemap
 
 foreach ($slug in $couponSlugs) {
-    $urls += "  <url>`n    <loc>$BaseUrl/coupons/$slug</loc>`n    <lastmod>$today</lastmod>`n    <changefreq>weekly</changefreq>`n    <priority>0.6</priority>`n  </url>"
+    $urls += "  <url>`n    <loc>$BaseUrl/coupons/$slug</loc>`n    <lastmod>$today</lastmod>`n    <changefreq>weekly</changefreq>`n    <priority>0.8</priority>`n  </url>"
 }
 
 $urls += "  <url>`n    <loc>$BaseUrl/blog</loc>`n    <lastmod>$today</lastmod>`n    <changefreq>weekly</changefreq>`n    <priority>0.5</priority>`n  </url>"
@@ -117,5 +113,5 @@ $($urls -join "`n")
 "@
 
 $outPath = Join-Path $PSScriptRoot "sitemap.xml"
-$xml | Set-Content -Path $outPath -Encoding utf8
+[IO.File]::WriteAllText($outPath, $xml, (New-Object Text.UTF8Encoding($false)))  # khong BOM
 Write-Host "Da ghi $outPath voi $($urls.Count) URL (1 trang chu, 4 trang tinh, 12 danh muc, $($brands.Count) cua hang, $($couponSlugs.Count) san pham, $($blogSlugs.Count) bai blog)."
