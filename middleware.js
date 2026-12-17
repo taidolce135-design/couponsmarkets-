@@ -4,7 +4,92 @@
    3. "/mcp"                         -> may chu MCP chi doc (tim shop)
    Du lieu lay truc tiep tu Google Sheet nen them shop la tu cap nhat.
    KHONG tra ve ma coupon: nguoi mua phai mo trang Defio de giu tracking affiliate. */
-export const config = { matcher: ['/', '/index.md', '/mcp'] };
+export const config = { matcher: ['/', '/index.md', '/mcp', '/go/:path*'] };
+
+/* ===== /go/<id>: link chuyen huong noi bo co dem luot bam (them 17/12/2026) =====
+   - <id> = ten trang coupon cua shop (vd /go/alorair), tinh GIONG HET groupToProducts() trong assets/data.js.
+     Shop co nhieu link khac nhau thi link thu 2, 3... la <id>--2, <id>--3.
+   - Link dich CHI lay tu Sheet (cot "Link affiliate"); KHONG BAO GIO nhan URL dich tu tham so (chong open redirect).
+     Id khong co trong danh sach -> 404.
+   - Luot bam gui sang Google Analytics 4 (Measurement Protocol) neu co bien moi truong GA_API_SECRET tren Vercel.
+     Thieu bien do thi van chuyen huong binh thuong, chi khong ghi. (Anh da dat GA_API_SECRET tren Vercel 17/12/2026.) */
+const GA_MEASUREMENT_ID = 'G-S8TKFCCYL3';
+const BOT_UA = /bot|crawl|spider|slurp|facebookexternalhit|preview|monitor|curl|wget|python|headless|lighthouse/i;
+let goCache = { at: 0, map: null };
+
+async function loadGoLinks() {
+  if (goCache.map && Date.now() - goCache.at < 5 * 60 * 1000) return goCache.map;
+  const res = await fetch(SHEET);
+  if (!res.ok) throw new Error('sheet ' + res.status);
+  const rows = await res.json();
+  const groups = {}, order = [];
+  for (const r of rows) {
+    const brand = String(r['Brand'] || '').trim();
+    if (!brand) continue;
+    const ps = String(r['Mã sản phẩm'] || '').trim();
+    const title = String(r['Tiêu đề tiếng Anh'] || '').trim();
+    const code = String(r['Mã Coupon'] || '').trim();
+    const url = String(r['Link affiliate'] || '').trim() || '#';
+    const key = slugify(brand) + '--' + (ps ? slugify(ps) : slugify(title));
+    if (!groups[key]) { groups[key] = { brand, ps, urls: [], hasOffer: false }; order.push(key); }
+    const g = groups[key];
+    if (!g.ps && ps) g.ps = ps;
+    if (code || url !== '#') {
+      g.hasOffer = true;
+      if (/^https?:\/\//i.test(url) && !g.urls.includes(url)) g.urls.push(url);
+    }
+  }
+  const used = {}, map = new Map();
+  for (const k of order) {
+    const g = groups[k];
+    const base = slugify(g.brand) + (g.ps ? '-' + slugify(g.ps) : '');
+    let slug = base, n = 2;
+    while (used[slug]) { slug = base + '-' + n; n++; }
+    used[slug] = true;
+    if (!g.hasOffer) continue;
+    g.urls.forEach((u, i) => map.set(i ? slug + '--' + (i + 1) : slug, { url: u, store: g.brand }));
+  }
+  goCache = { at: Date.now(), map };
+  return map;
+}
+
+function gaClientId(request) {
+  const m = (request.headers.get('cookie') || '').match(/(?:^|;\s*)_ga=GA\d\.\d\.(\d+\.\d+)/);
+  return m ? m[1] : Math.floor(Math.random() * 2147483647) + '.' + Math.floor(Date.now() / 1000);
+}
+
+async function logGoClick(request, id, store) {
+  const secret = process.env.GA_API_SECRET;
+  if (!secret) { console.log('go-click', id); return; }
+  let source = '';
+  try { const ref = new URL(request.headers.get('referer') || ''); if (ref.hostname.endsWith('defiocoupon.com')) source = ref.pathname; } catch (e) {}
+  const btn = (new URL(request.url).searchParams.get('b') || '').replace(/[^a-z]/g, '').slice(0, 12);
+  const body = {
+    client_id: gaClientId(request),
+    events: [{ name: 'affiliate_click', params: { link_id: id, store: store.slice(0, 100), source_page: source.slice(0, 100) || '(direct)', button: btn || '(none)', engagement_time_msec: 1 } }]
+  };
+  try {
+    await fetch('https://www.google-analytics.com/mp/collect?measurement_id=' + GA_MEASUREMENT_ID + '&api_secret=' + encodeURIComponent(secret),
+      { method: 'POST', body: JSON.stringify(body) });
+  } catch (e) { console.log('go-click ga error', e && e.message); }
+}
+
+async function handleGo(request, context) {
+  const noIndex = { 'X-Robots-Tag': 'noindex, nofollow', 'Cache-Control': 'no-store' };
+  let id = '';
+  try { id = decodeURIComponent(new URL(request.url).pathname.slice(4)).toLowerCase().replace(/\/+$/, ''); } catch (e) {}
+  if (!/^[a-z0-9-]{1,80}$/.test(id)) return new Response('Not found', { status: 404, headers: { ...noIndex, 'Content-Type': 'text/plain; charset=utf-8' } });
+  let link;
+  try { link = (await loadGoLinks()).get(id); }
+  catch (e) { return new Response('Temporarily unavailable', { status: 503, headers: { ...noIndex, 'Retry-After': '30' } }); }
+  if (!link) return new Response('Not found', { status: 404, headers: { ...noIndex, 'Content-Type': 'text/plain; charset=utf-8' } });
+  const ua = request.headers.get('user-agent') || '';
+  if (request.method === 'GET' && ua && !BOT_UA.test(ua)) {
+    const p = logGoClick(request, id, link.store);
+    if (context && typeof context.waitUntil === 'function') context.waitUntil(p); else await p;
+  }
+  return new Response(null, { status: 302, headers: { ...noIndex, Location: link.url } });
+}
 
 const SITE = 'https://defiocoupon.com';
 const SHEET = 'https://opensheet.elk.sh/1jzl1UmcEQBO-LJuOtzLkAiZ1xm5UjjR5v2qOJL3OQ3A/M%C3%A3%20Coupon';
@@ -130,8 +215,9 @@ async function handleMcp(request) {
   return rpcError(msg.id, -32601, 'Method not found');
 }
 
-export default async function middleware(request) {
+export default async function middleware(request, context) {
   const path = new URL(request.url).pathname;
+  if (path.startsWith('/go/')) return handleGo(request, context);
   if (path === '/mcp') return handleMcp(request);
 
   const wantsMarkdown = path === '/index.md' || /text\/markdown/i.test(request.headers.get('accept') || '');
