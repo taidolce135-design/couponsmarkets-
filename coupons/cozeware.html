@@ -73,6 +73,11 @@
 .offer-visit-link{display:none;align-items:center;justify-content:center;gap:6px;height:42px;border-radius:10px;border:1.5px solid var(--violet);color:var(--violet);font-weight:600;font-size:14px}
 .offer-visit-link.revealed{display:flex}
 .offer-visit-link:hover{background:var(--violet-soft)}
+.offer-card.just-revealed{outline:2px solid var(--violet);outline-offset:2px}
+.reveal-note{display:flex;flex-direction:column;gap:4px;padding:14px 18px;margin:0 0 14px;background:var(--violet-soft);border-color:var(--violet)}
+.reveal-note b{font-weight:600}
+.reveal-note .rc{font-family:var(--mono);letter-spacing:.05em;color:var(--violet-deep)}
+.reveal-note span:last-child{font-size:14px;color:var(--ink-soft)}
 
 .p-image{overflow:hidden;margin-bottom:16px}
 .p-image img{width:100%;aspect-ratio:4/3;object-fit:contain;background:var(--page)}
@@ -156,7 +161,7 @@ html{scroll-behavior:smooth}
       <p class="panel p-desc" id="pDesc">Looking for a Cozeware coupon code or a Cozeware mini split discount code? We checked two Cozeware promo codes on 16 December 2026: up to 20% off, ending 30 December 2026, and 5% off, ending 31 December 2026. They apply to Cozeware's ductless mini split heat pumps, from the 9,000 BTU Enduring at $389.99 to multi-zone systems, and shipping is free on all orders.</p>
       <section class="offers p-sec" id="codes" style="margin-top:0">
         <h2>Cozeware coupon codes and deals</h2>
-        <div id="offersList"><div class="panel offer-card"><div class="offer-disc"><span class="small">up to</span><span class="big">20%</span><span class="small">off</span></div><div style="min-width:0"><span class="top-pick">Top pick</span><span class="offer-type">CODE</span><h3>Cozeware promo code: Up to 20% Off</h3><div class="note"><span class="ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Checked 16 Dec 2026</span><span>Ends 30 Dec 2026</span><span>Copy the code, then paste it at checkout.</span></div></div><div class="offer-cta-group"><div class="code-preview"><span class="masked">••••20</span><span class="full">AWIN20</span></div><button type="button" class="offer-cta code-btn" data-code="AWIN20">Get code</button><a class="offer-visit-link" href="/go/cozeware?b=visit" target="_blank" rel="sponsored nofollow noopener">Visit store<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div><div class="panel offer-card"><div class="offer-disc"><span class="big">5%</span><span class="small">off</span></div><div style="min-width:0"><span class="offer-type">CODE</span><h3>Cozeware promo code: 5% Off</h3><div class="note"><span class="ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Checked 16 Dec 2026</span><span>Ends 31 Dec 2026</span><span>Copy the code, then paste it at checkout.</span></div></div><div class="offer-cta-group"><div class="code-preview"><span class="masked">••••99</span><span class="full">AWIN99</span></div><button type="button" class="offer-cta code-btn" data-code="AWIN99">Get code</button><a class="offer-visit-link" href="/go/cozeware?b=visit" target="_blank" rel="sponsored nofollow noopener">Visit store<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div></div>
+        <div id="offersList"><div class="panel offer-card"><div class="offer-disc"><span class="small">up to</span><span class="big">20%</span><span class="small">off</span></div><div style="min-width:0"><span class="top-pick">Top pick</span><span class="offer-type">CODE</span><h3>Cozeware promo code: Up to 20% Off</h3><div class="note"><span class="ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Checked 16 Dec 2026</span><span>Ends 30 Dec 2026</span><span>Copy the code, then paste it at checkout.</span></div></div><div class="offer-cta-group"><div class="code-preview"><span class="masked">••••20</span><span class="full">AWIN20</span></div><button type="button" class="offer-cta code-btn" data-code="AWIN20" data-go="/go/cozeware?b=code">Get code</button><a class="offer-visit-link" href="/go/cozeware?b=visit" target="_blank" rel="sponsored nofollow noopener">Visit store<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div><div class="panel offer-card"><div class="offer-disc"><span class="big">5%</span><span class="small">off</span></div><div style="min-width:0"><span class="offer-type">CODE</span><h3>Cozeware promo code: 5% Off</h3><div class="note"><span class="ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Checked 16 Dec 2026</span><span>Ends 31 Dec 2026</span><span>Copy the code, then paste it at checkout.</span></div></div><div class="offer-cta-group"><div class="code-preview"><span class="masked">••••99</span><span class="full">AWIN99</span></div><button type="button" class="offer-cta code-btn" data-code="AWIN99" data-go="/go/cozeware?b=code">Get code</button><a class="offer-visit-link" href="/go/cozeware?b=visit" target="_blank" rel="sponsored nofollow noopener">Visit store<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div></div>
       </section>
       <div id="pExtra"><section class="p-sec" id="deals"><h2>Deals without a code</h2><div class="dl-grid"><div class="panel dl-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3z"></path><path d="M14 10h4l3 3v3h-7z"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg><b>Free shipping</b><span>On all orders; indoor and outdoor units ship separately.</span></div><div class="panel dl-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12 12 3h8v8l-9 9z"></path><circle cx="15.5" cy="8.5" r="1.3"></circle></svg><b>Pay over time</b><span>Product pages show 4 interest-free payments at checkout.</span></div></div></section><section class="p-sec" id="how"><h2>How to use a Cozeware promo code</h2><ol class="panel steps"><li><span>Click Get code above and copy the code.</span></li><li><span>Open Cozeware and add your items to the cart.</span></li><li><span>Paste the code in the discount box at checkout.</span></li></ol></section><section class="p-sec" id="policies"><h2>Cozeware policies at a glance</h2><div class="pol-grid"><div class="panel pol-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3z"></path><path d="M14 10h4l3 3v3h-7z"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg><b>Shipping</b><span>Free, about 3 to 5 days</span></div><div class="panel pol-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"></path><path d="M4 9h10a6 6 0 0 1 0 12h-3"></path></svg><b>Returns</b><span>30 days (site banner)</span></div><div class="panel pol-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><b>Warranty</b><span>7 yr compressor, 5 yr parts</span></div><div class="panel pol-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"></path></svg><b>DIY install</b><span>Install damage not covered</span></div></div></section><section class="p-sec" id="about"><h2>About Cozeware</h2><div class="panel prose"><p>Cozeware sells ductless mini split heat pumps from 9,000 to 24,000 BTU in 115V and 230V versions, multi-zone systems with up to four indoor heads, and a ducted central system, all using R32 refrigerant.</p></div></section><section class="p-sec" id="faq"><h2>Cozeware coupon FAQ</h2><div class="panel faq"><details><summary>Does Cozeware have a coupon code right now?</summary><p>Yes. On 16 December 2026 we checked two Cozeware coupon codes: up to 20% off until 30 December 2026 and 5% off until 31 December 2026.</p></details><details><summary>Does Cozeware offer free shipping?</summary><p>Yes. The site advertises free shipping on all orders, and the indoor and outdoor units can arrive on different days.</p></details><details><summary>When do the Cozeware promo codes expire?</summary><p>According to the affiliate network on 16 December 2026, the up to 20% off code ends on 30 December 2026 and the 5% off code on 31 December 2026. The exact saving shows at checkout.</p></details><details><summary>Is a Cozeware mini split DIY?</summary><p>Partly. Mounting is manageable for a handy owner, but the lines must be vacuumed and each unit needs a dedicated circuit. Damage from installation is not covered by the warranty.</p></details><details><summary>Is Cozeware a good brand?</summary><p>Most owners rate it well: 106 of 123 Trustpilot reviews were four or five stars on 17 December 2026. Complaints focus on installation help, shipping damage and support.</p></details></div></section></div>
     </div>
@@ -211,7 +216,7 @@ function offerHTML(o, p, i, v){
     return '<div class="panel offer-card">'+disc+info
       +'<div class="offer-cta-group">'
         +'<div class="code-preview"><span class="masked">'+escapeHTML(mask(o.code))+'</span><span class="full">'+escapeHTML(o.code)+'</span></div>'
-        +'<button type="button" class="offer-cta code-btn" data-code="'+escapeHTML(o.code)+'">Get code</button>'
+        +'<button type="button" class="offer-cta code-btn" data-code="'+escapeHTML(o.code)+'" data-go="'+escapeHTML(goHref(p,o,'code'))+'">Get code</button>'
         +'<a class="offer-visit-link" href="'+escapeHTML(goHref(p,o,'visit'))+'" target="_blank" rel="sponsored nofollow noopener">Visit store'+ARROW+'</a>'
       +'</div></div>';
   }
@@ -365,7 +370,38 @@ function renderNotFound(){
   offersList.innerHTML='<div class="panel state">This deal may have expired. <a href="/">Browse all current codes</a></div>';
 }
 
+/* Bam "Get code" (anh duyet 17/12/2026, kieu RetailMeNot/CouponBirds):
+   1) mo TAB MOI la chinh trang nay voi ?reveal=<so thu tu ma> -> tab moi hien san ma;
+   2) TAB DANG XEM chuyen sang shop qua /go/<id> (dem luot bam + giu hoa hong).
+   Phai mo tab moi TRUOC roi moi chuyen trang, ca hai ngay trong cu bam (Chrome chi chan tab-under khi KHONG co cu bam).
+   Trinh duyet chan cua so moi (w=null) thi lam nhu cu: hien ma tai cho, khach bam "Visit store". */
+offersList.addEventListener('click',function(e){
+  var btn=e.target.closest&&e.target.closest('.code-btn');
+  if(!btn||!e.isTrusted||btn.classList.contains('revealed')||!btn.dataset.go||btn.dataset.go==='#')return;
+  var i=[].indexOf.call(offersList.querySelectorAll('.code-btn'),btn);
+  var qs=location.search.replace(/[?&]reveal=\d+/,'').replace(/^&/,'?');
+  var w=window.open(location.pathname+(qs?qs+'&':'?')+'reveal='+i,'_blank');
+  if(!w)return;
+  e.stopImmediatePropagation();e.preventDefault();
+  try{if(navigator.clipboard)navigator.clipboard.writeText(btn.dataset.code).catch(function(){})}catch(x){}
+  location.href=btn.dataset.go;
+},true);
 attachCodeEvents(offersList);
+/* Tab moi mo tu "Get code": hien ma da chon, keo toi the do, ghi chu shop da mo o tab kia */
+var REVEAL=(location.search.match(/[?&]reveal=(\d+)/)||[])[1];
+function applyReveal(){
+  if(REVEAL==null)return;
+  var b=offersList.querySelectorAll('.code-btn')[+REVEAL]; if(!b)return;
+  var box=b.closest('.more-box'); if(box){box.hidden=false;var mb=offersList.querySelector('.more-btn');if(mb)mb.remove();}
+  if(!b.classList.contains('revealed'))b.click();
+  var card=b.closest('.offer-card'); card.classList.add('just-revealed');
+  if(!document.getElementById('revealNote')){var n=document.createElement('div');n.id='revealNote';n.className='panel reveal-note';
+    n.innerHTML='<b>Your code is ready: <span class="rc">'+escapeHTML(b.dataset.code)+'</span></b><span>The store opened in your other tab. Copy the code and paste it at checkout.</span>';
+    offersList.parentNode.insertBefore(n,offersList);}
+  card.scrollIntoView({block:'center'});
+  if(history.replaceState)history.replaceState(null,'',location.pathname+location.search.replace(/[?&]reveal=\d+/,'').replace(/^&/,'?')+location.hash);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',applyReveal);else applyReveal();
 offersList.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.more-btn');if(!b)return;var m=offersList.querySelector('.more-box');if(m)m.hidden=false;b.remove();});
 /* prebuilt: ma da co san trong HTML, tai du lieu loi thi giu nguyen */
 var slug=currentCouponSlug(), shownOnce=false, prebuilt=!!offersList.querySelector('.offer-card');
@@ -375,7 +411,7 @@ loadCoupons(function(data){
   if(!slug||!product){if(!shownOnce)renderNotFound();return;}
   /* dang xem ma da hien thi thi khong ve lai, tranh mat trang thai "revealed" */
   if(shownOnce&&offersList.querySelector('.revealed'))return;
-  shownOnce=true; renderProduct(product);
+  shownOnce=true; renderProduct(product); applyReveal();
 },function(){if(!prebuilt)offersList.innerHTML='<div class="panel state">Codes could not load. Refresh the page to try again.</div>';});
 loadBlog(function(posts){POSTS=posts;renderSide();});
 </script>
