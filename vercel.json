@@ -3,7 +3,9 @@
   "redirects": [
     { "source": "/", "has": [{ "type": "host", "value": "www.defiocoupon.com" }], "destination": "https://defiocoupon.com/", "statusCode": 301 },
     { "source": "/:path*", "has": [{ "type": "host", "value": "www.defiocoupon.com" }], "destination": "https://defiocoupon.com/:path*", "statusCode": 301 },
-    { "source": "/product/:slug", "destination": "/coupons/:slug", "permanent": true }
+    { "source": "/product/:slug", "destination": "/coupons/:slug", "permanent": true },
+    { "source": "/site/:slug", "destination": "/coupons/:slug", "permanent": true },
+    { "source": "/site", "destination": "/", "permanent": true }
   ],
   "headers": [
     {
@@ -28,7 +30,6 @@
   ],
   "rewrites": [
     { "source": "/.well-known/mcp/server-card.json", "destination": "/mcp-server-card.json" },
-    { "source": "/site/:slug", "destination": "/site" },
     { "source": "/coupons/:slug", "destination": "/coupons" },
     { "source": "/category/:slug", "destination": "/category" },
     { "source": "/about", "destination": "/page" },
