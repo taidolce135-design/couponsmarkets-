@@ -91,6 +91,46 @@
 .read-review span{font-weight:600;font-size:14px;line-height:1.35}
 .read-review:hover{border-color:var(--violet)}
 .skel-box{height:120px;border-radius:16px;margin-bottom:12px;background:linear-gradient(90deg,#EEECF6 25%,#F7F6FC 50%,#EEECF6 75%);background-size:200% 100%;animation:shimmer 1.2s linear infinite}
+.p-tabs{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:22px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 16px;margin-top:20px;overflow-x:auto}
+.p-tabs{scrollbar-width:none}
+.p-tabs::-webkit-scrollbar{display:none}
+.p-tabs a{padding:13px 0;font:600 14px var(--sans);color:var(--ink-soft);white-space:nowrap;border-bottom:2px solid transparent}
+.p-tabs a:first-child{color:var(--violet);border-bottom-color:var(--violet)}
+.p-tabs a:hover{color:var(--violet)}
+.p-tabs .vbtn{margin-left:auto;padding:8px 16px;border-radius:9px;background:var(--violet);color:#fff;border:0}
+.p-tabs .vbtn:hover{background:var(--violet-deep);color:#fff}
+.p-layout.v2{margin-top:20px}
+.p-sec{scroll-margin-top:72px;margin-top:22px}
+.p-sec h2{font:600 20px var(--sans);letter-spacing:-.02em;margin:0 0 12px}
+.top-pick{display:inline-block;font:600 11px var(--sans);color:#fff;background:var(--violet);border-radius:5px;padding:2px 8px;margin:0 8px 6px 0}
+.more-btn{display:block;margin:4px auto 0;background:none;border:0;color:var(--ink-soft);font:600 13px var(--sans);cursor:pointer;padding:6px 12px}
+.more-btn:hover{color:var(--violet)}
+.dl-grid,.pol-grid{display:grid;gap:12px}
+.dl-grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.pol-grid{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+.dl-item,.pol-item{padding:14px 16px}
+.dl-item svg,.pol-item svg{width:22px;height:22px;color:var(--violet);margin-bottom:6px}
+.dl-item b,.pol-item b{display:block;font:600 14px var(--sans)}
+.dl-item span,.pol-item span{display:block;font-size:13px;color:var(--ink-soft);margin-top:2px}
+.pol-item{text-align:center;background:var(--page)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:0;padding:18px 20px;list-style:none;counter-reset:s}
+.steps li{display:flex;gap:10px;font-size:14px;counter-increment:s}
+.steps li:before{content:counter(s);flex:none;width:24px;height:24px;border-radius:50%;background:var(--violet-soft);color:var(--violet-deep);font:600 13px/24px var(--sans);text-align:center}
+.faq details{padding:0 20px;border-top:1px solid var(--line)}
+.faq details:first-child{border-top:0}
+.faq summary{padding:14px 0;font:600 15px var(--sans);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--ink-soft);font-size:18px;line-height:1}
+.faq details[open] summary:after{content:"\2212"}
+.faq details p{margin:0 0 14px;font-size:14px;color:#2B2748}
+.similar{padding:16px 18px;margin-top:16px}
+.similar h2{font:600 15px var(--sans);margin:0 0 10px}
+.sim-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sim-grid a{display:flex;flex-direction:column;align-items:center;gap:6px;border:1px solid var(--line);border-radius:10px;padding:10px 6px;font:600 12px var(--sans);text-align:center}
+.sim-grid a:hover{border-color:var(--violet)}
+.sim-grid img{width:44px;height:44px;object-fit:contain;border-radius:8px;background:#fff}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media (max-width:900px){.p-layout{grid-template-columns:1fr}}
 @media (max-width:600px){
   .offer-card{grid-template-columns:80px minmax(0,1fr);padding:16px}
@@ -98,27 +138,29 @@
   .p-hero .plogo{width:56px;height:56px}
 }
 </style>
-<script type="application/ld+json" id="breadcrumb-jsonld">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://defiocoupon.com/"},{"@type":"ListItem","position":2,"name":"Giftlab","item":"https://defiocoupon.com/site/giftlab"},{"@type":"ListItem","position":3,"name":"Giftlab Coupons - Personalized Photo Gifts Made to Order","item":"https://defiocoupon.com/coupons/giftlab"}]}</script></head>
+<script type="application/ld+json" id="breadcrumb-jsonld">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://defiocoupon.com/"},{"@type":"ListItem","position":2,"name":"Giftlab","item":"https://defiocoupon.com/site/giftlab"},{"@type":"ListItem","position":3,"name":"Giftlab Coupons - Personalized Photo Gifts Made to Order","item":"https://defiocoupon.com/coupons/giftlab"}]}</script><script type="application/ld+json" id="faq-jsonld">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Giftlab show a proof before I pay?","acceptedAnswer":{"@type":"Answer","text":"No. The FAQ says a proof cannot be provided before ordering, but customer service can send preview images after purchase and adjust the photo."}},{"@type":"Question","name":"Can I return a personalised item?","acceptedAnswer":{"@type":"Answer","text":"Only if it is defective, damaged or wrong. Personalised items are excluded from change-of-mind returns, and cancelling or editing after production starts costs 30%."}},{"@type":"Question","name":"How long does delivery take?","acceptedAnswer":{"@type":"Answer","text":"Allow 5 to 7 business days to make the item, then 7 to 12 business days on standard US shipping or 5 to 7 on priority."}},{"@type":"Question","name":"Is Giftlab legit?","acceptedAnswer":{"@type":"Answer","text":"Yes, it is a working shop run by a Hong Kong company. On 17 December 2026 it had a 3.1 TrustScore from 918 Trustpilot reviews, with complaints about slow delivery and refunds."}}]}</script></head>
 <body>
 
 <div class="top">
   <header class="wrap hd" id="siteHeader" data-active="codes"><a href="/" class="brand" aria-label="Defio Coupon home"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="dcg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B7BFF"></stop><stop offset="1" stop-color="#5236E0"></stop></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#dcg)"></rect><path d="M33.5 12H48a4 4 0 0 1 4 4v14.5a4 4 0 0 1-1.2 2.8L33.3 50.8a4 4 0 0 1-5.6 0L13.2 36.3a4 4 0 0 1 0-5.6L30.7 13.2A4 4 0 0 1 33.5 12z" fill="#fff"></path><circle cx="42.5" cy="21.5" r="4.2" fill="#6246EA"></circle></svg>Defio<span class="brand-sub">Coupon</span></a><nav class="nav" aria-label="Main"><a href="/" aria-current="page">Codes</a><a href="/security">Security</a><a href="/blog">Blog</a><a href="/about">About</a></nav><form class="hd-search" action="/" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg><input type="search" name="q" value="" placeholder="Search stores and codes" aria-label="Search stores and codes"></form></header>
   <section class="wrap band">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/site/giftlab" id="crumbBrand">Giftlab</a><span>/</span><span id="crumbTitle">Giftlab Coupons - Personalized Photo Gifts Made to Order</span></nav>
-    <div class="p-hero" id="pHero"><img class="plogo" src="https://defiocoupon.com/assets/img/shop-giftlab-logo.png" alt="Giftlab" onerror="this.outerHTML='&lt;span class=&quot;plogo fb&quot;&gt;G&lt;/span&gt;'"><div><h1>Giftlab Coupons - Personalized Photo Gifts Made to Order</h1><div class="meta"><a href="/site/giftlab"><strong>Giftlab</strong></a> · 1 offer · <span class="ok">Verified</span></div></div></div>
+    <div class="p-hero" id="pHero"><img class="plogo" src="https://defiocoupon.com/assets/img/shop-giftlab-logo.png" alt="Giftlab" onerror="this.outerHTML='&lt;span class=&quot;plogo fb&quot;&gt;G&lt;/span&gt;'"><div><h1>Giftlab promo codes and deals, December 2026</h1><div class="meta"><a href="/site/giftlab"><strong>Giftlab</strong></a> · Best code: 10% off · Checked 17 Dec 2026 · Free US shipping from $69</div></div></div>
   </section>
 </div>
 
 <main class="wrap">
-  <div class="p-layout">
+  <nav class="p-tabs" id="pTabs" aria-label="On this page"><a href="#codes">Codes</a><a href="#how">How to use</a><a href="#policies">Policies</a><a href="#faq">FAQ</a><a href="#guide">Guide</a><a class="vbtn" href="https://www.awin1.com/awclick.php?mid=95201&amp;id=2944271" target="_blank" rel="nofollow noopener sponsored">Visit Giftlab</a></nav>
+  <div class="p-layout v2" id="pLayout">
     <div>
       <p class="panel p-desc" id="pDesc">Giftlab makes custom photo gifts such as flipbook frames, plush dolls, 3D figures and music magnets, with free US standard shipping from $69.</p>
-      <section class="offers">
+      <section class="offers p-sec" id="codes" style="margin-top:0">
         <h2>Available codes and deals</h2>
-        <div id="offersList"><div class="panel offer-card"><div class="offer-disc"><span class="big">10%</span><span class="small">off</span></div><div style="min-width:0"><span class="offer-type">CODE</span><h3>Giftlab Coupons - Personalized Photo Gifts Made to Order</h3><div class="note"><span class="ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Verified</span><span>Copy the code, then paste it at checkout.</span></div></div><div class="offer-cta-group"><div class="code-preview"><span class="masked">•••10</span><span class="full">VAL10</span></div><button type="button" class="offer-cta code-btn" data-code="VAL10">Get code</button><a class="offer-visit-link" href="https://www.awin1.com/awclick.php?mid=95201&amp;id=2944271" target="_blank" rel="nofollow noopener sponsored">Visit store<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div></div>
+        <div id="offersList"><div class="panel offer-card"><div class="offer-disc"><span class="big">10%</span><span class="small">off</span></div><div style="min-width:0"><span class="top-pick">Top pick</span><span class="offer-type">CODE</span><h3>Giftlab Coupons - Personalized Photo Gifts Made to Order</h3><div class="note"><span class="ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Checked 17 Dec 2026</span><span>Copy the code, then paste it at checkout.</span></div></div><div class="offer-cta-group"><div class="code-preview"><span class="masked">•••10</span><span class="full">VAL10</span></div><button type="button" class="offer-cta code-btn" data-code="VAL10">Get code</button><a class="offer-visit-link" href="https://www.awin1.com/awclick.php?mid=95201&amp;id=2944271" target="_blank" rel="nofollow noopener sponsored">Visit store<svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px"><path d="M7 17 17 7M9 7h8v8"></path></svg></a></div></div></div>
       </section>
+      <div id="pExtra"><section class="p-sec" id="deals"><h2>Deals without a code</h2><div class="dl-grid"><div class="panel dl-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3z"></path><path d="M14 10h4l3 3v3h-7z"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg><b>Free US shipping</b><span>Standard shipping on orders over $69, priority over $99.</span></div><div class="panel dl-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12 12 3h8v8l-9 9z"></path><circle cx="15.5" cy="8.5" r="1.3"></circle></svg><b>Buy 2, 20% off</b><span>The lowest-priced item, applied in the cart.</span></div></div></section><section class="p-sec" id="how"><h2>How to use your code</h2><ol class="panel steps"><li><span>Copy the code from the card above.</span></li><li><span>Open Giftlab and add your items to the cart.</span></li><li><span>Paste the code in the discount box at checkout.</span></li></ol></section><section class="p-sec" id="policies"><h2>Policies at a glance</h2><div class="pol-grid"><div class="panel pol-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3z"></path><path d="M14 10h4l3 3v3h-7z"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg><b>Shipping</b><span>$9.95, free from $69</span></div><div class="panel pol-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"></path><path d="M4 9h10a6 6 0 0 1 0 12h-3"></path></svg><b>Returns</b><span>90 days for defects</span></div><div class="panel pol-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><b>Made in</b><span>5 to 7 business days</span></div><div class="panel pol-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"></path></svg><b>Changes</b><span>30% fee after ordering</span></div></div></section><section class="p-sec" id="faq"><h2>Frequently asked questions</h2><div class="panel faq"><details><summary>Does Giftlab show a proof before I pay?</summary><p>No. The FAQ says a proof cannot be provided before ordering, but customer service can send preview images after purchase and adjust the photo.</p></details><details><summary>Can I return a personalised item?</summary><p>Only if it is defective, damaged or wrong. Personalised items are excluded from change-of-mind returns, and cancelling or editing after production starts costs 30%.</p></details><details><summary>How long does delivery take?</summary><p>Allow 5 to 7 business days to make the item, then 7 to 12 business days on standard US shipping or 5 to 7 on priority.</p></details><details><summary>Is Giftlab legit?</summary><p>Yes, it is a working shop run by a Hong Kong company. On 17 December 2026 it had a 3.1 TrustScore from 918 Trustpilot reviews, with complaints about slow delivery and refunds.</p></details></div></section></div>
     </div>
-    <aside id="pSide"><div class="panel p-image"><img src="https://defiocoupon.com/assets/img/card/shop-giftlab-1.jpg" srcset="https://defiocoupon.com/assets/img/card-s/shop-giftlab-1.jpg 240w, https://defiocoupon.com/assets/img/card/shop-giftlab-1.jpg 480w, https://defiocoupon.com/assets/img/shop-giftlab-1.jpg 900w" sizes="(max-width:640px) 66vw, 270px" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://defiocoupon.com/assets/img/shop-giftlab-1.jpg'" alt="Giftlab"></div><div class="panel review"><h2>Giftlab at a glance</h2><p class="review-text">Giftlab Savings Intelligence</p><p class="review-text">Giftlab makes personalised photo gifts to order, from hand-cranked flipbook frames and poseable plush dolls to 3D figures and music fridge magnets, with most popular items priced between $12.95 and $45.95.</p><p class="review-text">Top Savings Hacks</p><ul class="review-list"><li>🛒 Buy two: product pages showed the lowest-priced item 20% off on 17 December 2026</li><li>📦 Reach $69 for free standard US shipping, or $99 for free priority shipping</li><li>📸 Upload a clear, front-facing JPG or PNG so the designers do not need a new photo</li><li>✍️ Check every name and date before paying, since edits and cancellations cost 30%</li></ul></div><a class="panel read-review" href="/blog/giftlab"><img src="https://defiocoupon.com/assets/img/card/shop-giftlab-1.jpg" srcset="https://defiocoupon.com/assets/img/card-s/shop-giftlab-1.jpg 240w, https://defiocoupon.com/assets/img/card/shop-giftlab-1.jpg 480w, https://defiocoupon.com/assets/img/shop-giftlab-1.jpg 900w" sizes="(max-width:640px) 66vw, 270px" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://defiocoupon.com/assets/img/shop-giftlab-1.jpg'" alt="Giftlab"><div><b>Read our guide</b><span>Giftlab Guide: Photo Gift Prices, Timing and Returns</span></div></a></aside>
+    <aside id="pSide"><div class="panel p-image"><img src="https://defiocoupon.com/assets/img/card/shop-giftlab-1.jpg" srcset="https://defiocoupon.com/assets/img/card-s/shop-giftlab-1.jpg 240w, https://defiocoupon.com/assets/img/card/shop-giftlab-1.jpg 480w, https://defiocoupon.com/assets/img/shop-giftlab-1.jpg 900w" sizes="(max-width:640px) 66vw, 270px" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://defiocoupon.com/assets/img/shop-giftlab-1.jpg'" alt="Giftlab"></div><div class="panel review"><h2>Giftlab at a glance</h2><p class="review-text">Giftlab Savings Intelligence</p><p class="review-text">Giftlab makes personalised photo gifts to order, from hand-cranked flipbook frames and poseable plush dolls to 3D figures and music fridge magnets, with most popular items priced between $12.95 and $45.95.</p><p class="review-text">Top Savings Hacks</p><ul class="review-list"><li>🛒 Buy two: product pages showed the lowest-priced item 20% off on 17 December 2026</li><li>📦 Reach $69 for free standard US shipping, or $99 for free priority shipping</li><li>📸 Upload a clear, front-facing JPG or PNG so the designers do not need a new photo</li><li>✍️ Check every name and date before paying, since edits and cancellations cost 30%</li></ul></div><a class="panel read-review" id="guide" href="/blog/giftlab"><img src="https://defiocoupon.com/assets/img/card/shop-giftlab-1.jpg" srcset="https://defiocoupon.com/assets/img/card-s/shop-giftlab-1.jpg 240w, https://defiocoupon.com/assets/img/card/shop-giftlab-1.jpg 480w, https://defiocoupon.com/assets/img/shop-giftlab-1.jpg 900w" sizes="(max-width:640px) 66vw, 270px" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://defiocoupon.com/assets/img/shop-giftlab-1.jpg'" alt="Giftlab"><div><b>Read our guide</b><span>Giftlab Guide: Is It Legit? Photo Gifts, Prices, Delivery</span></div></a><div class="panel similar"><h2>Similar stores</h2><div class="sim-grid"><a href="/coupons/getnamenecklace"><img src="https://defiocoupon.com/assets/img/shop-getnamenecklace-logo.png" alt="" width="44" height="44" loading="lazy" onerror="this.style.visibility='hidden'">GetNameNecklace</a><a href="/coupons/canvaschamp"><img src="https://defiocoupon.com/assets/img/shop-canvaschamp-logo.jpg" alt="" width="44" height="44" loading="lazy" onerror="this.style.visibility='hidden'">CanvasChamp</a><a href="/coupons/taste-flavor-co"><img src="https://images.nosh.com/logos/771170887.logo.fb.png" alt="" width="44" height="44" loading="lazy" onerror="this.style.visibility='hidden'">Taste Flavor Co</a></div></div></aside>
   </div>
 </main>
 
@@ -126,8 +168,17 @@
 
 <script src="/assets/data.min.js?v=24"></script>
 <script src="/assets/defio.min.js?v=4"></script><div class="toast" id="toast" role="status"></div>
+<script src="/assets/shop-v2.js?v=1"></script>
 <script>
-var offersList=document.getElementById('offersList'), current=null, POSTS=[];
+var offersList=document.getElementById('offersList'), current=null, POSTS=[], ALL=[];
+var IC={
+ship:'<path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/>',
+ret:'<path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/>',
+make:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+chg:'<path d="M4 20h4L19 9l-4-4L4 16z"/>',
+tag:'<path d="M3 12 12 3h8v8l-9 9z"/><circle cx="15.5" cy="8.5" r="1.3"/>'};
+function ico(k){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(IC[k]||IC.tag)+'</svg>'}
+function shopV2(p){return (window.SHOP_V2||{})[p.slug]||null}
 
 function currentCouponSlug(){
   var parts=location.pathname.split('/').filter(Boolean);
@@ -140,11 +191,11 @@ function currentCouponSlug(){
 /* The 1 ma / 1 deal. Giu dung class .offer-card .code-btn .code-preview
    .offer-visit-link de attachCodeEvents() trong data.js hoat dong:
    bam "Get code" -> hien ma + copy; nut "Visit store" chi hien SAU do. */
-function offerHTML(o, p){
+function offerHTML(o, p, i, v){
   var d=fmtDisc(o.discount);
   var disc='<div class="offer-disc">'+(d.pre?'<span class="small">'+escapeHTML(d.pre)+'</span>':'')+'<span class="big'+(d.word?' is-word':'')+'">'+escapeHTML(d.big)+'</span>'+(d.post?'<span class="small">'+escapeHTML(d.post)+'</span>':'')+'</div>';
-  var info='<div style="min-width:0"><span class="offer-type">'+(o.code?'CODE':'DEAL')+'</span><h3>'+escapeHTML(p.title)+'</h3>'
-    +'<div class="note">'+(o.code?'<span class="ok">'+CHECK+'Verified</span>':'')+(/defio/i.test(o.code||'')?'<span class="excl">'+STAR+'Defio exclusive</span>':'')+'<span>'+(o.code?'Copy the code, then paste it at checkout.':'No code needed. The discount applies on the store site.')+'</span></div></div>';
+  var info='<div style="min-width:0">'+(v&&i===0?'<span class="top-pick">Top pick</span>':'')+'<span class="offer-type">'+(o.code?'CODE':'DEAL')+'</span><h3>'+escapeHTML(p.title)+'</h3>'
+    +'<div class="note">'+(o.code?'<span class="ok">'+CHECK+(v?'Checked '+escapeHTML(v.chk):'Verified')+'</span>':'')+(/defio/i.test(o.code||'')?'<span class="excl">'+STAR+'Defio exclusive</span>':'')+'<span>'+(o.code?'Copy the code, then paste it at checkout.':'No code needed. The discount applies on the store site.')+'</span></div></div>';
   if(o.code){
     return '<div class="panel offer-card">'+disc+info
       +'<div class="offer-cta-group">'
@@ -155,6 +206,37 @@ function offerHTML(o, p){
   }
   return '<div class="panel offer-card">'+disc+info
     +'<div class="offer-cta-group"><a class="offer-cta deal-link" href="'+escapeHTML(o.url)+'" target="_blank" rel="nofollow noopener sponsored">Get deal'+ARROW+'</a></div></div>';
+}
+
+function offersHTML(p, v){
+  var h=p.offers.map(function(o,i){return offerHTML(o,p,i,v)});
+  if(!v||h.length<=3)return h.join('');
+  return h.slice(0,3).join('')+'<div class="more-box" hidden>'+h.slice(3).join('')+'</div><button type="button" class="more-btn">Show '+(h.length-3)+' more</button>';
+}
+function extraHTML(p, v){
+  if(!v)return '';
+  var h='';
+  if(v.deals&&v.deals.length)h+='<section class="p-sec" id="deals"><h2>Deals without a code</h2><div class="dl-grid">'+v.deals.map(function(x){return '<div class="panel dl-item">'+ico(x[0])+'<b>'+escapeHTML(x[1])+'</b><span>'+escapeHTML(x[2])+'</span></div>'}).join('')+'</div></section>';
+  if(codeOf(p))h+='<section class="p-sec" id="how"><h2>How to use your code</h2><ol class="panel steps"><li><span>Copy the code from the card above.</span></li><li><span>Open '+escapeHTML(p.brand)+' and add your items to the cart.</span></li><li><span>Paste the code in the discount box at checkout.</span></li></ol></section>';
+  if(v.pol&&v.pol.length)h+='<section class="p-sec" id="policies"><h2>Policies at a glance</h2><div class="pol-grid">'+v.pol.map(function(x){return '<div class="panel pol-item">'+ico(x[0])+'<b>'+escapeHTML(x[1])+'</b><span>'+escapeHTML(x[2])+'</span></div>'}).join('')+'</div></section>';
+  if(v.f&&v.f.length)h+='<section class="p-sec" id="faq"><h2>Frequently asked questions</h2><div class="panel faq">'+v.f.map(function(x){return '<details><summary>'+escapeHTML(x[0])+'</summary><p>'+escapeHTML(x[1])+'</p></details>'}).join('')+'</div></section>';
+  return h;
+}
+function tabsHTML(p, v){
+  if(!v)return '';
+  var t=[['codes','Codes']];
+  if(codeOf(p))t.push(['how','How to use']);
+  if(v.pol&&v.pol.length)t.push(['policies','Policies']);
+  if(v.f&&v.f.length)t.push(['faq','FAQ']);
+  if(v.guide)t.push(['guide','Guide']);
+  var o=p.offers.find(function(x){return x.url&&x.url!=='#'});
+  return t.map(function(x){return '<a href="#'+x[0]+'">'+x[1]+'</a>'}).join('')+(o?'<a class="vbtn" href="'+escapeHTML(o.url)+'" target="_blank" rel="nofollow noopener sponsored">Visit '+escapeHTML(p.brand)+'</a>':'');
+}
+function similarHTML(p){
+  var c=(p.categories||[]);
+  var s=ALL.filter(function(x){return x.slug!==p.slug&&x.logo&&(x.categories||[]).some(function(k){return c.indexOf(k)>-1})}).slice().reverse().slice(0,4);
+  if(s.length<2)return '';
+  return '<div class="panel similar"><h2>Similar stores</h2><div class="sim-grid">'+s.map(function(x){return '<a href="/coupons/'+escapeHTML(x.slug)+'"><img src="'+escapeHTML(x.logo)+'" alt="" width="44" height="44" loading="lazy" onerror="this.style.visibility=\'hidden\'">'+escapeHTML(x.brand)+'</a>'}).join('')+'</div></div>';
 }
 
 function reviewPanel(p){
@@ -173,7 +255,8 @@ function renderSide(){
   var post=POSTS.find(function(x){return normKey(x.title)===normKey(p.brand)});
   var html=(img?'<div class="panel p-image"><img'+imgAttrs(img,'panel')+' alt="'+escapeHTML(p.brand)+'"></div>':'')
     +reviewPanel(p)
-    +(post?'<a class="panel read-review" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img'+imgAttrs(post.images[0],'panel')+' alt="'+escapeHTML(post.title)+'">':'')+'<div><b>Read our '+(/\breview\b/i.test(postHeadline(post).title)?'review':'guide')+'</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'');
+    +(post?'<a class="panel read-review" id="guide" href="/blog/'+encodeURIComponent(post.slug)+'">'+(post.images[0]?'<img'+imgAttrs(post.images[0],'panel')+' alt="'+escapeHTML(post.title)+'">':'')+'<div><b>Read our '+(/\breview\b/i.test(postHeadline(post).title)?'review':'guide')+'</b><span>'+escapeHTML(postHeadline(post).title)+'</span></div></a>':'')
+    +(shopV2(p)?similarHTML(p):'');
   document.getElementById('pSide').innerHTML=html;
   if(img)document.getElementById('ogImage').setAttribute('content',sized(img));
 }
@@ -186,10 +269,19 @@ function renderProduct(p){
   document.getElementById('crumbTitle').textContent=p.title;
   var init=escapeHTML(p.brand.charAt(0));
   var logo=p.logo?'<img class="plogo" src="'+escapeHTML(p.logo)+'" alt="'+escapeHTML(p.brand)+'" onerror="this.outerHTML=\'<span class=&quot;plogo fb&quot;>'+init+'</span>\'">':'<span class="plogo fb">'+init+'</span>';
-  var n=p.offers.length;
-  document.getElementById('pHero').innerHTML=logo+'<div><h1>'+escapeHTML(p.title)+'</h1><div class="meta"><a href="'+brandUrl+'"><strong>'+escapeHTML(p.brand)+'</strong></a> · '+n+(n===1?' offer':' offers')+(codeOf(p)?' · <span class="ok">Verified</span>':'')+'</div></div>';
+  var n=p.offers.length, v=shopV2(p);
+  if(v){
+    var first=p.offers[0], d0=first&&first.code?fmtDisc(first.discount):null;
+    var mon=new Date().toLocaleString('en-US',{month:'long',year:'numeric'});
+    document.getElementById('pHero').innerHTML=logo+'<div><h1>'+escapeHTML(p.brand)+' promo codes and deals, '+escapeHTML(mon)+'</h1><div class="meta"><a href="'+brandUrl+'"><strong>'+escapeHTML(p.brand)+'</strong></a>'+(d0?' · Best code: '+escapeHTML(d0.big+(d0.post?' '+d0.post:'')):'')+' · Checked '+escapeHTML(v.chk)+(v.hero?' · '+escapeHTML(v.hero):'')+'</div></div>';
+  }else{
+    document.getElementById('pHero').innerHTML=logo+'<div><h1>'+escapeHTML(p.title)+'</h1><div class="meta"><a href="'+brandUrl+'"><strong>'+escapeHTML(p.brand)+'</strong></a> · '+n+(n===1?' offer':' offers')+(codeOf(p)?' · <span class="ok">Verified</span>':'')+'</div></div>';
+  }
   var desc=document.getElementById('pDesc'); desc.textContent=p.desc; desc.hidden=!p.desc;
-  offersList.innerHTML=p.offers.map(function(o){return offerHTML(o,p)}).join('');
+  offersList.innerHTML=offersHTML(p,v);
+  document.getElementById('pExtra').innerHTML=extraHTML(p,v);
+  var tabs=document.getElementById('pTabs'); tabs.innerHTML=tabsHTML(p,v); tabs.hidden=!v;
+  document.getElementById('pLayout').classList.toggle('v2',!!v);
   renderSide();
 
   var url=location.origin+'/coupons/'+p.slug;
@@ -214,6 +306,8 @@ function renderProduct(p){
       {"@type":"ListItem","position":3,"name":p.title,"item":url}
     ]
   },'breadcrumb-jsonld');
+  var fq=document.getElementById('faq-jsonld'); if(fq)fq.remove();
+  if(v&&v.f&&v.f.length)injectJsonLd({"@context":"https://schema.org","@type":"FAQPage","mainEntity":v.f.map(function(q){return {"@type":"Question","name":q[0],"acceptedAnswer":{"@type":"Answer","text":q[1]}}})},'faq-jsonld');
 }
 
 function renderNotFound(){
@@ -225,10 +319,12 @@ function renderNotFound(){
 }
 
 attachCodeEvents(offersList);
+offersList.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.more-btn');if(!b)return;var m=offersList.querySelector('.more-box');if(m)m.hidden=false;b.remove();});
 /* prebuilt: ma da co san trong HTML, tai du lieu loi thi giu nguyen */
 var slug=currentCouponSlug(), shownOnce=false, prebuilt=!!offersList.querySelector('.offer-card');
 loadCoupons(function(data){
-  var product=groupToProducts(data.coupons).find(function(p){return p.slug===slug});
+  ALL=groupToProducts(data.coupons);
+  var product=ALL.find(function(p){return p.slug===slug});
   if(!slug||!product){if(!shownOnce)renderNotFound();return;}
   /* dang xem ma da hien thi thi khong ve lai, tranh mat trang thai "revealed" */
   if(shownOnce&&offersList.querySelector('.revealed'))return;
