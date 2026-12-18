@@ -111,5 +111,39 @@ f:[
 ["How long is the Argendon dehumidifier warranty?","The listings show a 5-year limited warranty on the main dehumidifiers. Register the unit on Argendon's warranty page after delivery."],
 ["Can I return an Argendon dehumidifier?","Faulty units can go back within 30 days at Argendon's cost. Change-of-mind returns must be unopened, and you pay return shipping plus a 20% restocking fee."],
 ["Does Argendon sell dehumidifier parts?","Yes. Filters, control boards, coil sensors, float switches and a pump kit are sold on the store, though some parts were out of stock when we checked."]
+]},
+"inmotion":{
+chk:"18 Dec 2026",
+hero:"Free US shipping over $100",
+exp:{"INMOTIONSAS50":"31 Dec 2026"},
+d:"InMotion coupon code: $50 off electric unicycles and scooters sitewide, plus free shipping over $100. Checked 18 Dec 2026.",
+intro:"Looking for an InMotion coupon code or an InMotion scooter discount code? The InMotion promo code below takes $50 off sitewide and was checked on 18 December 2026. It covers electric unicycles such as the V6, V8S and P6 and folding scooters such as the Climber and Air Pro. The saving goes furthest on entry models: $50 is about 14% of a $349 V6. Orders over $100 also ship free within the lower 48 states.",
+alt:"InMotion electric unicycle ride in a park",
+deals:[["ship","Free shipping over $100","Lower 48 states; machines ship from a US warehouse."],["tag","Holiday sale prices","V8S at $549 and Climber at $499 on 18 Dec 2026."]],
+pol:[["ship","Delivery","2 to 8 business days"],["ret","Returns","15 days, unopened only"],["make","Warranty","12 months; battery 6 on most"],["chg","Cancel fee","3.6% card, 4.4% PayPal"]],
+f:[
+["Is there an InMotion discount code for a first order?","We found no code limited to first orders on 18 December 2026. The $50 code above works sitewide, so new and returning customers can both use it."],
+["Does the InMotion coupon code work on the P6 or Climber?","It is listed as a sitewide code, so it should apply to both. It cannot be combined with other promotions, and only one code is allowed per order."],
+["When does the InMotion promo code expire?","The affiliate network lists 31 December 2026 as the end date. InMotion can withdraw it earlier, so check the total at checkout."],
+["Does InMotion offer free shipping?","Yes, on orders of $100 or more in the lower 48 states. Alaska, Hawaii, Puerto Rico and PO boxes are not included."],
+["How long is the InMotion warranty?","12 months on the frame, motor and controller. Most batteries, displays, chargers and suspension parts get 6 months, and lights get 3."],
+["Can I return an opened InMotion scooter?","No, change-of-mind returns must be unopened and requested within 15 days. You pay the return postage unless InMotion made the mistake."]
+]},
+"jeulia":{
+chk:"18 Dec 2026",
+hero:"Free US shipping over $119",
+exp:{"STAR":"26 Dec 2026"},
+d:"Jeulia coupon code: 10% off sitewide plus 50% off a second item, and free US shipping over $119. Checked 18 Dec 2026.",
+intro:"Looking for a Jeulia coupon code or a Jeulia promo code? On 18 December 2026 we checked a Jeulia discount code that gives 10% off sitewide and 50% off the second item, valid until 26 December 2026. It suits a pair of rings or a ring and necklace, since silver Jeulia rings start at around $100. Charms are 20% off without a code. Standard US shipping is free on orders over $119.",
+alt:"Jeulia three-stone sterling silver engagement ring",
+deals:[["ship","Free shipping over $119","Standard US delivery; $9.90 below that."],["tag","20% off charms","Automatic at checkout until 26 Dec 2026, not with a code."]],
+pol:[["ship","US delivery","Making time plus 7-12 days"],["ret","Custom pieces","No refund, 35% to exchange"],["make","Warranty","1 year on defects"],["chg","Cancel","Free for 2 hours, then 30%"]],
+f:[
+["Is there a Jeulia coupon code for a first order?","We did not check a code limited to first orders. The site offers $10 off for joining its email list, and the 10% code above is open to everyone."],
+["Does Jeulia have a 50% off code?","Not for the whole order. The current code takes 10% off sitewide and 50% off the second item, until 26 December 2026."],
+["Is there a Jeulia free shipping code?","You do not need one. Standard US shipping is free over $119 and costs $9.90 below that. Express is $49."],
+["Does Jeulia offer a student discount?","We did not see one on the pages we read. Check with Jeulia support, and compare it with the code above."],
+["Can I return a Jeulia ring?","Unworn ready-made pieces can go back within 30 days. Custom, engraved and Final Sale items cannot be refunded, and many exchanges cost 35%."],
+["Is Jeulia legit?","Yes. It had 4.5 out of 5 from 15,244 Trustpilot reviews on 18 December 2026. Late delivery and refunds are the main complaints."]
 ]}
 };
