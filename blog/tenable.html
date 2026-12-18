@@ -7,8 +7,10 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",region:["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"]});
   gtag("js", new Date());
   gtag("config", "G-S8TKFCCYL3");
+  gtag("config", "AW-18641987194");
   /* Nap gtag.js sau: khi nguoi xem cham/cuon/go phim, hoac 3,5 giay sau khi trang tai xong. */
   (function(){
     if(location.hostname!=="defiocoupon.com")return;
@@ -16,6 +18,7 @@
     function go(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3";document.head.appendChild(s);}
     ["pointerdown","keydown","touchstart","scroll"].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});
     addEventListener("load",function(){setTimeout(go,3500);});
+    if(/[?&](gclid|gbraid|wbraid|gad_source|reveal)=/.test(location.search))go();
   })();
 </script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
