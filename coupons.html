@@ -8,8 +8,10 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",region:["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"]});
   gtag("js", new Date());
   gtag("config", "G-S8TKFCCYL3");
+  gtag("config", "AW-18641987194");
   /* Nap gtag.js sau: khi nguoi xem cham/cuon/go phim, hoac 3,5 giay sau khi trang tai xong. */
   (function(){
     if(location.hostname!=="defiocoupon.com")return;
@@ -17,6 +19,7 @@
     function go(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-S8TKFCCYL3";document.head.appendChild(s);}
     ["pointerdown","keydown","touchstart","scroll"].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});
     addEventListener("load",function(){setTimeout(go,3500);});
+    if(/[?&](gclid|gbraid|wbraid|gad_source|reveal)=/.test(location.search))go();
   })();
 </script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -391,6 +394,13 @@ attachCodeEvents(offersList);
 /* Tab moi mo tu "Get code": hien TAT CA ma cua trang (anh dan 17/12/2026: khach lay them ma thi chi bam Copy,
    khong bi nhay sang shop them lan nao). Ma vua bam duoc to vien, keo toi, thu copy; ghi chu shop da mo o tab kia.
    Nho trong sessionStorage cua tab: tai lai trang van hien het ma. */
+/* Chuyen doi Google Ads "Click sang shop" (18/12/2026). Nut mo tab moi (Get deal, Visit store): bao ngay tai tab nay.
+   "Get code": tab nay roi di ngay nen bao o tab moi (?reveal=), xem applyReveal. */
+function adsClick(){ if(typeof gtag==='function')gtag('event','conversion',{send_to:'AW-18641987194/nXhGCOr7_c4dEPrMmLlF'}); }
+['click','auxclick'].forEach(function(ev){document.addEventListener(ev,function(e){
+  if(!e.isTrusted||e.button>1)return;
+  if(e.target.closest&&e.target.closest('a[href^="/go/"]'))adsClick();
+},true);});
 var REVEAL=(location.search.match(/[?&]reveal=(\d+)/)||[])[1], RKEY='defio_rev:'+location.pathname, revealDone=false;
 try{if(REVEAL!=null)sessionStorage.setItem(RKEY,'1')}catch(x){}
 function revealedBefore(){try{return sessionStorage.getItem(RKEY)==='1'}catch(x){return false}}
@@ -411,7 +421,7 @@ function applyReveal(){
   var b=offersList.querySelectorAll('.code-btn')[+REVEAL]; if(!b)return;
   var card=b.closest('.offer-card'); card.classList.add('just-revealed');
   if(revealDone)return; /* ve lai sau khi tai du lieu: chi giu trang thai, khong copy/keo lan nua */
-  revealDone=true;
+  revealDone=true; adsClick();
   b.click(); /* da hien roi nen chi copy + bao */
   if(!document.getElementById('revealNote')){var n=document.createElement('div');n.id='revealNote';n.className='panel reveal-note';
     n.innerHTML='<b>Your code is ready: <span class="rc">'+escapeHTML(b.dataset.code)+'</span></b><span>The store opened in your other tab. All codes on this page are shown below. Copy any code and paste it at checkout.</span>';
