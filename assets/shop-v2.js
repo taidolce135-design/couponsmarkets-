@@ -61,5 +61,55 @@ f:[
 ["When do the Cozeware promo codes expire?","According to the affiliate network on 16 December 2026, the up to 20% off code ends on 30 December 2026 and the 5% off code on 31 December 2026. The exact saving shows at checkout."],
 ["Is a Cozeware mini split DIY?","Partly. Mounting is manageable for a handy owner, but the lines must be vacuumed and each unit needs a dedicated circuit. Damage from installation is not covered by the warranty."],
 ["Is Cozeware a good brand?","Most owners rate it well: 106 of 123 Trustpilot reviews were four or five stars on 17 December 2026. Complaints focus on installation help, shipping damage and support."]
+]},
+"alorair":{
+chk:"16 Dec 2026",
+hero:"Free shipping on all orders",
+exp:{"GALAXY85PAW4":"29 Jan 2027","GALAXY60PAW4":"29 Jan 2027","Wholesale3":"30 Jun 2028"},
+d:"AlorAir coupon code and discount codes: 4% off the Galaxy 60P or 85P dehumidifier and 3% off wholesale packs. Checked 16 Dec 2026.",
+intro:"Looking for an AlorAir coupon or an AlorAir dehumidifier coupon code? We checked three AlorAir discount codes on 16 December 2026: 4% off the Galaxy 60P, 4% off the Galaxy 85P and 3% off wholesale packs. Each code is tied to its own product, so it will not work on a Sentinel HD55S or HDi65S. For those crawl space models the saving is the marked-down price on the store, which was 10% to 24% below list on 18 December 2026.",
+alt:"AlorAir crawl space dehumidifier",
+deals:[["ship","Free shipping","The store advertises it on all orders; mainland US delivery only."],["tag","Sale prices","HD55S at $518.93 instead of $648.66 on 18 Dec 2026."]],
+pol:[["ship","Delivery","5 to 14 business days"],["ret","Returns","30 days, 20% restocking fee"],["make","Warranty","2 years full, years 3-6 cooling parts"],["chg","Cancel","Within 24 hours of ordering"]],
+f:[
+["Is there an AlorAir coupon code for the Sentinel HD55S?","We did not find one on 16 December 2026. The AlorAir codes above are for the Galaxy 60P, the Galaxy 85P and wholesale packs. The HD55S was on sale at $518.93 when we looked on 18 December."],
+["How much does the Galaxy discount code save?","4%. At the prices listed on 18 December 2026 that is about $25 on a Galaxy 60P and $36 on a Galaxy 85P. The final figure shows at checkout."],
+["Does AlorAir have a military discount?","We did not find a military discount on the pages we read. Ask AlorAir support before you order."],
+["Does AlorAir offer free shipping?","Yes, the store advertises free shipping on all orders. It does not deliver to Alaska, Hawaii or Puerto Rico."],
+["What is the AlorAir return policy?","30 days from purchase. Faulty units go back at AlorAir's cost. If you change your mind, you pay the return freight and a 20% restocking fee."],
+["Is AlorAir a good brand?","The machines are good value, but support is the weak point: 2.2 out of 5 on Trustpilot from 23 reviews on 18 December 2026."]
+]},
+"dima-eyewear":{
+chk:"16 Dec 2026",
+hero:"Free US shipping over $65",
+exp:{"DIMAAFF15":"31 Dec 2026","WELCOME20":"1 Oct 2028"},
+d:"DIMA Eyewear coupon and discount codes: 20% off your first order or 15% off, plus free shipping over $65. Checked 16 Dec 2026.",
+intro:"Looking for a DIMA Eyewear coupon or a DIMA Eyewear discount code? We checked two on 16 December 2026: 20% off a first order, and 15% off for everyone else until 31 December 2026. Codes do not stack with each other. DIMA sunglasses start at $26 for marked-down acetate frames such as Aggie and Naomi, while newer styles such as Rikki, Cameo and Veyra cost $68 to $78 and come with a buy-two-get-one-free offer.",
+alt:"DIMA Eyewear acetate sunglasses",
+deals:[["tag","Buy 2, get 1 free","On full-price styles such as Rikki, Cameo, Shena and Veyra."],["ship","Free shipping over $65","In the US and abroad; $6.99 below that in the US."]],
+pol:[["ship","US delivery","5 to 10 business days"],["ret","Returns","30 days, $9.99 fee"],["make","Warranty","1 year on defects"],["chg","Final Sale","No return or exchange"]],
+f:[
+["Does DIMA Eyewear have a first order discount code?","Yes. We checked a 20% first order code on 16 December 2026. If you have ordered before, use the 15% code, which ends on 31 December 2026."],
+["Can I combine DIMA Eyewear discount codes?","No. The codes do not stack with other discounts, so compare the total with and without the code before you pay."],
+["What is the DIMA Eyewear return policy?","30 days from delivery for items in original condition. A $9.99 fee comes off the refund, the original shipping is not refunded, and Final Sale pairs cannot go back."],
+["Is DIMA Eyewear legit?","It is a working shop with published policies, but independent feedback is thin: 3.3 out of 5 from nine Trustpilot reviews on 18 December 2026."],
+["Are DIMA sunglasses polarized?","We found no listing that says so. They are sold with 100% UVA and UVB protection, which is a different feature."],
+["Does DIMA Eyewear ship to the US for free?","Yes, on orders over $65. Below that, standard shipping is $6.99 and express is $19.99."]
+]},
+"argendon":{
+chk:"16 Dec 2026",
+hero:"Free shipping, contiguous US",
+exp:{"PRELUV":"31 Dec 2027","AWXStormpro":"2 Jul 2029","AWShield60":"17 Aug 2028","AWSandidry":"2 Jul 2029"},
+d:"Argendon coupon code and discount codes: 5% off sitewide, 7% off the XStorm Pro and 5% off the Shield 60. Checked 16 Dec 2026.",
+intro:"Looking for an Argendon coupon code? We checked four Argendon discount codes on 16 December 2026: 5% off sitewide, 7% off the XStorm Pro, and 5% off the Shield 60 or the Sandidry Pro 35C. If you are buying an XStorm Pro, use its own code, because it beats the sitewide one. The range runs from 70-pint crawl space dehumidifiers at about $350 to the 180-pint class at about $640 to $720, so 5% is worth roughly $17 to $36.",
+alt:"Argendon crawl space dehumidifier",
+deals:[["ship","Free shipping","Advertised with no minimum, contiguous US only."],["make","5-year warranty","Listed on the main dehumidifiers; register after delivery."]],
+pol:[["ship","Delivery","5 to 14 business days"],["ret","Returns","30 days, unopened, 20% fee"],["make","Warranty","5 years limited"],["chg","Cancel","Within 24 hours of ordering"]],
+f:[
+["Which Argendon coupon code should I use?","Use the XStorm Pro code for that model, since 7% is the biggest saving. For anything else, the sitewide 5% code covers the same discount as the Shield 60 and Sandidry Pro 35C codes."],
+["Is there an Argendon discount code for the 145 pint dehumidifier?","Yes. The Shield 60 is a 145-pint model with its own 5% code, and the sitewide code covers the rest of that class. The Shield 60 cost $459.00 on 16 December 2026."],
+["How long is the Argendon dehumidifier warranty?","The listings show a 5-year limited warranty on the main dehumidifiers. Register the unit on Argendon's warranty page after delivery."],
+["Can I return an Argendon dehumidifier?","Faulty units can go back within 30 days at Argendon's cost. Change-of-mind returns must be unopened, and you pay return shipping plus a 20% restocking fee."],
+["Does Argendon sell dehumidifier parts?","Yes. Filters, control boards, coil sensors, float switches and a pump kit are sold on the store, though some parts were out of stock when we checked."]
 ]}
 };
