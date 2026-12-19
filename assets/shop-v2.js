@@ -179,18 +179,18 @@ f:[
 ["Is ENGWE legit?","Yes. The US site had 4.1 out of 5 from 2,286 Trustpilot reviews on 19 December 2026, with slow repairs as the main complaint."]
 ]},
 "zlike-hair":{
-chk:"16 Dec 2026",
+chk:"19 Dec 2026",
 hero:"Free shipping worldwide",
 exp:{"MC50":"31 Dec 2026","MC30":"31 Dec 2026","MC15":"31 Dec 2026"},
-d:"Zlike Hair coupon codes: $15 off $115+, $30 off $230+ or $50 off $357+ on human hair wigs, plus free shipping. Checked 16 Dec 2026.",
-intro:"Looking for a Zlike Hair coupon code? There are three Zlike Hair promo codes, and the right one depends on your cart: $15 off from $115, $30 off from $230 and $50 off from $357. All were checked on 16 December 2026 and end on 31 December 2026. For a 20-inch glueless 13x4 wig at $217, the $15 code applies; at 24 inches and $262, you reach the $30 one. Product pages also show the shop's own Christmas offers, so compare both totals in the cart before you pay for your human hair wig.",
+d:"Zlike Hair coupon code: 14% off human hair wigs sitewide, or $15, $30 and $50 off by order size, plus free shipping. Checked 19 Dec 2026.",
+intro:"Looking for a Zlike Hair coupon code? Start with the 14% Zlike Hair promo code. We tried it in the cart on 19 December 2026 and a 20-inch glueless 13x4 wig went from $217 to $186.62, while the fixed $15 code gave $202. The three fixed codes also work, at $15 off from $115, $30 off from $230 and $50 off from $357, and they end on 31 December 2026. The 14% code matched or beat them on every human hair wig we tried, from 14 to 30 inches.",
 alt:"Zlike Hair glueless human hair lace wig",
-deals:[["ship","Free worldwide shipping","4 to 6 working days to the US and Canada."],["tag","Christmas sale on site","14% off sitewide was shown on product pages on 19 Dec 2026."]],
+deals:[["ship","Free worldwide shipping","4 to 6 working days to the US and Canada."],["tag","Sale prices included","The 14% code worked on a wig already marked 50% off."]],
 pol:[["ship","US delivery","4 to 6 working days"],["ret","Returns","30 days unworn, $20 fee"],["make","Customised wigs","No returns or exchanges"],["chg","Address change","$20 after dispatch"]],
 f:[
-["Which Zlike Hair coupon code should I use?","Match it to your cart: $15 off from $115, $30 off from $230 and $50 off from $357. Then compare with the sale banner on the product page."],
-["When do the Zlike Hair promo codes expire?","The affiliate network lists 31 December 2026 for all three codes."],
-["Can I use two Zlike Hair codes together?","We have not confirmed that codes stack. Try each one in the cart and keep the lower total."],
+["Which Zlike Hair coupon code should I use?","Try the 14% code first. In our check on 19 December 2026 it saved as much as or more than the $15, $30 and $50 codes at every price we tried."],
+["When do the Zlike Hair promo codes expire?","The $15, $30 and $50 codes are listed until 31 December 2026. The 14% code is a Christmas offer with no end date shown, so check the total in your cart."],
+["Can I use two Zlike Hair codes together?","We have not confirmed that codes stack. Enter them one at a time and keep the lower total."],
 ["Does Zlike Hair offer free shipping?","Yes, to all countries it serves. US orders take 4 to 6 working days after up to 48 working hours of processing."],
 ["Can I return a Zlike wig?","Yes, within 30 days if it is brand new, with a $20 fee. Customised orders cannot be returned."],
 ["Is Zlike Hair legit?","Yes. It had 4.3 out of 5 from 160 Trustpilot reviews on 19 December 2026. Late parcels, shedding and thin hair are the main complaints."]
