@@ -39,6 +39,12 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://defiocoupon.com/stores</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://defiocoupon.com/category/arts-entertainment</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -285,12 +291,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://defiocoupon.com/coupons/zlike-hair</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://defiocoupon.com/coupons/dima-eyewear</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -448,6 +448,12 @@
   </url>
   <url>
     <loc>https://defiocoupon.com/coupons/lapert</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://defiocoupon.com/coupons/zlike-hair</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
