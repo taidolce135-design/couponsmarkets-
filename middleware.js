@@ -88,7 +88,9 @@ async function handleGo(request, context) {
     const p = logGoClick(request, id, link.store);
     if (context && typeof context.waitUntil === 'function') context.waitUntil(p); else await p;
   }
-  return new Response(null, { status: 302, headers: { ...noIndex, Location: link.url } });
+  /* new URL().href doi chu co dau (vd utm=Tài) thanh %XX; de nguyen thi may chu bo mat header Location */
+  let dest = link.url; try { dest = new URL(link.url).href; } catch (e) {}
+  return new Response(null, { status: 302, headers: { ...noIndex, Location: dest } });
 }
 
 const SITE = 'https://defiocoupon.com';
