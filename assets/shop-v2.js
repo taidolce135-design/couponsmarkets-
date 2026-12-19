@@ -145,5 +145,54 @@ f:[
 ["Does Jeulia offer a student discount?","We did not see one on the pages we read. Check with Jeulia support, and compare it with the code above."],
 ["Can I return a Jeulia ring?","Unworn ready-made pieces can go back within 30 days. Custom, engraved and Final Sale items cannot be refunded, and many exchanges cost 35%."],
 ["Is Jeulia legit?","Yes. It had 4.5 out of 5 from 15,244 Trustpilot reviews on 18 December 2026. Late delivery and refunds are the main complaints."]
+]},
+"switchbot":{
+chk:"19 Dec 2026",
+hero:"Free US shipping over $99",
+d:"SwitchBot coupon code: 10% off full-price smart locks, bots, curtains and hubs, plus free US shipping over $99. Checked 19 Dec 2026.",
+intro:"Looking for a SwitchBot coupon code or a SwitchBot promo code? We tried the code below in the US store's cart on 19 December 2026 and it took 10% off a full-price SwitchBot Bot. It did not stack with the holiday sale: the Curtain 3 for rods and the Lock Ultra already had a bigger automatic discount, so no code applied to them. Use the SwitchBot discount code on items without a sale price, such as the Bot, and let the sale do the work on the rest.",
+alt:"SwitchBot Hub 2 with temperature and humidity display",
+deals:[["tag","Holiday sale, no code","Curtain 3 for rods was $67 and Lock Ultra $112 in the cart on 19 Dec 2026."],["ship","Free shipping over $99","Below that, US delivery is $9.99."]],
+pol:[["ship","US delivery","2 to 9 business days"],["ret","Returns","30 days from dispatch"],["make","Warranty","1 year from purchase"],["chg","Return postage","You pay if it simply does not suit"]],
+f:[
+["Does the SwitchBot promo code work on sale items?","No. In our cart check on 19 December 2026 the code worked on a full-price Bot but not on the Curtain 3 or Lock Ultra, which were already reduced."],
+["Is there a SwitchBot student discount?","We did not see one on the US store pages we read. Compare the code above with any sale price before you pay."],
+["Does this SwitchBot discount code work in the UK or EU?","We checked it in the US store only. SwitchBot runs separate stores for other regions, and their codes and prices differ."],
+["Does SwitchBot offer free shipping?","Yes, on US orders over $99. Smaller orders pay $9.99. Alaska, Hawaii and Puerto Rico are served from Hong Kong."],
+["Do I need a hub with a SwitchBot device?","Not for the app nearby. A hub, from $59.99 for the Hub Mini Matter Enabled, adds voice control and access from outside the house."],
+["Is SwitchBot legit?","Yes. It had 4.3 out of 5 from 1,070 Trustpilot reviews on 19 December 2026. Slow support is the most common complaint."]
+]},
+"engwe":{
+chk:"16 Dec 2026",
+hero:"Free US shipping on e-bikes",
+d:"ENGWE coupon code: 10% off in the US store and 10% off in the EU and UK stores, or a fixed amount off selected e-bikes. Checked 16 Dec 2026.",
+intro:"Looking for an ENGWE coupon code or an ENGWE discount code? Pick the one for your store: there is a 10% ENGWE promo code for the USA and a separate 10% code for the EU and UK, checked on 16 December 2026. On an L20 3.0 at $949, 10% is about $95, so it beats the fixed $50 code on almost every bike. The fixed codes make sense only when the 10% code is refused on a selected model. US orders ship free, and Canada pays $400 for freight and tax.",
+alt:"ENGWE electric bike",
+deals:[["tag","Holiday prices","L16 at $649, L20 2.0 at $699 and L20 3.0 at $949 on 19 Dec 2026."],["ship","Free US shipping","7 to 10 days by FedEx or UPS."]],
+pol:[["ship","US delivery","Free, 7 to 10 days"],["ret","Returns","30 days, $300 fee per bike"],["make","Warranty","12 months on main parts"],["chg","Cancel fee","5% before dispatch"]],
+f:[
+["Is there an ENGWE coupon code for the USA?","Yes. The code marked US store takes 10% off at engwe-bikes.com. The one marked EU/UK is for the European and UK sites."],
+["Is there an ENGWE discount code for a first order?","We found no code limited to first orders. The 10% codes above are open to new and returning customers."],
+["Does the ENGWE discount code work on the M20 3.0?","It is listed as a store-wide code, but some sale models can be excluded. Enter it in the cart and check the total before paying."],
+["Should I use 10% off or $50 off?","10% is better on any bike above $500, which covers every adult model we saw in stock. Use the fixed code only if the other is refused."],
+["Can I return an ENGWE bike?","Yes, within 30 days, but ENGWE deducts $300 per bike if there is no quality fault. Cancelling before dispatch costs 5%."],
+["Is ENGWE legit?","Yes. The US site had 4.1 out of 5 from 2,286 Trustpilot reviews on 19 December 2026, with slow repairs as the main complaint."]
+]},
+"zlike-hair":{
+chk:"16 Dec 2026",
+hero:"Free shipping worldwide",
+exp:{"MC50":"31 Dec 2026","MC30":"31 Dec 2026","MC15":"31 Dec 2026"},
+d:"Zlike Hair coupon codes: $15 off $115+, $30 off $230+ or $50 off $357+ on human hair wigs, plus free shipping. Checked 16 Dec 2026.",
+intro:"Looking for a Zlike Hair coupon code? There are three Zlike Hair promo codes, and the right one depends on your cart: $15 off from $115, $30 off from $230 and $50 off from $357. All were checked on 16 December 2026 and end on 31 December 2026. For a 20-inch glueless 13x4 wig at $217, the $15 code applies; at 24 inches and $262, you reach the $30 one. Product pages also show the shop's own Christmas offers, so compare both totals in the cart before you pay for your human hair wig.",
+alt:"Zlike Hair glueless human hair lace wig",
+deals:[["ship","Free worldwide shipping","4 to 6 working days to the US and Canada."],["tag","Christmas sale on site","14% off sitewide was shown on product pages on 19 Dec 2026."]],
+pol:[["ship","US delivery","4 to 6 working days"],["ret","Returns","30 days unworn, $20 fee"],["make","Customised wigs","No returns or exchanges"],["chg","Address change","$20 after dispatch"]],
+f:[
+["Which Zlike Hair coupon code should I use?","Match it to your cart: $15 off from $115, $30 off from $230 and $50 off from $357. Then compare with the sale banner on the product page."],
+["When do the Zlike Hair promo codes expire?","The affiliate network lists 31 December 2026 for all three codes."],
+["Can I use two Zlike Hair codes together?","We have not confirmed that codes stack. Try each one in the cart and keep the lower total."],
+["Does Zlike Hair offer free shipping?","Yes, to all countries it serves. US orders take 4 to 6 working days after up to 48 working hours of processing."],
+["Can I return a Zlike wig?","Yes, within 30 days if it is brand new, with a $20 fee. Customised orders cannot be returned."],
+["Is Zlike Hair legit?","Yes. It had 4.3 out of 5 from 160 Trustpilot reviews on 19 December 2026. Late parcels, shedding and thin hair are the main complaints."]
 ]}
 };

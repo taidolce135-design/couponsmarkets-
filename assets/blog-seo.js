@@ -33,6 +33,5 @@ window.BLOG_SEO={
 "whatconverts":["WhatConverts Reviews 2026: Call and Lead Tracking",null],
 "maono":["MAONO Reviews 2026: Podcast and Streaming Mics Compared","MAONO reviews: USB/XLR dynamic mics, wireless lavaliers and streaming mixers from $24.99. The best picks for podcasters and streamers, and how to save."],
 "mirisperfume":["MIRIS Perfume Reviews 2026: Long-Lasting Inspired Scents","MIRIS perfume reviews: long-lasting eau de parfum and roll-on oils inspired by popular fragrances, with 100ml sprays from about $9. How to save."],
-"murphy-and-mcneil":["Murphy and McNeil Review 2026: Shave Soaps and Grooming","Murphy and McNeil review: a wet shaving shop with artisan shave soaps, aftershaves, brushes, beard care and colognes from small makers. What to buy."],
-"zlike-hair":["Zlike Hair Reviews 2026: Glueless Human Hair Wigs",null]
+"murphy-and-mcneil":["Murphy and McNeil Review 2026: Shave Soaps and Grooming","Murphy and McNeil review: a wet shaving shop with artisan shave soaps, aftershaves, brushes, beard care and colognes from small makers. What to buy."]
 };
