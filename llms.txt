@@ -10,7 +10,7 @@ Defio Coupon may earn a commission when a code or link is used to buy something.
 - [Home as Markdown](https://defiocoupon.com/index.md): every store and offer, updated from the live data
 - [Blog](https://defiocoupon.com/blog): shopping guides and store reviews
 - [About](https://defiocoupon.com/about)
-- [Contact](https://defiocoupon.com/contact): taiflows@defio.io
+- [Contact](https://defiocoupon.com/contact): support@defiocoupon.com
 - [Terms of use](https://defiocoupon.com/terms-of-use)
 - [Privacy policy](https://defiocoupon.com/privacy-policy)
 - [Security](https://defiocoupon.com/security)

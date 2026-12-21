@@ -146,7 +146,7 @@ function toMarkdown(stores) {
   lines.push('', '## More', '',
     '- [Blog](' + SITE + '/blog)',
     '- [About](' + SITE + '/about)',
-    '- [Contact](' + SITE + '/contact): taiflows@defio.io',
+    '- [Contact](' + SITE + '/contact): support@defiocoupon.com',
     '- [Terms of use](' + SITE + '/terms-of-use)',
     '- [Privacy policy](' + SITE + '/privacy-policy)', '- [Security](' + SITE + '/security)',
     '- [Sitemap](' + SITE + '/sitemap.xml)', '');
