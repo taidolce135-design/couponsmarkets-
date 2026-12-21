@@ -146,7 +146,50 @@ f:[
 ["Can I return a Jeulia ring?","Unworn ready-made pieces can go back within 30 days. Custom, engraved and Final Sale items cannot be refunded, and many exchanges cost 35%."],
 ["Is Jeulia legit?","Yes. It had 4.5 out of 5 from 15,244 Trustpilot reviews on 18 December 2026. Late delivery and refunds are the main complaints."]
 ]},
-"switchbot":{
+"luvme-hair":{
+chk:"21 Dec 2026",
+hero:"30% off for new customers",
+d:"Luvme coupon code: 30% off sitewide for new customers, or free shipping on a first order. Checked with Awin on 21 Dec 2026.",
+intro:"Looking for a Luvme coupon code or a Luvme promo code? On 21 December 2026 Luvme Hair listed two new-customer offers through its affiliate network: a Luvme discount code for 30% off sitewide and a free shipping code, both valid to 31 December 2026. Both are for a first order. On a $199.90 glueless closure wig, 30% is about $60, so the percentage code is usually the better choice, and Luvme wigs ship by express post either way.",
+alt:"Curly human hair glueless wig from Luvme Hair",
+deals:[["ship","Express shipping","Ships within 24 hours, about 2 to 6 working days."],["tag","Beginner glueless wigs","Minimalist lace units from $79.90 on 21 Dec 2026."]],
+pol:[["ship","US delivery","About 2 to 6 working days"],["ret","Returns","30 days, unused with uncut lace"],["make","Refund timing","2 business days after inspection"],["chg","Bank fees","Paid by the customer"]],
+f:[
+["Is there a Luvme coupon code for a first order?","Yes. Both codes above were listed for new customers on 21 December 2026: 30% off sitewide or free shipping."],
+["Can I use two Luvme discount codes together?","Usually only one code works per order. Choose the 30% code unless shipping is the larger cost."],
+["Does the Luvme Hair discount code work on sale wigs?","The offer says sitewide, but the store can exclude items at checkout. Check the total before you pay."],
+["How long does Luvme shipping take?","The store says orders ship within 24 hours and arrive in about 2 to 6 working days, with possible holiday and customs delays."],
+["Can I return a Luvme wig after cutting the lace?","No. Returns need the lace untouched and the hair uncut, unbleached and its colour unchanged."]
+]},
+"bond-mason":{
+chk:"21 Dec 2026",
+hero:"15% off checked in the cart",
+d:"Bond and Mason discount code: 15% off handbags, crossbody bags and backpacks, checked in the cart on 21 Dec 2026. Free standard shipping on most orders.",
+intro:"Looking for a Bond and Mason discount code or a Bond and Mason promo code? We added two handbags to the cart on 21 December 2026 and the code below took 15% off each one, on top of the sale price. On a 28 euro handbag that saves about 4.20 euros. Standard shipping is free on most orders. Returns cost you postage, so measure a bag you own against the listed size before you use the Bond and Mason coupon code.",
+alt:"Woman carrying a black Bond & Mason handbag",
+deals:[["ship","Free standard shipping","On most orders, shown on the product page and in the cart."],["tag","Sale prices","Most handbags were 28 euros on 21 Dec 2026."]],
+pol:[["ship","Delivery","1 to 2 days to prepare, 3 to 7 days transit"],["ret","Returns","30 days, unused, original packaging"],["chg","Return postage","You pay, no label provided"],["make","Cancel","Within 2 hours of ordering"]],
+f:[
+["Is there a Bond and Mason discount code for a first order?","The code above worked in our cart check on 21 December 2026 and is not limited to first orders as far as we saw."],
+["Does the Bond and Mason code work on sale items?","Yes. In our cart check it took 15% off handbags that were already reduced to 28 euros."],
+["Is there a Bond and Mason discount code for the UK?","The store lets you switch to pounds. We checked the code in one region only, so confirm the discount in your cart."],
+["Does Bond and Mason have free delivery?","Standard shipping is free on most orders. The product page and cart show whether yours qualifies."],
+["Can I return a Bond and Mason bag for free?","No. You have 30 days, but you pay return postage and the original shipping is not refunded."]
+]},
+"lapert":{
+chk:"",
+hero:"Czech delivery 49 CZK",
+d:"Lapert.cz deals for home, fashion and hobby items: what delivery, import fees and returns cost before you order. No code needed.",
+intro:"Lapert.cz had no coupon code listed on 21 December 2026, so the best savings come from reading the total before you pay. Delivery to a Czech address is 49 CZK, some listings add a 150 CZK import fee per product, and Klarna adds 49 CZK. Returns are open for 30 days but go to Spain at your cost, about 340 CZK by Czech Post for a parcel up to 1 kg.",
+alt:"Home and hobby products sold on Lapert.cz",
+deals:[["tag","Low listed prices","A cashmere blend scarf was 319 CZK on 19 Dec 2026."],["ship","Flat delivery","49 CZK to a Czech address."]],
+pol:[["ship","Delivery","5 to 14 working days"],["ret","Returns","30 days, postage to Spain"],["chg","Import fee","150 CZK per product on some items"],["make","Late parcel","Refund or resend after 75 days"]],
+f:[
+["Is there a Lapert discount code?","We found none on 21 December 2026. Listed prices are already reduced, so compare the total including delivery and any import fee."],
+["How much is Lapert delivery?","49 CZK to a Czech address. Some items add a 150 CZK import fee per product."],
+["How long does Lapert take to deliver?","5 to 14 working days from payment, so allow up to three weeks."],
+["Can I return an item to Lapert?","Yes, within 30 days. The parcel goes to a centre near Madrid and you pay the postage unless the item is faulty."]
+]},"switchbot":{
 chk:"19 Dec 2026",
 hero:"Free US shipping over $99",
 d:"SwitchBot coupon code: 10% off full-price smart locks, bots, curtains and hubs, plus free US shipping over $99. Checked 19 Dec 2026.",
