@@ -161,6 +161,51 @@ f:[
 ["How long does Luvme shipping take?","The store says orders ship within 24 hours and arrive in about 2 to 6 working days, with possible holiday and customs delays."],
 ["Can I return a Luvme wig after cutting the lace?","No. Returns need the lace untouched and the hair uncut, unbleached and its colour unchanged."]
 ]},
+"rowabi":{
+chk:"22 Dec 2026",
+hero:"20% to 50% off, no code needed",
+d:"Rowabi discount code check: the year-end sale takes 20% to 50% off most lights in the cart with no code. Free US shipping over $200. Checked 22 Dec 2026.",
+intro:"Looking for a Rowabi discount code or a Rowabi promo code? On 22 December 2026 we added seven products to the cart and a year-end sale came off six of them by itself: a 24-inch Luminous pendant dropped from $345 to $276 and an outdoor Daisy Cone from $355 to $248.50. The Rowabi coupon codes we tried did not stack with that sale, so we do not list one. Open the shop, add the light and read the total in the cart, because the lower price is not shown on the product page.",
+alt:"Rowabi woven pendant lights hanging over a garden dining table",
+deals:[["tag","Year-end sale, no code","20%, 30% or 50% off in the cart, depending on the product, on 22 Dec 2026."],["ship","Free shipping over $200","To the 48 contiguous states, from Houston."]],
+pol:[["ship","Delivery","Ships in 1 to 2 business days, 3 to 5 in transit"],["ret","Returns","45 days, unused and never installed"],["chg","Return label","$39 to $179 per pendant, by size"],["make","Damage","Report at once, with photos"]],
+f:[
+["Is there a Rowabi discount code?","We list none for now. The three codes we tried on 22 December 2026 were not accepted while the automatic sale was running, and the sale was the bigger saving anyway."],
+["How do I get the Rowabi sale price?","Add the light to your cart. The product page still shows the list price, and the reduction appears in the cart."],
+["Does Rowabi offer free shipping?","Yes, on orders over $200 in the 48 contiguous states. Alaska, Hawaii and Puerto Rico take 10 to 15 days."],
+["Is Rowabi legit?","Yes. It ships from a warehouse in Houston and had 4.2 out of 5 from 26 Trustpilot reviews on 22 December 2026. The complaints are about delivery and slow contact."],
+["Can I return a Rowabi light for free?","Only if it arrives damaged or wrong. Otherwise you pay the return label, and the original shipping is not refunded."]
+]},
+"jlm-marine":{
+chk:"22 Dec 2026",
+hero:"8% off checked in the cart",
+d:"JLM Marine coupon code: 8% off outboard impeller kits, carburetors and fuel pumps, checked in the cart on 22 Dec 2026. Works on reduced items too.",
+intro:"Need a JLM Marine coupon code or a JLM Marine discount code before you order an outboard part? We tested the code below in the cart on 22 December 2026 and it took 8% off a $57.99 full-price part and also off a $29.95 item that was already reduced. On a $64.50 water pump impeller kit that saves about $5. Confirm the part number and serial range before you pay: a change-of-mind return costs 20% of the price, far more than any coupon saves.",
+alt:"New water pump impeller fitted in an outboard lower unit",
+deals:[["tag","Reduced listings","Some kits show a lower price beside the old one, and the code worked on a reduced item."],["ship","US stock","Parts in US warehouses arrive within about 7 days."]],
+pol:[["ship","Delivery","1 to 5 days, 7 days or about 12, by warehouse"],["ret","Returns","7 days, unused, return number needed"],["chg","Restocking fee","20% for a change of mind"],["make","Wrong or faulty","Replacement or full refund, no fee"]],
+f:[
+["Is there a JLM Marine coupon code that works?","Yes. The code above took 8% off in our cart check on 22 December 2026."],
+["Does the JLM Marine discount code work on sale items?","It did in our check: a decal kit already reduced to $29.95 came down to $27.56."],
+["Is JLM Marine a legit company?","It is a real parts maker and store. The BBB lists it in Hebron, Kentucky, with a B rating and two complaints in the past year about delays and refunds."],
+["How long does JLM Marine take to ship?","1 to 5 business days from Amazon stock, up to 7 days from a US warehouse and about 12 days from China."],
+["Can I return a JLM Marine part?","Within 7 days, unused and with an approved return number. You pay postage and a 20% fee unless the store made the mistake."]
+]},
+"doorstepink":{
+chk:"22 Dec 2026",
+hero:"10% off checked in the cart",
+d:"DoorStepInk discount code: 10% off remanufactured and original ink and toner, checked in the cart on 22 Dec 2026. Free shipping over $45.",
+intro:"Looking for a DoorStepInk discount code, coupon code or promo code? We tested the one below in the cart on 22 December 2026 and it took 10% off both a full-price toner cartridge and an item already on sale. On a $44.96 Epson 786XL four-pack that saves about $4.50. The home page also advertises free shipping over $45. Check that your printer accepts remanufactured ink first, then test every cartridge as soon as it arrives, because the refund terms are vague.",
+alt:"White office inkjet printer on a dark desk",
+deals:[["ship","Free shipping over $45","As advertised on the store home page."],["tag","Reduced cartridges","Own-brand sets are listed well below the crossed-out price."]],
+pol:[["ship","Dispatch","1 to 2 days, an estimate"],["ret","Guarantee","Exchange or refund, no time limit stated"],["chg","Missing parcel","Resent after 15 business days"],["make","Recycling","Free label for 4 or more ink cartridges"]],
+f:[
+["Is there a DoorStepInk coupon code for a first order?","Yes, the code above. It took 10% off in our cart check on 22 December 2026."],
+["Does the DoorStepInk promo code work on sale items?","It did in our check, on an HP ink set that was already reduced."],
+["Is DoorStep Ink legit?","It is a real store, but its Trustpilot score was 2.4 out of 5 from 25 reviews on 22 December 2026, with complaints about cartridges that did not print and refused refunds."],
+["Does DoorStepInk offer free shipping?","The home page advertises it on orders over $45. Check the total at checkout."],
+["What if a DoorStepInk cartridge does not work?","Contact the store within days, with a photo of the error message. The policy promises an exchange or refund but gives no deadline."]
+]},
 "bond-mason":{
 chk:"21 Dec 2026",
 hero:"15% off checked in the cart",

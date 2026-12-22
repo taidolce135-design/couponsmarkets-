@@ -26,11 +26,9 @@ window.BLOG_SEO={
 "bricks-masons":["Bricks Masons Reviews 2026: Is the Masonic Store Legit?","Bricks Masons reviews: an online Masonic store with aprons, regalia, jewelry and gifts for Masons, Shriners and Eastern Star. What to buy and how to save."],
 "lalamira":["LalaMira Reviews 2026: Flower Girl and Communion Dresses","LalaMira reviews: flower girl, birthday, pageant and first communion dresses from under $40 to about $230. How to choose the size and how to save."],
 "jennibag":["JenniBag Reviews 2026: Carry-On Travel Bag Worth It?","JenniBag reviews: women's carry-on travel bags, vacuum packing kits and organizers built to avoid checked-bag fees. How the system works and how to save."],
-"doorstepink":["DoorStepInk Reviews 2026: Cheaper Ink and Toner","DoorStepInk reviews: US-remanufactured and original ink and toner for HP, Canon, Epson and Brother, up to 70% below OEM. How to buy smart and save."],
 "kisslove-hair":["KissLove Hair Reviews 2026: Glueless Human Hair Wigs","KissLove Hair reviews: 100% human hair wigs, including glueless, 360 lace, bob and colored styles, with flash deals from $69. How to pick the right wig."],
 "weave":["Weave Reviews 2026: Practice Phones, Texting and Payments","Weave reviews: phones, patient texting, reminders, reviews, scheduling and payments in one platform for dental, vet and medical practices, from $199/mo."],
 "tenable":["Tenable Nessus Review 2026: Worth It for Small Teams?","Tenable Nessus review: what Nessus Professional and Expert scan, what a license costs, how the 7-day free trial works and who should buy it."],
-"whatconverts":["WhatConverts Reviews 2026: Call and Lead Tracking",null],
 "maono":["MAONO Reviews 2026: Podcast and Streaming Mics Compared","MAONO reviews: USB/XLR dynamic mics, wireless lavaliers and streaming mixers from $24.99. The best picks for podcasters and streamers, and how to save."],
 "mirisperfume":["MIRIS Perfume Reviews 2026: Long-Lasting Inspired Scents","MIRIS perfume reviews: long-lasting eau de parfum and roll-on oils inspired by popular fragrances, with 100ml sprays from about $9. How to save."],
 "murphy-and-mcneil":["Murphy and McNeil Review 2026: Shave Soaps and Grooming","Murphy and McNeil review: a wet shaving shop with artisan shave soaps, aftershaves, brushes, beard care and colognes from small makers. What to buy."]
