@@ -282,5 +282,49 @@ f:[
 ["Does Zlike Hair offer free shipping?","Yes, to all countries it serves. US orders take 4 to 6 working days after up to 48 working hours of processing."],
 ["Can I return a Zlike wig?","Yes, within 30 days if it is brand new, with a $20 fee. Customised orders cannot be returned."],
 ["Is Zlike Hair legit?","Yes. It had 4.3 out of 5 from 160 Trustpilot reviews on 19 December 2026. Late parcels, shedding and thin hair are the main complaints."]
+]},
+"rockbros":{
+chk:"23 Dec 2026",
+hero:"5% extra on top of the sale",
+d:"ROCKBROS coupon code check: 5% off a first order worked on top of the Christmas sale, checked in the cart 23 Dec 2026. Free US shipping from $50.",
+intro:"Looking for a ROCKBROS coupon code or a ROCKBROS discount code for a first order? On 23 December 2026 we put a $69.99 pannier in the cart with the store's free gift. The Christmas sale brought it to $61.60, and MINTY5 took it down to $58.52. WELCOME10 was refused while that sale was active. It is worth trying when no sale applies. Prices on this US store cover the 48 contiguous states only, and clearance items cannot be sent back.",
+alt:"Cyclist in a patterned jersey and black helmet riding past green trees",
+deals:[["tag","Christmas sale, no code","12% off two items and 15% off three, taken in the cart on 23 Dec 2026."],["ship","Free shipping from $50","Orders below $50 pay $5.99. Bikes are charged separately, from $40."]],
+pol:[["ship","Delivery","3 to 4 business days stated; some buyers waited weeks"],["ret","Returns","30 days, unused, approved first"],["chg","Return postage","Paid by you unless the shop made the mistake"],["make","Damage","Report within 72 hours, with photos"]],
+f:[
+["Which ROCKBROS promo code works during the sale?","MINTY5 did in our cart check on 23 December 2026: it took 5% more after the automatic discount. WELCOME10 did not apply at the same time."],
+["Is there a ROCKBROS discount code for a first order?","Yes. MINTY5 is for new customers and can be used once per customer, according to the store's terms."],
+["Does ROCKBROS offer free shipping?","Yes, from $50 within the 48 contiguous states. Below that, shipping is $5.99. Alaska, Hawaii and Puerto Rico are not served."],
+["Is ROCKBROS legit?","Yes. The US store had 4.0 out of 5 from 85 Trustpilot reviews on 23 December 2026. The low ratings are mostly about slow replies, late orders and helmet sizing."],
+["Can I return ROCKBROS clearance items?","No. Sale and clearance items are final sale. Other unused items can go back within 30 days once the shop approves it."]
+]},
+"tabasquishy":{
+chk:"23 Dec 2026",
+hero:"10% off checked in the cart",
+d:"TABASQUISHY discount code: 10% off squishy toys, blind boxes and DIY kits, checked in the cart 23 Dec 2026. Read the return rule before you buy.",
+intro:"Need a TABASQUISHY discount code or a taba squishy promo code? We checked the code below in the cart on 23 December 2026. It took 10% off a full-price toy, a blind box that was already reduced and a DIY dumpling kit, so a $14.99 squishy comes to about $13.49 before shipping. Please read this part too: the store had 1.7 out of 5 on Trustpilot from 41 reviews that day, mostly because of torn toys and refused refunds. A small first order is the sensible way to try it.",
+alt:"Pink and pastel squishy toys shaped like cushions, cameras and suitcases on a soft blanket",
+deals:[["tag","Reduced items count too","The code also worked on a blind box that already had a lower price."],["ship","Free US shipping over $59","Below that, US delivery costs $6.99."]],
+pol:[["ship","Delivery","8 to 14 business days in the US"],["ret","Returns","30 days, only sealed and intact"],["chg","Return postage","To China, at your cost, for a change of mind"],["make","Quality problem","Photos within 5 business days"]],
+f:[
+["Is there a TABASQUISHY coupon code that works?","Yes. The code above took 10% off in our cart check on 23 December 2026."],
+["Does the TABASQUISHY promo code work on DIY kits?","It did in our check: the DIY dumpling kit dropped by 10% as well."],
+["Is taba squishy legit?","The shop is real and sends real toys, but it had 1.7 out of 5 from 41 Trustpilot reviews on 23 December 2026. Torn toys and refused refunds are the main complaints."],
+["Can I return a squishy I have opened?","Not for a change of mind. The package has to be sealed. For a faulty toy, take photos through the clear bag and write within 5 business days."],
+["How long does TABASQUISHY take to ship?","The store states 8 to 14 business days for the US, 5 to 10 days for the UK and 8 to 15 for Canada."]
+]},
+"eeboo":{
+hero:"Puzzles and games from $13.99",
+d:"eeBoo coupon code guide: no public code right now, but 1000-piece puzzles are $26.99 and US shipping is free from $75. Returns are not accepted.",
+intro:"Looking for an eeBoo coupon code or an eeBoo discount code? We have no shared code to list at the moment. The shop does say it gives 10% off a first order when you join its newsletter, and it accepts one code per order. On 23 December 2026 a 1000-piece puzzle was $26.99, a round 500-piece one mostly the same, and pencils and sketchbooks started around $9 to $13. Shipping is free from $75 after any discount. Choose carefully, because eeBoo takes no returns or exchanges.",
+alt:"eeBoo Moon Garden 1000-piece puzzle box with owls and flowers on a garden table",
+deals:[["tag","Bundles","Five 1000-piece puzzles for $121.99 instead of $134.99, on 23 Dec 2026."],["ship","Free shipping from $75","Continental US, counted after the discount. Below that it is $8.99."]],
+pol:[["ship","Delivery","Packed in 2 to 3 business days, from Massachusetts"],["ret","Returns","Not accepted, no exchanges"],["chg","Order changes","About 15 minutes after you order"],["make","Problem with an order","Email the shop"]],
+f:[
+["Is there an eeBoo promo code?","We have none to share for now. The shop advertises 10% off a first order for newsletter sign-ups, and only one code can be used per order."],
+["When is the next eeBoo puzzle sale?","The shop runs sales from time to time but gives no fixed dates. Free shipping from $75 is available between sales."],
+["Can I combine eeBoo discount codes?","No. The FAQ says one promotion code per order, and a code does not lower the shipping cost."],
+["Can I return an eeBoo puzzle?","No. The shop does not accept returns or exchanges. If something is wrong with the order, you contact them by email."],
+["Is eeBoo legit?","Yes. It was founded in 1994 and had 4.9 out of 5 from 108 Trustpilot reviews on 23 December 2026."]
 ]}
 };
