@@ -326,5 +326,50 @@ f:[
 ["Can I combine eeBoo discount codes?","No. The FAQ says one promotion code per order, and a code does not lower the shipping cost."],
 ["Can I return an eeBoo puzzle?","No. The shop does not accept returns or exchanges. If something is wrong with the order, you contact them by email."],
 ["Is eeBoo legit?","Yes. It was founded in 1994 and had 4.9 out of 5 from 108 Trustpilot reviews on 23 December 2026."]
+]},
+"apolosign":{
+chk:"24 Dec 2026",
+hero:"$40 off, no code needed",
+d:"Apolosign coupon check: $40 comes off in the cart during the Christmas sale, no code needed, checked 24 Dec 2026. Free US shipping, 30-day returns.",
+intro:"Looking for an Apolosign coupon or an Apolosign discount code? On 24 December 2026 the store took $40 off in the cart by itself. A 15.6-inch digital calendar went from $279 to $239, and a 27-inch one from $579 to $539. The two codes we tried on top were refused while the sale is running, so we do not list them. The sale is announced until 31 December 2026.",
+alt:"Mother and child preparing vegetables next to a digital calendar mounted on a fridge",
+deals:[["tag","Christmas sale, no code","$40 came off a calendar, a PackGo TV and a pair of photo frames in our cart on 24 Dec 2026."],["ship","Free US shipping","Continental US only. Alaska, Hawaii, Puerto Rico and P.O. boxes are not served."]],
+pol:[["ship","Delivery","2 to 5 business days after dispatch"],["ret","Returns","30 days, factory reset first, full packaging"],["chg","Return postage","Paid by you unless the item is faulty"],["make","Damage","Report within 48 hours, with photos"]],
+f:[
+["Is there an Apolosign digital calendar coupon code?","No code is needed for the current sale. The cart takes $40 off by itself, and it refused the codes we tried on 24 December 2026."],
+["Can I combine an Apolosign discount code with the sale?","Not in our check. Both codes we entered were rejected while the automatic $40 discount was active."],
+["What if the price drops after I buy?","The store's policy lets you ask for the difference if the same item gets cheaper on its site within 30 days and is still in stock."],
+["Does Apolosign charge a subscription?","No. The store says the calendar has no subscription plans at present and that all features are included."],
+["Is Apolosign legit?","Yes. It had 4.8 out of 5 from 354 Trustpilot reviews on 24 December 2026. The few low ratings mention a faulty screen and a refund dispute."]
+]},
+"sirui":{
+chk:"24 Dec 2026",
+hero:"5% off checked in the cart",
+d:"SIRUI discount code: 5% off lenses, tripods and heads, checked in the cart 24 Dec 2026, also on reduced items. Free US shipping starts at $149.",
+intro:"Need a SIRUI discount code or a SIRUI coupon code for a lens or tripod? We put four products in the cart on 24 December 2026 and the code below took 5% off each one. The Aurora 85mm went from $381.65 to $362.57, although it was already reduced from $599. The AM-324 tripod went from $159 to $151.05. Choose the lens mount carefully, because you pay the postage if you send it back.",
+alt:"Row of SIRUI Venus anamorphic lenses standing on a reflective surface",
+deals:[["tag","Works on reduced items","5% came off a lens that was already on sale, on 24 Dec 2026."],["ship","Free US shipping","From $299 for lenses and lights, from $149 for tripods and accessories."]],
+pol:[["ship","Delivery","3 to 7 business days in the US"],["ret","Returns","30 days, US and EU only, no scratches"],["chg","Return postage","Paid by you; a loss in value may be deducted"],["make","Warranty","6 years on tripods, 3 on camera lenses, authorised dealers only"]],
+f:[
+["Does the SIRUI lens coupon code work on sale items?","Yes. In our cart check on 24 December 2026 it took 5% off an Aurora 85mm lens that was already reduced."],
+["Is there a SIRUI student discount?","We did not find a student discount on the store pages we read. The code on this page needs no student proof."],
+["Does SIRUI ship free in the US?","Yes, from $299 for lenses and lights and from $149 for tripods and accessories. Some heavy cine lenses are excluded."],
+["Is SIRUI a good brand?","Tests of its lenses are mostly positive. The store itself had 3.7 out of 5 from 115 Trustpilot reviews on 24 December 2026, with complaints about stock, returns and warranty."],
+["Is the warranty valid if I buy elsewhere?","Only from an authorised dealer. Buyers who ordered through other marketplace sellers say they were refused help."]
+]},
+"dtwooo":{
+chk:"24 Dec 2026",
+hero:"10% off checked in the cart",
+d:"DTWOOO promo code: 10% off golf polos, quarter-zips and blind boxes, checked in the cart 24 Dec 2026. US shipping is $3.99, free from $89.99.",
+intro:"Need a DTWOOO promo code or a DTWOOO discount code for golf wear? The code below took 10% off in our cart on 24 December 2026. A quarter-zip went from $41.99 to $37.80, two $19.99 polos from $39.98 to $35.99, and a three-piece blind box from $59.99 to $54. If you buy several full-price pieces, look at the holiday sale box on the product page too, because it grows with the number of items.",
+alt:"Man wearing a light blue printed DTWOOO golf polo",
+deals:[["tag","Holiday sale by quantity","Product pages showed 10% for one item up to 30% for five or more on 24 Dec 2026, not on items at $19.99 or less."],["ship","Free shipping from $89.99","Standard US delivery is $3.99 below that."]],
+pol:[["ship","Delivery","3 to 5 business days, after 1 to 3 days of processing"],["ret","Returns","30 days, unworn with tags"],["chg","Return cost","A label fee based on the number of items"],["make","No returns","Sale items at $19.99 or less, blind boxes, gifts"]],
+f:[
+["Does the DTWOOO golf promo code work on a blind box?","Yes. It took a three-piece box from $59.99 to $54 in our cart on 24 December 2026. Blind boxes cannot be returned."],
+["Is the code better than the holiday sale?","For one item both give about 10%. For three or more full-price items the quantity offer on the product page was larger, so compare the two totals."],
+["How much is DTWOOO shipping?","$3.99 in the US for orders under $89.99 and free above that. Express is free from $200."],
+["Which DTWOOO items cannot be returned?","Sale items priced at $19.99 or less, anything marked Final Sale, blind boxes, customised pieces and free gifts."],
+["Is DTWOOO legit?","It is a working store, but it had only 3 Trustpilot reviews and a score of 3.2 on 24 December 2026. Start with one item."]
 ]}
 };
