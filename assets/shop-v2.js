@@ -416,5 +416,21 @@ f:[
 ["Can I return a LalaMira flower girl dress?","Yes, a full-price standard size within 30 days, unworn. Sale items and custom sizes cannot be returned."],
 ["Is LalaMira legit?","It delivers, and most of its recent reviews are positive. It also had 306 one-star ratings among 427 on Trustpilot on 25 December 2026, mostly from before 2022."],
 ["How early should I order?","The store advises three to four months for made-to-order dresses and at least one month for ready-made ones."]
+]},
+"magcubic":{
+chk:"25 Dec 2026",
+hero:"New Year sale until 15 Jan 2027",
+exp:{"NXN55":"15 Jan 2027","Q7EYX":"15 Jan 2027","PAEH4":"15 Jan 2027"},
+d:"Magcubic coupon code: 16%, 21% or 25% off projectors by order size, checked in the cart 25 Dec 2026. Valid until 15 Jan 2027, Flash Sale excluded.",
+intro:"Looking for a Magcubic coupon code or a Magcubic projector discount code? The store's New Year sale has three, and the size of your order decides which one to use: 16% off from $50, 21% off from $100 and 25% off from $200. We checked them in the cart on 25 December 2026, and the HY350GT went from $169.99 to $134.30. They end on 15 January 2027 and do not work on accessories or Flash Sale listings.",
+alt:"Silver Magcubic projector on a stand on a wooden table with autumn leaves",
+deals:[["tag","Flash Sale listings","Some models have a second page at a lower price, such as the HY350MAX at $95 instead of $123.99 on 25 Dec 2026. The codes do not apply there."],["ship","Free shipping","To 103 countries, including the US, UK, Canada, Australia and most of Europe."]],
+pol:[["ship","Delivery","About 2 to 8 business days to the US and Europe, says the store"],["ret","Returns","30 days, unopened unless faulty"],["make","Warranty","1 year"],["chg","Cancel","Within 24 hours, if not shipped yet"]],
+f:[
+["Which Magcubic promo code should I use?","Pick by order total. The 16% code starts at $50, the 21% code at $100 and the 25% code at $200."],
+["Why does my Magcubic discount code not work?","Check the page you added the projector from. The codes leave out accessories and Flash Sale listings, and in our cart check one was refused on the L018 promotion page."],
+["When do the Magcubic codes expire?","The store's banner gives 15 January 2027 as the last day of the New Year sale."],
+["Is the Flash Sale price better than the code?","It depends on the model. The HY350GT was $135 on its promotion page and $134.30 on the normal page with the 21% code, so compare both totals."],
+["Can I return a Magcubic projector if I do not like it?","Only unopened, within 30 days, and you pay the postage. A faulty one can be returned after opening."]
 ]}
 };
