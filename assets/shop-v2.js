@@ -371,5 +371,50 @@ f:[
 ["How much is DTWOOO shipping?","$3.99 in the US for orders under $89.99 and free above that. Express is free from $200."],
 ["Which DTWOOO items cannot be returned?","Sale items priced at $19.99 or less, anything marked Final Sale, blind boxes, customised pieces and free gifts."],
 ["Is DTWOOO legit?","It is a working store, but it had only 3 Trustpilot reviews and a score of 3.2 on 24 December 2026. Start with one item."]
+]},
+"outin":{
+chk:"25 Dec 2026",
+hero:"5% off checked in the cart",
+d:"OutIn coupon code: 5% off the Nano, Nano 2 and accessories, checked in the cart 25 Dec 2026, also on sale items. Free US shipping starts at $39.",
+intro:"Looking for an OutIn coupon code or an OutIn discount code for a portable espresso machine? The code below took 5% off in our cart on 25 December 2026. The Nano went from $149.99 to $142.50 and the Nano 2 from $179.99 to $171. It also worked on a gift set that the store had already reduced from $249.99 to $212.50. Building a set? Compare with the store's own 20% bundle offer on three items.",
+alt:"Hand holding a black OutIn Mino portable espresso machine brewing into a glass in the snow",
+deals:[["tag","20% off three items","The bundle builder showed a Nano, a Fino grinder and a LattoGo frother for $303.97 instead of $399.97 on 25 Dec 2026."],["ship","Free shipping from $39","US orders, except Alaska, Hawaii and P.O. boxes."]],
+pol:[["ship","Dispatch","About 48 hours; December orders took longer, buyers say"],["ret","Returns","30 days, approval needed first"],["chg","Return postage","Paid by you unless the item is faulty"],["make","Warranty","12 months, plus 6 on selected items if you register"]],
+f:[
+["Does the OutIn Nano coupon work on sale items?","Yes. On 25 December 2026 it took 5% off a gift set that was already reduced in the cart."],
+["Is there an OutIn discount code for a first order?","The code on this page did not ask whether the order was a first one. We saw no separate first-order code we could confirm."],
+["Does OutIn have a military discount?","We did not find one on the store pages we read, so ask support before you order."],
+["Does the code work on the Nano 2?","Yes, it went from $179.99 to $171 in our cart. Some colours were pre-orders shipping in mid-January 2027."],
+["Is OutIn legit?","Yes. It had 4.3 out of 5 from 385 Trustpilot reviews on 25 December 2026. Recent low ratings are mostly about late orders after the November sales."]
+]},
+"trieye":{
+chk:"25 Dec 2026",
+hero:"10% off checked in the cart",
+d:"TriEye coupon code: 10% off The View, The Classic, The Clip and kits, checked in the cart 25 Dec 2026, also on reduced prices. 30-day returns.",
+intro:"Need a TriEye coupon code or a TriEye discount code for cycling glasses with a mirror? The code below took 10% off in our cart on 25 December 2026, even where the store had already cut the price. The View went from $80.10 to $72.09, The Clip from $71.10 to $63.99 and the Essential Cyclist Kit from $149 to $134.10. Choose the mirror side carefully: left for the US and mainland Europe, right for the UK and Australia.",
+alt:"Road cyclist wearing TriEye glasses with a car approaching from behind on a coastal road",
+deals:[["tag","Kits cost less than the parts","The cyclist kit was listed at $149 instead of $172, and the rowing kit from $157 instead of $179.90."],["ship","Free US shipping","On orders over $69."]],
+pol:[["ship","Delivery","2 to 10 business days in the US"],["ret","Returns","30 days, $10 taken from the refund"],["chg","Exchanges","Free, including size and mirror side"],["make","Warranty","2 years on manufacturing defects"]],
+f:[
+["Does the TriEye glasses discount code work on reduced prices?","Yes. It took 10% off The View and The Clip in our cart on 25 December 2026, on top of the store's own markdown."],
+["How much do TriEye glasses cost?","The View was $80.10 to $107.10, The Classic $99 to $199 and The Clip $62.10 to $79 on 25 December 2026, before the code."],
+["Does TriEye make prescription glasses?","Not itself. You can put The Clip on your own frames, or have an optician fit lenses in the $20 insert frame for The View."],
+["Which mirror side do I need?","Left where cars drive on the right, as in the US. Right for the UK, Australia and Japan. Rowers can take both sides on The View."],
+["Is TriEye worth it?","Testers liked it for commuting and upright riding. One tested it on a road bike and saw nothing behind him with his hands in the drops."]
+]},
+"lalamira":{
+chk:"25 Dec 2026",
+hero:"15% off dresses, checked in the cart",
+d:"LalaMira coupon code: 15% off girls' dresses, checked in the cart 25 Dec 2026. Shoes were excluded. See shipping fees, returns and delivery times.",
+intro:"Looking for a LalaMira coupon code or a LalaMira discount code for a flower girl or first communion dress? The code below took 15% off dresses in our cart on 25 December 2026: an $89 dress dropped to $75.65 and a $39.99 one to $34. It did nothing for a $30 pair of shoes. Shipping is charged on top, and most dresses are sewn to order, so plan the date first and the discount second.",
+alt:"Girl with a flower crown in a white lace and teal tulle LalaMira dress on a garden path",
+deals:[["tag","Lowest dress price we saw","A boho lace and tulle flower girl dress was $39.99 on 25 Dec 2026."],["tag","Mind the $300 step","Standard shipping rises from $29.95 to $64.95 at $300, so two smaller orders can cost less."]],
+pol:[["ship","Delivery","13 to 15 days standard, plus 5 to 9 days of sewing"],["ret","Returns","30 days, unworn; not sale items or custom sizes"],["chg","Return label","$10 taken from the refund in the US"],["make","Shipping fee","From $14.95 for orders of $41 to $89"]],
+f:[
+["Does the LalaMira coupon work on shoes?","No. In our cart check on 25 December 2026 it applied to dresses only. A $30 pair of shoes stayed at full price."],
+["Does LalaMira have free shipping?","Not according to its shipping policy. Standard delivery starts at $14.95 for orders of $41 to $89 and rises with the total."],
+["Can I return a LalaMira flower girl dress?","Yes, a full-price standard size within 30 days, unworn. Sale items and custom sizes cannot be returned."],
+["Is LalaMira legit?","It delivers, and most of its recent reviews are positive. It also had 306 one-star ratings among 427 on Trustpilot on 25 December 2026, mostly from before 2022."],
+["How early should I order?","The store advises three to four months for made-to-order dresses and at least one month for ready-made ones."]
 ]}
 };
