@@ -159,6 +159,7 @@ f:[
 ["Can I use two Luvme discount codes together?","Usually only one code works per order. Choose the 30% code unless shipping is the larger cost."],
 ["Does the Luvme Hair discount code work on sale wigs?","The offer says sitewide, but the store can exclude items at checkout. Check the total before you pay."],
 ["How long does Luvme shipping take?","The store says orders ship within 24 hours and arrive in about 2 to 6 working days, with possible holiday and customs delays."],
+["Who pays for a Luvme return?","It depends. The store gives members a number of free returns by level, one per order, and after that you pay the postage. The prepaid label works inside the US only."],
 ["Can I return a Luvme wig after cutting the lace?","No. Returns need the lace untouched and the hair uncut, unbleached and its colour unchanged."]
 ]},
 "rowabi":{
@@ -251,18 +252,18 @@ f:[
 ["Is SwitchBot legit?","Yes. It had 4.3 out of 5 from 1,070 Trustpilot reviews on 19 December 2026. Slow support is the most common complaint."]
 ]},
 "engwe":{
-chk:"16 Dec 2026",
+chk:"26 Dec 2026",
 hero:"Free US shipping on e-bikes",
-d:"ENGWE coupon code: 10% off in the US store and 10% off in the EU and UK stores, or a fixed amount off selected e-bikes. Checked 16 Dec 2026.",
-intro:"Looking for an ENGWE coupon code or an ENGWE discount code? Pick the one for your store: there is a 10% ENGWE promo code for the USA and a separate 10% code for the EU and UK, checked on 16 December 2026. On an L20 3.0 at $949, 10% is about $95, so it beats the fixed $50 code on almost every bike. The fixed codes make sense only when the 10% code is refused on a selected model. US orders ship free, and Canada pays $400 for freight and tax.",
+d:"ENGWE coupon code: 10% off the E26 and M20 in the US store, and 10% off e-bikes in the EU store. Checked in the cart on 26 Dec 2026.",
+intro:"Looking for an ENGWE coupon code or an ENGWE discount code? Pick the one for your store. In our cart check on 26 December 2026 the 10% ENGWE promo code for the USA worked on the E26 3.0, M20 3.0 and M20 2.0, taking $179.90 off an E26. It was refused on the L20, EP-2, L16 and Eagle, whose prices are already reduced. The EU code took 10% off all five bikes we tried, including a €1,699 L20 3.0 Pro. US orders ship free, and Canada pays $400 for freight and tax.",
 alt:"ENGWE electric bike",
-deals:[["tag","Holiday prices","L16 at $649, L20 2.0 at $699 and L20 3.0 at $949 on 19 Dec 2026."],["ship","Free US shipping","7 to 10 days by FedEx or UPS."]],
+deals:[["tag","Holiday prices","L16 at $649, L20 2.0 at $699, EP-2 3.0 at $799 and L20 3.0 at $849 on 26 Dec 2026. No code needed."],["ship","Free US shipping","7 to 10 days by FedEx or UPS."]],
 pol:[["ship","US delivery","Free, 7 to 10 days"],["ret","Returns","30 days, $300 fee per bike"],["make","Warranty","12 months on main parts"],["chg","Cancel fee","5% before dispatch"]],
 f:[
-["Is there an ENGWE coupon code for the USA?","Yes. The code marked US store takes 10% off at engwe-bikes.com. The one marked EU/UK is for the European and UK sites."],
+["Is there an ENGWE coupon code for the USA?","Yes, for some bikes. On 26 December 2026 the US code took 10% off the E26 3.0, M20 3.0 and M20 2.0. It did not apply to the L20, EP-2, L16 or Eagle."],
 ["Is there an ENGWE discount code for a first order?","We found no code limited to first orders. The 10% codes above are open to new and returning customers."],
-["Does the ENGWE discount code work on the M20 3.0?","It is listed as a store-wide code, but some sale models can be excluded. Enter it in the cart and check the total before paying."],
-["Should I use 10% off or $50 off?","10% is better on any bike above $500, which covers every adult model we saw in stock. Use the fixed code only if the other is refused."],
+["Does the ENGWE discount code work on the M20 3.0?","Yes. In our cart check on 26 December 2026 a dual-battery M20 3.0 went from $1,699 to $1,529.10."],
+["Why is my ENGWE code refused?","Most likely the bike already has a sale price. The US code did not work on the L20, EP-2, L16 or Eagle in our check, and the fixed-amount codes each worked on a single model only."],
 ["Can I return an ENGWE bike?","Yes, within 30 days, but ENGWE deducts $300 per bike if there is no quality fault. Cancelling before dispatch costs 5%."],
 ["Is ENGWE legit?","Yes. The US site had 4.1 out of 5 from 2,286 Trustpilot reviews on 19 December 2026, with slow repairs as the main complaint."]
 ]},
@@ -284,15 +285,15 @@ f:[
 ["Is Zlike Hair legit?","Yes. It had 4.3 out of 5 from 160 Trustpilot reviews on 19 December 2026. Late parcels, shedding and thin hair are the main complaints."]
 ]},
 "rockbros":{
-chk:"23 Dec 2026",
+chk:"26 Dec 2026",
 hero:"5% extra on top of the sale",
 d:"ROCKBROS coupon code check: 5% off a first order worked on top of the Christmas sale, checked in the cart 23 Dec 2026. Free US shipping from $50.",
-intro:"Looking for a ROCKBROS coupon code or a ROCKBROS discount code for a first order? On 23 December 2026 we put a $69.99 pannier in the cart with the store's free gift. The Christmas sale brought it to $61.60, and MINTY5 took it down to $58.52. WELCOME10 was refused while that sale was active. It is worth trying when no sale applies. Prices on this US store cover the 48 contiguous states only, and clearance items cannot be sent back.",
+intro:"Looking for a ROCKBROS coupon code or a ROCKBROS discount code for a first order? On 23 December 2026 we put a $69.99 pannier in the cart with the store's free gift. The Christmas sale brought it to $61.60, and MINTY5 took it down to $58.52. On 26 December we checked again: with one item in the cart the sale does not start, and there WELCOME10 was better, at $63.00 against $66.50 with MINTY5. From two items the sale starts, WELCOME10 is refused and MINTY5 still works. Prices on this US store cover the 48 contiguous states only, and clearance items cannot be sent back.",
 alt:"Cyclist in a patterned jersey and black helmet riding past green trees",
 deals:[["tag","Christmas sale, no code","12% off two items and 15% off three, taken in the cart on 23 Dec 2026."],["ship","Free shipping from $50","Orders below $50 pay $5.99. Bikes are charged separately, from $40."]],
 pol:[["ship","Delivery","3 to 4 business days stated; some buyers waited weeks"],["ret","Returns","30 days, unused, approved first"],["chg","Return postage","Paid by you unless the shop made the mistake"],["make","Damage","Report within 72 hours, with photos"]],
 f:[
-["Which ROCKBROS promo code works during the sale?","MINTY5 did in our cart check on 23 December 2026: it took 5% more after the automatic discount. WELCOME10 did not apply at the same time."],
+["Which ROCKBROS promo code works during the sale?","MINTY5 did in our cart checks on 23 and 26 December 2026: it took 5% more after the automatic discount on two or three items. WELCOME10 only worked with a single item, when the sale was not active."],
 ["Is there a ROCKBROS discount code for a first order?","Yes. MINTY5 is for new customers and can be used once per customer, according to the store's terms."],
 ["Does ROCKBROS offer free shipping?","Yes, from $50 within the 48 contiguous states. Below that, shipping is $5.99. Alaska, Hawaii and Puerto Rico are not served."],
 ["Is ROCKBROS legit?","Yes. The US store had 4.0 out of 5 from 85 Trustpilot reviews on 23 December 2026. The low ratings are mostly about slow replies, late orders and helmet sizing."],
@@ -418,7 +419,7 @@ f:[
 ["How early should I order?","The store advises three to four months for made-to-order dresses and at least one month for ready-made ones."]
 ]},
 "magcubic":{
-chk:"25 Dec 2026",
+chk:"26 Dec 2026",
 hero:"New Year sale until 15 Jan 2027",
 exp:{"NXN55":"15 Jan 2027","Q7EYX":"15 Jan 2027","PAEH4":"15 Jan 2027"},
 d:"Magcubic coupon code: 16%, 21% or 25% off projectors by order size, checked in the cart 25 Dec 2026. Valid until 15 Jan 2027, Flash Sale excluded.",
@@ -430,7 +431,7 @@ f:[
 ["Which Magcubic promo code should I use?","Pick by order total. The 16% code starts at $50, the 21% code at $100 and the 25% code at $200."],
 ["Why does my Magcubic discount code not work?","Check the page you added the projector from. The codes leave out accessories and Flash Sale listings, and in our cart check one was refused on the L018 promotion page."],
 ["When do the Magcubic codes expire?","The store's banner gives 15 January 2027 as the last day of the New Year sale."],
-["Is the Flash Sale price better than the code?","It depends on the model. The HY350GT was $135 on its promotion page and $134.30 on the normal page with the 21% code, so compare both totals."],
+["Is the Flash Sale price better than the code?","Often by a few dollars. On 26 December 2026 the HY350MAX cost $95 on its promotion page and $97.96 on the normal page with the 21% code, so compare both totals."],
 ["Can I return a Magcubic projector if I do not like it?","Only unopened, within 30 days, and you pay the postage. A faulty one can be returned after opening."]
 ]},
 "smartwings":{
@@ -491,5 +492,20 @@ f:[
 ["Why does my order arrive in several parcels?","Other makers sell through the same site and send their own goods, so each seller ships separately."],
 ["Is Murphy and McNeil legit?","It is a family business in Flower Mound, Texas. The shaving site Sharpologist has reviewed its soaps, with a preference for the Kodiak base."],
 ["Which traditional shaving products does it sell?","Soaps, aftershaves, safety and straight razors, brushes, blades, beard oils and colognes, more than 5,000 listings in total."]
+]},
+"haloplasma":{
+chk:"26 Dec 2026",
+hero:"5% off checked in the cart",
+d:"HaloPlasma discount code: 5% off plasma toroids, noble gas tubes and science gifts, checked in the cart 26 Dec 2026. Toroids from $89.89.",
+intro:"Looking for a HaloPlasma discount code or a HaloPlasma coupon? We checked the 5% code in the cart on 26 December 2026. On the 13 cm plasma toroid at $130.29 that is about $6.50 off, and on the memory metal flower at $53.53 about $2.70. The shop also offers 10% off a first order for joining its newsletter and advertises 12% off three or more best sellers, so compare the totals before you pay. Please read the return rule first: only faulty items can go back.",
+alt:"HaloPlasma noble gas glow tubes and plasma display pieces",
+deals:[["tag","Newsletter offer","The shop's sign-up box offers 10% off a first order."],["tag","Three or more","A banner advertises 12% off when you buy three or more best sellers."]],
+pol:[["ship","Delivery","7 to 10 business days to North America and Europe, from Hong Kong"],["ret","Returns","Faulty items only, no change of mind"],["make","Warranty","6 months"],["chg","Damage","Report within 7 days, with photos or video"]],
+f:[
+["Is there a HaloPlasma discount code that works?","Yes. The 5% code above was accepted in our cart check on 26 December 2026."],
+["How much does a HaloPlasma plasma toroid cost?","On 26 December 2026 the 9 cm model was $89.89, the 13 cm model $130.29 and the Bluetooth version $140.39, each with its driver base."],
+["Is HaloPlasma legit?","It is a real shop with published policies and reviews on its products. It has no Trustpilot page, so most feedback comes from its own review system."],
+["Can I return a HaloPlasma order?","Not for a change of mind. Faulty or damaged items are replaced or refunded, and there is a six-month warranty."],
+["How long does HaloPlasma shipping take?","The shop says 2 to 5 business days to dispatch and 7 to 10 to North America and Europe. One buyer waited more than six weeks, so order early for a gift."]
 ]}
 };
