@@ -8,10 +8,7 @@ window.BLOG_SEO={
 "femieko":["FemiEko Review 2026: Organic Period Underwear and Swimwear","FemiEko review: organic cotton period underwear, menstrual swimwear, cups and reef-safe suncare shipped across Europe. The range and who it suits."],
 "planet-beauty":["Planet Beauty Reviews 2026: 200+ Prestige Beauty Brands","Planet Beauty reviews: a US store with 200+ prestige brands such as Dermalogica, Olaplex and GHD across skincare, hair and makeup, and how to save."],
 "moosend":["Moosend Review 2026: Email Marketing Features and Pricing","Moosend review: email campaigns, automation workflows, landing pages and AI content in one platform. Features, pricing and how to start free."],
-"nuphy":["NuPhy Keyboard Review 2026: Air, Halo, HE and Gem Compared","NuPhy keyboard review: wireless low-profile and magnetic-switch keyboards for Mac, Windows and gaming. How the Air, Halo, HE and Gem lines compare."],
 "helium-deploy":["Helium Deploy Reviews 2026: Home Crypto Miners Explained","Helium Deploy reviews: quiet home Bitcoin and Dogecoin miners, solo miners and DePIN hotspots from about $89. How it works and what to know first."],
-"joystar":["JOYSTAR Kids Bike Review 2026: Sizes, Ages and Models","JOYSTAR kids bike review: balance bikes, training-wheel bikes, BMX and mountain bikes for ages 2 to 12. How to pick the right size and how to save."],
-"pongbot":["PONGBOT Reviews 2026: Table Tennis Robots and Ball Machines","PONGBOT reviews: AI table tennis robots from $299.99 and tennis, pickleball and padel ball machines. Nova S Pro, Omni S, Pace S and Aura compared."],
 "weave":["Weave Reviews 2026: Practice Phones, Texting and Payments","Weave reviews: phones, patient texting, reminders, reviews, scheduling and payments in one platform for dental, vet and medical practices, from $199/mo."],
 "maono":["MAONO Reviews 2026: Podcast and Streaming Mics Compared","MAONO reviews: USB/XLR dynamic mics, wireless lavaliers and streaming mixers from $24.99. The best picks for podcasters and streamers, and how to save."],
 };

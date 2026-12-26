@@ -634,5 +634,45 @@ f:[
 ["Can I return a Simube part bought on sale?","The policy says sale items cannot be returned. Buyers in the EU keep a 14 day right to cancel."],
 ["Does the QR2 Ultra give full force feedback?","The shop says it does with 70 mm third-party wheels on a Fanatec base, after you turn the wheel 90 degrees to the right."],
 ["Is Simube legit?","It had 3.0 out of 5 from only 9 Trustpilot reviews on 26 December 2026, too few to judge. Start with a small order."]
+]},
+"joystar":{
+hero:"10% off when you buy two bikes",
+d:"JOYSTAR bike discount code or offer? 10% off two bikes and 5% in the cart, read 27 Dec 2026. Prices in euros, delivery to seven EU countries only.",
+intro:"Looking for a JOYSTAR bike discount code? On 27 December 2026 the shop showed two offers that need none: 10% off when you buy two bikes, and 5% off in the cart. Check the delivery country first. This is the European store, with prices in euros, and it lists Germany, France, Italy, Spain, the Netherlands, Belgium and Poland. Measure your child's inside leg before you choose the wheel size, because only a bike that is still in its box can go back.",
+alt:"Boy riding a blue JOYSTAR Huntaway kids mountain bike past a school",
+deals:[["tag","First bikes","12 inch from 119.99 euros, 16 inch from 129.99 euros on 27 Dec 2026."],["ship","Free delivery","To mainland EU countries on the shop's list."]],
+pol:[["ship","Delivers to","DE, FR, IT, ES, NL, BE, PL"],["ret","Returns","30 days, unassembled and in the original carton"],["make","Warranty","Frame for life, other parts 2 years, wear parts 30 days"],["chg","Wrong size","You pay the return postage"]],
+f:[
+["Is there a JOYSTAR bike discount code?","None is needed for the offers we saw on 27 December 2026: 10% off two bikes and 5% off in the cart."],
+["Does JOYSTAR ship to the United States?","Not from this store. It lists seven EU countries and sells in euros."],
+["What size bike does a 5 year old need?","Usually 16 inch, for an inside leg of about 45 to 55 cm."],
+["How heavy are JOYSTAR bikes?","About 8.4 kg in 12 inch and 9.8 kg in 16 inch, according to the shop's chart."],
+["Can I return a bike that is too small?","Within 30 days if it has not been assembled or ridden. You pay the postage."]
+]},
+"pongbot":{
+hero:"Nova S Pro table tennis robot $319.99",
+d:"PONGBOT discount code or sale? Prices on 27 Dec 2026, from $319.99 for the Nova S Pro, plus the delivery complaints to read before you order.",
+intro:"Looking for a PONGBOT discount code? We have none to list, but nearly every machine is sold below a crossed-out price: the Nova S Pro was $319.99 and the Pace S Pro $1,299.99 on 27 December 2026. Before you order, ask whether the model is in a warehouse in your country. Many buyers of the Aura report waiting for months, and the shop's Trustpilot score was 1.7 out of 5 from 53 reviews that day.",
+alt:"Player practising with a PONGBOT Nova S Pro table tennis robot in a studio",
+deals:[["tag","Nova S Pro","$319.99 instead of $399.99, the smallest way in."],["tag","Pace S Pro","$1,299.99 instead of $1,799.99 for tennis."]],
+pol:[["ship","Delivery","3 to 7 business days from local stock, 2 to 3 weeks from China"],["ret","Returns","30 days, new condition; ask who pays the postage"],["chg","Faulty item","Free return, says the policy"],["make","Before you pay","Get a written stock answer"]],
+f:[
+["Is there a PONGBOT discount code?","We have none to list. The prices in the shop are already below the crossed-out ones."],
+["Is PONGBOT legit?","It ships real machines, but its Trustpilot score was 1.7 out of 5 on 27 December 2026, mostly because of late deliveries and slow support."],
+["Which PONGBOT is best for home table tennis?","The Nova S Pro for a small budget and no fixed setup. The Omni S Plus if you want a net that returns the balls."],
+["Should I order the Aura now?","Only if the shop confirms in writing that it is in stock in your country. Buyers report waits of three to four months."]
+]},
+"nuphy":{
+hero:"Holiday sale, up to 40% off until 3 Jan",
+d:"NuPhy keyboard discount code or sale? Holiday sale up to 40% off until 3 January, refurbished boards from $59. Prices read 27 Dec 2026.",
+intro:"Looking for a NuPhy keyboard discount code? The holiday sale needs none. The shop advertises up to 40% off until 3 January. There is also a refurbished section, where we saw the Air75 V2 and Air60 V2 at $59 on 27 December 2026. New, the Node75 starts at $99.95 and the Air75 V3 at $139.95. Delivery comes from Asia in 5 to 14 business days, and import tax is not included.",
+alt:"White NuPhy Air75 V3 keyboard resting on a laptop in warm desk light",
+deals:[["tag","Refurbished boards","From $59 for the Air60 V2 and Air75 V2, few versions left."],["tag","Node75","From $99.95 in low or high profile."]],
+pol:[["ship","Delivery","1 to 2 business days to ship, then 5 to 14"],["ret","Returns","30 days, no sign of use; promotional items excluded"],["chg","Import tax","Not included in the price"],["make","Missing parcel","Report within 30 days of the delivered status"]],
+f:[
+["Is there a NuPhy keyboard discount code?","The holiday sale, up to 40% off until 3 January, needs no code. New subscribers have also been offered $5 off a first order over $59."],
+["Is the NuPhy Air75 V3 worth it?","Tom's Guide gave it an Editor's Choice. If $139.95 is too much, the Node75 covers most needs from $99.95."],
+["Is NuPhy legit?","Yes. It had 3.7 out of 5 from 110 Trustpilot reviews on 27 December 2026. Complaints are about faulty keys, wireless dropouts and slow parcels."],
+["Can I return a NuPhy keyboard after typing on it?","The policy says items with signs of use cannot be returned, so test every key on the first evening."]
 ]}
 };
