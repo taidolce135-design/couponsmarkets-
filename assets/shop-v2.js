@@ -507,5 +507,50 @@ f:[
 ["Is HaloPlasma legit?","It is a real shop with published policies and reviews on its products. It has no Trustpilot page, so most feedback comes from its own review system."],
 ["Can I return a HaloPlasma order?","Not for a change of mind. Faulty or damaged items are replaced or refunded, and there is a six-month warranty."],
 ["How long does HaloPlasma shipping take?","The shop says 2 to 5 business days to dispatch and 7 to 10 to North America and Europe. One buyer waited more than six weeks, so order early for a gift."]
+]},
+"mahjong-studios":{
+chk:"26 Dec 2026",
+hero:"5% off checked in the cart",
+d:"Mahjong Studios discount code: 5% off American mahjong tiles, racks, mats and bundles, checked in the cart 26 Dec 2026. Tile sets from $145.",
+intro:"Looking for a Mahjong Studios discount code or coupon? We checked the 5% code in the cart on 26 December 2026, and a $250 order dropped to $237.50. That is about $7 off the $145 Essential tiles and about $12 off the $245 bundle with racks, mat and bag. Before you use it, compare the bundle with the single pieces, because the bundle is often the bigger saving. Opened tile sets cannot be returned, so check the size and colours first.",
+alt:"American mahjong tiles on a blue acrylic rack over a Mahjong Studios mat",
+deals:[["tag","Bundles","The Essential bundle was $245 on 26 Dec 2026, against $270 for tiles, racks and mat bought one by one."],["tag","Open-box set","One open-box tile set was listed at $87.50."]],
+pol:[["ship","Dispatch","Same day before 1:30 pm Central, Monday to Friday"],["ret","Returns","14 days, unopened, authorisation needed"],["chg","Refund deduction","$20, plus return postage"],["make","Damage","Report within 14 days, with photos"]],
+f:[
+["Is there a Mahjong Studios coupon code that works?","Yes. The 5% code above was accepted in our cart check on 26 December 2026."],
+["How much is an American mahjong set at Mahjong Studios?","Tile sets started at $145 for 152 tiles, most 166-tile sets were $175, and Lunaflor was $395 on 26 December 2026."],
+["Do the tiles come with racks?","Only in a bundle. Four racks with pushers cost from $50 on their own."],
+["Can I return opened mahjong tiles?","No. A tile set with broken shrink wrap is not eligible for a return."],
+["Do I need a National Mah Jongg League card?","Yes, for American rules. The league sells it each year, and it is not included with the tiles."]
+]},
+"dewbu":{
+chk:"26 Dec 2026",
+hero:"Winter sale, no code needed",
+d:"DEWBU coupon code or sale? On 26 Dec 2026 the winter sale had heated jackets from $79.99 and a jacket with spare battery for $163.98, no code needed.",
+intro:"Searching for a DEWBU coupon code or a DEWBU discount code? We have no working code to list right now, but the store was running a winter sale on 26 December 2026. A classic heated jacket cost $149.99, the fleece $139.99 and one bomber jacket $79.99 in the flash sale. The best value was the jacket with an extra battery at $163.98, only about $14 more than the jacket alone. Shipping is free to the US, Canada and Australia.",
+alt:"Woman wearing a DEWBU heated jacket with the heating zones marked",
+deals:[["tag","Jacket and spare battery","$163.98 as a bundle on 26 Dec 2026, against $209.98 separately."],["ship","Free shipping","To the US, Canada and Australia, with no import duty on delivery."]],
+pol:[["ship","US delivery","1 to 7 business days, 3 to 10 from overseas"],["ret","Returns","30 days, one free US label per order"],["make","Warranty","3 years on clothing, 18 months on batteries"],["chg","Other countries","Free from $149, otherwise $14.90"]],
+f:[
+["Is there a DEWBU discount code?","We have none to list at the moment. The winter sale prices on 26 December 2026 needed no code."],
+["Is DEWBU legit?","Yes. It had 4.4 out of 5 from 111 Trustpilot reviews on 26 December 2026. Battery faults are the most common complaint."],
+["How long does the DEWBU battery last?","The maker says 9 to 10 hours on low, 5 to 6 on medium and 3.5 to 4 on high."],
+["Are DEWBU returns free?","For US orders, once. The first return or exchange within 30 days comes with a prepaid label. After that you pay."],
+["Does the 12V battery fit the heated gloves?","No. The gloves use their own 7.4V batteries."]
+]},
+"jennibag":{
+chk:"26 Dec 2026",
+hero:"5% off checked in the cart",
+d:"JenniBag discount code: 5% off travel bags, backpacks and bundles, checked in the cart 26 Dec 2026. Read the return and size notes before you buy.",
+intro:"Looking for a JenniBag discount code or a JenniBag coupon? We checked the 5% code in the cart on 26 December 2026. The Travel Bag 2.0 Classic went from $128 to $121.60 and the Roller Edition from $198 to $188.10. Please read this too: the shop had 2.9 out of 5 from 426 Trustpilot reviews that day, with zips, slow delivery and refunds as the main complaints. Test the bag within 48 hours of delivery, because damage has to be reported by then.",
+alt:"Woman holding a cream JenniBag travel duffel beside a pool",
+deals:[["tag","Travel bundle","Bag, vacuum kit, packing cubes, shoe bag and cosmetic bag from $198 on 26 Dec 2026."],["tag","Wheels later","The roller attachment for the 2.0 costs $69, so you can start with the Classic."]],
+pol:[["ship","US delivery","7 to 14 business days plus 2 to 5 to process, says the policy"],["ret","Returns","30 days from purchase, postage on you"],["make","Damage","Report within 48 hours, by email"],["chg","Import tax","Paid by the buyer"]],
+f:[
+["Is there a JenniBag discount code that works?","Yes. The 5% code above worked on the travel bag, the bundle and the backpack in our cart check on 26 December 2026."],
+["Is JenniBag legit?","It is a working shop that sends real bags, but it had 2.9 out of 5 from 426 Trustpilot reviews on 26 December 2026. Read the low ratings before you order."],
+["Will a JenniBag fit as a carry-on?","The shop gives 21 x 9 x 12 inches. That is inside the 22 x 14 x 9 inch limit of American Airlines if you do not overfill it, but too long for a personal item."],
+["How long do I have to return a JenniBag?","30 days from the purchase date, not from delivery. You pay the postage."],
+["Can I add wheels to a JenniBag later?","Yes. The roller attachment for the 2.0 costs $69."]
 ]}
 };
