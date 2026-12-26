@@ -755,5 +755,45 @@ f:[
 ["How much does Weave cost?","From $199 a month. With reminders and scheduling it is $348, and with marketing tools $497, as listed on 27 December 2026."],
 ["Can I cancel Weave?","The terms ask you to pay for the full term. For a yearly plan, give notice at least 30 days before it ends."],
 ["Is Weave good?","It had 4.6 out of 5 from 971 Trustpilot reviews. The bad ones are about integration, phones and leaving the contract."]
+]},
+"moosend":{
+hero:"20% off with yearly payment, no code",
+d:"Moosend discount or free trial? $9 a month for 500 contacts, 20% off yearly, 30-day trial without a card. What the trial leaves out, 27 Dec 2026.",
+intro:"Looking for a Moosend discount code? We have none to list, but the discount is built into the price: 15% off if you pay for six months and 20% off for a year, as read on 27 December 2026. That brings the smallest plan from $9 to $7 a month. Start with the 30-day trial, which needs no credit card according to the pricing page, and pay monthly at first. Some users report renewals they did not expect.",
+alt:"Moosend email editor and campaign results on a pastel background",
+deals:[["tag","30-day trial","No credit card, says the pricing page. Forms and landing pages stay unpublished."],["tag","Yearly payment","20% off, for example $7 instead of $9 a month at 500 contacts."]],
+pol:[["make","Counts","Contacts, not emails"],["ship","Free plan","None, only the 30-day trial"],["chg","Renewal","Automatic; keep a reminder and the written confirmation"],["ret","Payment","Monthly, six months or yearly"]],
+f:[
+["Is there a Moosend discount code?","We have none to list. Paying for a year takes 20% off, and six months takes 15% off."],
+["Is Moosend free?","No. There is a 30-day trial. After that the smallest plan costs $9 a month."],
+["How much is Moosend for 10,000 contacts?","About $88 a month, according to EmailTooltester, or 20% less with yearly payment."],
+["Is Moosend legit?","Yes, but opinions differ: 2.9 out of 5 from 85 Trustpilot reviews, and 4.1 from the testers at EmailTooltester."]
+]},
+"onevantool":{
+hero:"Bare tools from $62, use your own batteries",
+d:"ONEVAN discount code or deal? Impact wrenches from $62.21 without a battery, read 27 Dec 2026. How much torque you need and the 5% return fee.",
+intro:"Looking for an ONEVAN discount code? We have none to list. The simplest way to pay less is to buy the bare tool and use the 18 volt batteries you already own: on 27 December 2026 the 1200 Nm impact wrench ranged from $81.39 to $134.94, depending on what is in the box. Do not choose by the newton meters in the title. Most wheel nuts are tightened to 100 to 200 Nm. And test the tool in the first week, because a return costs 5% plus postage.",
+alt:"ONEVAN cordless leaf blower clearing leaves from a lawn",
+deals:[["tag","1200 Nm impact wrench","$81.39 to $134.94, with or without batteries."],["tag","Pruning shears 30 mm","From $73.77."]],
+pol:[["ship","Delivery","US 6 to 10 working days, Europe 4 to 6, Canada 10 to 15"],["ret","Returns","30 days from delivery"],["chg","Change of mind","5% fee and you pay the postage"],["make","Faulty tool","Free return, photos or video needed"]],
+f:[
+["Is there an ONEVAN discount code?","We have none to list. Buying the bare tool without batteries is the cheapest option."],
+["Do ONEVAN tools fit Makita batteries?","Most models accept the common 18 volt sliding battery. The title says so. They are not made or approved by Makita."],
+["Are ONEVAN tools any good?","Opinions are split: 3.2 out of 5 from 82 Trustpilot reviews on 27 December 2026."],
+["Can I return an ONEVAN tool?","Within 30 days. A faulty tool goes back free, otherwise you pay postage and a 5% fee."]
+]},
+"aecojoy":{
+chk:"27 Dec 2026",
+hero:"$20 off orders over $200, checked in the cart",
+d:"AECOJOY coupon code: $20 off orders over $200, checked on four products 27 Dec 2026. Gazebo and shed prices, and the 60-day warranty to know.",
+intro:"Looking for an AECOJOY coupon code? We checked it in the cart on 27 December 2026 with four products over $200, and it took $20 off each time, even though they were already reduced. A 14 x 10 gazebo fell from $549.99 to $529.99. Be sure about the size before you order. If you change your mind, the shop refunds 80% and you pay the freight. Open the boxes on the first day, because damage has to be reported within three business days.",
+alt:"AECOJOY hardtop gazebo over a wooden patio sofa in the evening",
+deals:[["ship","Free delivery","Within the United States, except Alaska, Hawaii and Puerto Rico."],["tag","14 x 10 adjustable gazebo","$549.99, about $3.93 per square foot."]],
+pol:[["ret","Change of mind","80% refund, freight at your cost"],["make","Warranty","60 days from delivery"],["chg","Transport damage","Report within 3 business days with photos"],["ship","Delivery","1 to 2 business days to pack, 2 to 7 to arrive"]],
+f:[
+["Does the AECOJOY coupon code work?","Yes. On 27 December 2026 it took $20 off all four products over $200 that we put in the cart."],
+["Does it work on sale items?","It did in our check. All four products already had a crossed-out higher price."],
+["Can I return an AECOJOY gazebo?","Without a defect you get 80% back and pay the freight. Damaged or wrong items are replaced or refunded after a check."],
+["Where does AECOJOY deliver?","Only within the United States, excluding Alaska, Hawaii, Puerto Rico and military addresses."]
 ]}
 };
