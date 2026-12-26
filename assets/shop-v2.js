@@ -552,5 +552,48 @@ f:[
 ["Will a JenniBag fit as a carry-on?","The shop gives 21 x 9 x 12 inches. That is inside the 22 x 14 x 9 inch limit of American Airlines if you do not overfill it, but too long for a personal item."],
 ["How long do I have to return a JenniBag?","30 days from the purchase date, not from delivery. You pay the postage."],
 ["Can I add wheels to a JenniBag later?","Yes. The roller attachment for the 2.0 costs $69."]
+]},
+"breeze-esim":{
+hero:"Plans from $3.99, no code needed",
+d:"Breeze eSIM discount code or sale? Travel data plans start at $3.99 for 1 GB, and the app takes $5 off orders of $15 or more. Read 26 Dec 2026.",
+intro:"Looking for a Breeze eSIM discount code? We have no code to list right now, but there is a saving that needs none: the Breeze app takes $5 off orders of $15 or more, according to the shop. Plans start at $3.99 for 1 GB. Before you choose, compare the fixed plans with the unlimited ones. Unlimited means 1 GB of fast data per day, and in the six countries we checked on 26 December 2026 a fixed 10 GB plan cost less than a week of unlimited.",
+alt:"Turquoise sea and a white beach, a destination covered by a Breeze travel eSIM",
+deals:[["tag","App saving","$5 off orders of $15 or more in the Breeze app, says the shop. Applied at checkout."],["tag","10 GB fixed plan","$11.99 for Spain and $14.99 for the United States on 26 Dec 2026."]],
+pol:[["ret","Refund","14 days, in full if not activated, in part if used"],["make","Start of the plan","On first use in the country, not on purchase"],["chg","Activate by","Within 6 months of buying"],["ship","Hotspot","Included on the Spain plans we opened"]],
+f:[
+["Is there a Breeze eSIM discount code?","We have none to list at the moment. The shop advertises $5 off orders of $15 or more in its app."],
+["Is Breeze eSIM any good?","It had 4.1 out of 5 from 2,726 Trustpilot reviews on 26 December 2026. About one in eight gave one star, mostly for no signal and slow support."],
+["Is the unlimited plan really unlimited?","You get 1 GB at full speed per 24 hours. After that the speed is reduced until the next day."],
+["Will it work on my phone?","Dial *#06#. If an EID number appears, the phone supports eSIM. It must also be unlocked."],
+["Can I get my money back?","Within 14 days: in full if the plan was never activated, in part if you used some of it."]
+]},
+"vanity-slabs":{
+chk:"26 Dec 2026",
+hero:"10% off checked in the cart",
+d:"Vanity Slabs discount code: 10% off reusable card holders, labels and supplies, checked in the cart 26 Dec 2026. Empty slabs from $9.95.",
+intro:"Looking for a Vanity Slabs discount code or coupon? We checked the 10% code in the cart on 26 December 2026, and an order of $39.90 dropped to $35.91. Empty holders cost $9.95 in sizes from 35pt to 360pt, so the code takes about a dollar off each one. Compare listings before you pay: we saw a 130pt slab at $9.95 and another at $14.95. Custom labels and sale items cannot be returned.",
+alt:"Three trading cards standing in clear Vanity Slabs holders on a dark shelf",
+deals:[["tag","Free label templates","Sample sheets for baseball, basketball and football can be downloaded for $0."],["tag","Metal and glass case","$19.95 with a free 35pt holder, and it also takes a standard PSA slab."]],
+pol:[["ship","Delivery","5 to 7 days from shipping, sent from Orlando"],["ret","Returns","30 days, unused, ask first"],["make","Not returnable","Custom labels, sale items and one final sale series"],["chg","Shipping cost","Shown at checkout, by weight"]],
+f:[
+["Is there a Vanity Slabs coupon code that works?","Yes. The 10% code above was accepted in our cart check on 26 December 2026."],
+["Is Vanity Slabs legit?","It publishes a business name, an address in Orlando, a phone number and written policies. We found no Trustpilot page, so start with a small order."],
+["What size do I need for a Pokemon card?","Usually 35pt. Go up a size if the card stays in a sleeve."],
+["Does a slab count as grading?","No. It protects and displays the card. It does not certify the condition."],
+["Can I return a custom label?","No. Custom products are excluded from returns."]
+]},
+"bricks-masons":{
+hero:"15% off offer",
+d:"Bricks Masons discount and coupon notes: apron prices from $38.95, volume discounts from $200, true delivery times and what 68 reviews say.",
+intro:"Searching for a Bricks Masons discount code? Read this first, because timing matters more than the discount here. Master Mason aprons cost $38.95 to $144.95 on 26 December 2026, cotton gloves $14.99 and briefcases mostly about $130. The shop also lists volume discounts for orders from $200. Shipping is added at checkout. Order eight weeks before your ceremony, and remember that anything personalised cannot be returned.",
+alt:"Brown leather Master Mason briefcase with an engraved square and compasses",
+deals:[["tag","Volume discount","The FAQ lists 10% from $200, 15% from $1,000, 20% from $2,000 and 25% from $3,000."],["tag","Date in the note","Write your ceremony date in the order note. The shop says it gives such orders priority."]],
+pol:[["ship","Regalia","Up to 7 days to prepare, 2 weeks when busy, then 4 to 6 business days"],["ship","Jewelry","12 to 20 days to major countries, 4 to 6 weeks elsewhere"],["ret","Returns","30 days, standard items only, postage on you"],["make","Personalised","Not returnable unless damaged or wrong"]],
+f:[
+["Is there a Bricks Masons discount code?","The shop lists volume discounts from $200 in its FAQ. The current offer is shown above."],
+["Is Bricks Masons legit?","It is a real shop. It had 4.1 out of 5 from 68 Trustpilot reviews on 26 December 2026, with many older complaints about slow delivery."],
+["How long does delivery take?","The policy says up to 7 days to prepare regalia plus 4 to 6 business days. Reviewers describe one to six weeks, so order early."],
+["Are the aprons real leather?","Not always. One apron described as white leather lists synthetic leather in its specifications. Leather and lambskin are upgrades on request."],
+["Can I return a personalised apron?","Only if it arrives damaged, faulty or wrong."]
 ]}
 };
