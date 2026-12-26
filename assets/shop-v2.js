@@ -595,5 +595,44 @@ f:[
 ["How long does delivery take?","The policy says up to 7 days to prepare regalia plus 4 to 6 business days. Reviewers describe one to six weeks, so order early."],
 ["Are the aprons real leather?","Not always. One apron described as white leather lists synthetic leather in its specifications. Leather and lambskin are upgrades on request."],
 ["Can I return a personalised apron?","Only if it arrives damaged, faulty or wrong."]
+]},
+"mirisperfume":{
+hero:"5% to 15% off in the cart, no code",
+d:"MIRIS perfume discount code or not? The cart took 5% to 15% off by order size with no code, checked 26 Dec 2026. Postage and the no-returns rule.",
+intro:"Looking for a MIRIS perfume discount code? You may not need one. We filled the cart on 26 December 2026 and the discount applied by itself: 5% on $32, 10% on $61, 12% on $109 and 15% on $208. Postage grows too, from $6.95 for one item to $19.95 for five, so compare totals and not only the percentage. Perfume cannot be returned because you dislike the scent, so start with a 10 ml oil.",
+alt:"MIRIS eau de parfum spray, 100 ml, on a stone ledge in sunlight",
+deals:[["tag","10 ml test oils","From $3.44 in stock on 26 Dec 2026, most near $6."],["tag","100 ml sprays","From $11.72, most near $16."]],
+pol:[["ship","US postage","$6.95 for one item, $9.95 for two, $19.95 for five"],["ret","Returns","None for scent preference; damage claims within 30 days of delivery"],["chg","Order changes","Not possible once placed"],["make","Delivery time","2 to 5 business days, says the shop"]],
+f:[
+["Is there a MIRIS perfume discount code?","None is needed for the order discount. In our cart check on 26 December 2026 it took off 5% to 15% by order value."],
+["Is MIRIS perfume legit?","The shop works and its discounts applied as advertised. We found no Trustpilot page for it, so independent feedback is thin."],
+["Can I return a perfume I do not like?","No. The policy excludes returns and exchanges for scent preference. Broken, wrong or lost parcels can be reported with photos."],
+["Oil or spray first?","The 10 ml oil. It costs about $6 and lets you wear the scent for some days before you buy 100 ml."]
+]},
+"kisslove-hair":{
+hero:"Clearance wigs from about $70, no code",
+d:"KissLove Hair coupon code or sale? Clearance and flash deal prices from about $70, the new customer offer and the return rules, read 26 Dec 2026.",
+intro:"Looking for a KissLove Hair coupon code? We have none to list, but the clearance section needs no code: a gray pixie wig was $69 and a straight headband bob $79.90 on 26 December 2026. New customers can also get an email offer. Its size changes, and the home page showed 20% that day. Discounts cannot be combined. Before you order for an event, allow two weeks, because processing alone can take three to five business days.",
+alt:"Woman wearing a short highlighted bob wig in warm evening light",
+deals:[["tag","Two-wig deals","A honey blonde bob pair was $169.90, or $84.95 each. Worth it only if you want two."],["ship","Free shipping","On orders over $39, except remote areas."]],
+pol:[["ret","Returns","Within 30 days of the purchase date, unworn and lace uncut"],["chg","Return postage","Paid by the buyer unless the shop made the mistake"],["make","Processing","3 to 5 business days before shipping"],["ship","Cancel","Within 24 hours or before the order ships"]],
+f:[
+["Is there a KissLove Hair coupon code?","We have none to list. New customers are offered a discount by email, and clearance prices need no code."],
+["Is KissLove Hair legit?","It is a working shop with 3.8 out of 5 from 125 Trustpilot reviews on 26 December 2026. About a third of the reviews we read gave one star."],
+["What do buyers complain about?","Thin or shedding hair, wigs that look shorter than ordered, and slow refunds."],
+["Can I send a wig back?","Yes, within 30 days of the purchase date, if it is unworn, unwashed and the lace is uncut. Custom orders are excluded."]
+]},
+"simube":{
+hero:"Christmas sale, 10% to 20% off most parts",
+d:"Simube discount code or sale? Most parts are 10% to 20% off without a code until 31 Dec 2026. QR2 Ultra $76.63, DDU500 $181.79. Sale items are final.",
+intro:"Looking for a Simube discount code? We have none to list, and right now the Christmas sale does the work: most parts were 10% to 20% off on 26 December 2026, and the shop says the sale runs until 31 December. The QR2 Ultra was $76.63 and the DDU500 dashboard $181.79. One warning before you order: the refund policy says sale items cannot be returned, so check your base model and bolt pattern first.",
+alt:"Simube DDU500 sim racing dashboard with shift lights on a dark blue background",
+deals:[["tag","DDU500 dashboard","$181.79 instead of $208.95, read 26 Dec 2026."],["ship","Free shipping and duty","On orders over $20 for most countries."]],
+pol:[["ship","Delivery","US 3 to 7 business days from Boston, EU 2 to 6"],["ret","Returns","14 days, unused; sale items excluded outside the EU"],["make","Warranty","1 year, limited"],["chg","Return postage","Paid by the buyer unless the part is faulty or wrong"]],
+f:[
+["Is there a Simube discount code?","We have none to list. The Christmas sale needs no code and is due to end on 31 December 2026."],
+["Can I return a Simube part bought on sale?","The policy says sale items cannot be returned. Buyers in the EU keep a 14 day right to cancel."],
+["Does the QR2 Ultra give full force feedback?","The shop says it does with 70 mm third-party wheels on a Fanatec base, after you turn the wheel 90 degrees to the right."],
+["Is Simube legit?","It had 3.0 out of 5 from only 9 Trustpilot reviews on 26 December 2026, too few to judge. Start with a small order."]
 ]}
 };

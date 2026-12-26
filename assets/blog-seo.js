@@ -12,9 +12,6 @@ window.BLOG_SEO={
 "helium-deploy":["Helium Deploy Reviews 2026: Home Crypto Miners Explained","Helium Deploy reviews: quiet home Bitcoin and Dogecoin miners, solo miners and DePIN hotspots from about $89. How it works and what to know first."],
 "joystar":["JOYSTAR Kids Bike Review 2026: Sizes, Ages and Models","JOYSTAR kids bike review: balance bikes, training-wheel bikes, BMX and mountain bikes for ages 2 to 12. How to pick the right size and how to save."],
 "pongbot":["PONGBOT Reviews 2026: Table Tennis Robots and Ball Machines","PONGBOT reviews: AI table tennis robots from $299.99 and tennis, pickleball and padel ball machines. Nova S Pro, Omni S, Pace S and Aura compared."],
-"simube":["Simube Review 2026: Sim Racing Dashboards and Quick Releases","Simube review: CNC aluminum sim racing parts, SimHub dashboards from $159, USB quick releases and DDU mounts. What to buy and how to upgrade for less."],
-"kisslove-hair":["KissLove Hair Reviews 2026: Glueless Human Hair Wigs","KissLove Hair reviews: 100% human hair wigs, including glueless, 360 lace, bob and colored styles, with flash deals from $69. How to pick the right wig."],
 "weave":["Weave Reviews 2026: Practice Phones, Texting and Payments","Weave reviews: phones, patient texting, reminders, reviews, scheduling and payments in one platform for dental, vet and medical practices, from $199/mo."],
 "maono":["MAONO Reviews 2026: Podcast and Streaming Mics Compared","MAONO reviews: USB/XLR dynamic mics, wireless lavaliers and streaming mixers from $24.99. The best picks for podcasters and streamers, and how to save."],
-"mirisperfume":["MIRIS Perfume Reviews 2026: Long-Lasting Inspired Scents","MIRIS perfume reviews: long-lasting eau de parfum and roll-on oils inspired by popular fragrances, with 100ml sprays from about $9. How to save."],
 };
