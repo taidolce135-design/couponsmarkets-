@@ -715,5 +715,45 @@ f:[
 ["Is there free delivery?","In Romania from 249 lei. Below that it costs 14 lei to a pick-up point or 17 lei to your home."],
 ["How many pairs of period underwear do I need?","Two are enough to test it. The Cleveland Clinic mentions five to seven for a full cycle."],
 ["Can I return period underwear?","Within 14 days if it is unworn and the adhesive hygiene label is still in place."]
+]},
+"sunlu":{
+chk:"27 Dec 2026",
+hero:"PLA from $12.49 a kilo; the code adds 3% on some items",
+d:"SUNLU discount code: 3% off some items, checked in the cart 27 Dec 2026. PLA from $12.49 a kilo and 5 kg spools at $10 a kilo need no code.",
+intro:"Looking for a SUNLU discount code? Ours takes 3% off, and only on some items. In our cart check on 27 December 2026 it worked on two resins and was refused on PETG, mystery boxes and most filament that was already reduced. The bigger saving is in the size: PLA costs from $12.49 for one kilo and $49.99 for five, which is $10 a kilo. Choose your country on the product page, because prices and stock differ by region.",
+alt:"Objects printed in SUNLU PLA Galaxy filament next to four spools",
+deals:[["tag","5 kg PLA spool","$49.99, or $10 a kilo, 27 Dec 2026."],["ship","Free shipping","Listed for the US, Canada, Europe and other regions with a local warehouse."]],
+pol:[["ship","US delivery","1 to 3 business days to pack, 5 to 10 to arrive"],["ret","Returns","14 days, filament and resin unopened only"],["chg","Return postage","Yours, unless the shop made the mistake"],["make","Not delivered","Alaska, Hawaii, Puerto Rico, military addresses"]],
+f:[
+["Does the SUNLU discount code work?","On some items. In our check on 27 December 2026 it took 3% off two resins and was refused on seven other products, most of them already reduced."],
+["Is SUNLU a good brand?","Its store page had 4.1 out of 5 from 1,260 Trustpilot reviews. Complaints are mostly about slow delivery before Christmas."],
+["Which SUNLU filament is best for beginners?","PLA or PLA+. Both print easily without an enclosure."],
+["Can I return an opened spool?","No. The policy accepts filament and resin only if unopened."]
+]},
+"planet-beauty":{
+hero:"Free delivery from $59, opened returns accepted",
+d:"Planet Beauty coupon code: many brands refuse every code, and ours failed on nine products on 27 Dec 2026. See the excluded brands and what works.",
+intro:"Looking for a Planet Beauty coupon code? Read this first. On 27 December 2026 we entered the code listed here on nine products from nine brands, and the shop refused it every time. Planet Beauty also keeps a list of brands that accept no code at all, among them Dermalogica, Olaplex, Moroccanoil and Kiehl's. Three of our nine products were 25% cheaper without a code, so check the cart total. Delivery is free from $59.",
+alt:"Makeup brushes, a palette and lip gloss on a table",
+deals:[["ship","Free ground delivery","On orders of $59 or more in the mainland US."],["tag","Brand promotions","25% off in the cart for three of nine products we checked, no code."]],
+pol:[["ret","Returns","30 days, opened and gently used products too"],["chg","Mail returns","You pay postage; $5.99 off the refund if it shipped free"],["ship","Delivery","1 to 4 business days to pack, 3 to 7 by ground"],["make","Stores","More than 15 in California"]],
+f:[
+["Why does my Planet Beauty coupon code not work?","Many brands are excluded from every code, and codes do not apply to reduced items. The code we had was refused on nine products on 27 December 2026."],
+["Is Planet Beauty legit?","Yes. It is a California chain founded in 1992 with 4.1 out of 5 from 8,531 Trustpilot reviews."],
+["Can I return opened makeup?","Yes, within 30 days if it was only gently used. In a store the return is free, by mail you pay the postage."],
+["How do I get free shipping?","With an order of $59 or more. Below that, ground delivery costs $5.99."]
+]},
+"weave":{
+hero:"Base plan from $199 a month",
+d:"Weave discount or demo? Base plan from $199 a month, reminders $149 more, read 27 Dec 2026. Plus four contract points to check before you sign.",
+intro:"Looking for a Weave discount? We have no code to list. Weave now shows starting prices on its site: the base plan is from $199 a month, and the bundle with reminders and online scheduling adds $149, as read on 27 December 2026. Use the demo to negotiate and to test your own practice software. Before you sign, note that yearly terms renew by themselves unless you give notice 30 days before the end.",
+alt:"Smiling front desk worker in scrubs with Weave call and text panels",
+deals:[["tag","Free demo","Ask for a live test with your own practice software."],["tag","Base plan","From $199 a month, with two phones or without."]],
+pol:[["make","Contract start","When phones are installed and software is on"],["chg","Renewal","Automatic; notice 30 days before the term ends"],["ret","Leaving early","The full term is owed, say the terms"],["ship","Price rise","Up to 10% in twelve months without notice"]],
+f:[
+["Is there a Weave discount code?","We have none to list. Prices are agreed in your order form, so the demo is the place to ask."],
+["How much does Weave cost?","From $199 a month. With reminders and scheduling it is $348, and with marketing tools $497, as listed on 27 December 2026."],
+["Can I cancel Weave?","The terms ask you to pay for the full term. For a yearly plan, give notice at least 30 days before it ends."],
+["Is Weave good?","It had 4.6 out of 5 from 971 Trustpilot reviews. The bad ones are about integration, phones and leaving the contract."]
 ]}
 };

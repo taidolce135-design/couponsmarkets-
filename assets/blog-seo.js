@@ -2,10 +2,7 @@
    Chi doi the <title> va <meta description>; H1 va doan mo dau trong bai giu nguyen theo Sheet.
    Tu khoa chinh lay tu goi y Google that ("<shop> review(s)", 17/12/2026). Khong ghi ma giam gia o day. */
 window.BLOG_SEO={
-"sunlu":["SUNLU Filament Review 2026: PLA, PETG and Resin Value","SUNLU review: budget PLA, PLA+, PETG and resin with ±0.02mm tolerance. What the range offers, print quality, prices and how to save on filament."],
 "aecojoy":["AECOJOY Reviews 2026: Gazebos and Sheds Worth It?","AECOJOY reviews: hardtop gazebos, metal storage sheds and patio furniture at budget prices. The range, build quality, prices and how to save."],
 "onevantool":["ONEVAN Tools Review 2026: Makita-Compatible for Less","ONEVAN tools review: brushless impact wrenches, drills and garden tools that run on Makita 18V batteries. What to buy, prices and how to save."],
-"planet-beauty":["Planet Beauty Reviews 2026: 200+ Prestige Beauty Brands","Planet Beauty reviews: a US store with 200+ prestige brands such as Dermalogica, Olaplex and GHD across skincare, hair and makeup, and how to save."],
 "moosend":["Moosend Review 2026: Email Marketing Features and Pricing","Moosend review: email campaigns, automation workflows, landing pages and AI content in one platform. Features, pricing and how to start free."],
-"weave":["Weave Reviews 2026: Practice Phones, Texting and Payments","Weave reviews: phones, patient texting, reminders, reviews, scheduling and payments in one platform for dental, vet and medical practices, from $199/mo."],
 };
