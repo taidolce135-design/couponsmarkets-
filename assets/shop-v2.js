@@ -674,5 +674,46 @@ f:[
 ["Is the NuPhy Air75 V3 worth it?","Tom's Guide gave it an Editor's Choice. If $139.95 is too much, the Node75 covers most needs from $99.95."],
 ["Is NuPhy legit?","Yes. It had 3.7 out of 5 from 110 Trustpilot reviews on 27 December 2026. Complaints are about faulty keys, wireless dropouts and slow parcels."],
 ["Can I return a NuPhy keyboard after typing on it?","The policy says items with signs of use cannot be returned, so test every key on the first evening."]
+]},
+"helium-deploy":{
+hero:"Home miners from $109.99, no code needed",
+d:"Helium Deploy discount code or deal? Home miners from $109.99 on 27 Dec 2026, what they earn and cost per day, and the 10% cancellation fee.",
+intro:"Looking for a Helium Deploy discount code? We have none to list. The shop runs bundle deals now and then, such as a free second miner. Before you order, do the sum: at 18 cents per kilowatt hour, every miner we compared on 27 December 2026 used more power than it earned. Treat it as a hobby. Think it over before you pay as well, because the shop keeps 10% if you cancel, even before shipping.",
+alt:"Magic Miner 40T home Bitcoin miner standing on a wooden desk",
+deals:[["tag","Harlo B1","$109.99 for the smallest miner in stock on 27 Dec 2026."],["ship","Duties included","Import charges are part of the checkout price, says the shop."]],
+pol:[["chg","Cancel before shipping","Within 14 days, 10% fee"],["ret","Returns","Unopened only, 14 days, 10% fee and your postage"],["make","Warranty","3 months, 12 for Canaan Avalon"],["ship","Dispatch","1 to 2 business days for stock items"]],
+f:[
+["Is there a Helium Deploy discount code?","We have none to list. Bundle deals with a free second miner appear from time to time."],
+["Is Helium Deploy legit?","Yes. It had 4.1 out of 5 from 417 Trustpilot reviews on 27 December 2026. Slow support is the main complaint."],
+["Is a home Bitcoin miner profitable?","Not at 18 cents per kilowatt hour on the day we checked. All four machines we compared cost more in power than they earned."],
+["Can I cancel my order?","Within 14 days and before it ships. The shop keeps 10% of the order value."]
+]},
+"maono":{
+chk:"27 Dec 2026",
+hero:"Up to 18% off in the cart, or 10% with the code",
+d:"MAONO discount code: 10% off full-price items, checked in the cart 27 Dec 2026. Some microphones drop up to 18% by themselves, so compare first.",
+intro:"Looking for a MAONO discount code? We checked it in the cart on 27 December 2026. On the PD100X microphone it took $59.99 down to $54. Items that are already part of the Christmas offer refuse the code, but they drop by themselves: the PD200W went from $109.99 to $90.20 and the PD400X from $154.99 to $127.10. So look at the cart total and not at the product page. Returns count 30 days from purchase.",
+alt:"Two people recording a podcast with MAONO microphones at a table",
+deals:[["tag","PD200W in the cart","$90.20 instead of $109.99, no code, 27 Dec 2026."],["tag","PD400X in the cart","$127.10 instead of $154.99, no code."]],
+pol:[["ret","Returns","30 days from purchase"],["chg","Return postage","Yours, unless the item is faulty or wrong"],["ship","Ships from","Local warehouse first, otherwise China"],["make","Import tax","Yours to pay on orders from China"]],
+f:[
+["Does the MAONO discount code work?","Yes, on items that are not already reduced. In our check on 27 December 2026 the PD100X fell from $59.99 to $54."],
+["Why is the code refused?","The item is probably in the Christmas offer. Check the cart, because the price may already be 15% to 18% lower."],
+["Which MAONO microphone should I start with?","The PD100X for one voice in a normal room. It has USB now and XLR for later."],
+["Can I return a MAONO microphone?","Within 30 days of purchase. If it is not faulty, you ask by email and pay the postage."]
+]},
+"femieko":{
+chk:"27 Dec 2026",
+hero:"15% off checked on three products",
+d:"FemiEko discount code: 15% off at femieko.ro, checked in the cart on three products 27 Dec 2026. Prices in lei, free delivery in Romania from 249 lei.",
+intro:"Looking for a FemiEko discount code? We checked the 15% code at femieko.ro on 27 December 2026 with three products. The Flexi underwear fell from 99 to 84.15 lei, the Eva swimsuit from 259 to 220.15 lei, and the small kit from 24.99 to 21.25 lei. Delivery in Romania is free from 249 lei. Leave the hygiene label in the underwear until you are sure about the size, because without it the shop refuses the return.",
+alt:"Woman holding a box of FemiEko organic cotton tampons",
+deals:[["ship","Free delivery","In Romania from 249 lei, otherwise 14 or 17 lei."],["tag","Small period kit","24.99 lei for two tampons, three pads and four liners."]],
+pol:[["ret","Returns","14 days, unworn, hygiene label in place"],["chg","Cups and discs","Only if still sealed"],["ship","Delivery","1 to 3 working days in Romania"],["make","Dispatch","Within 24 hours on working days"]],
+f:[
+["Does the FemiEko discount code work?","Yes. On 27 December 2026 it took 15% off all three products we put in the cart at femieko.ro."],
+["Is there free delivery?","In Romania from 249 lei. Below that it costs 14 lei to a pick-up point or 17 lei to your home."],
+["How many pairs of period underwear do I need?","Two are enough to test it. The Cleveland Clinic mentions five to seven for a full cycle."],
+["Can I return period underwear?","Within 14 days if it is unworn and the adhesive hygiene label is still in place."]
 ]}
 };

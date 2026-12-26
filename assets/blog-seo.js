@@ -5,10 +5,7 @@ window.BLOG_SEO={
 "sunlu":["SUNLU Filament Review 2026: PLA, PETG and Resin Value","SUNLU review: budget PLA, PLA+, PETG and resin with ±0.02mm tolerance. What the range offers, print quality, prices and how to save on filament."],
 "aecojoy":["AECOJOY Reviews 2026: Gazebos and Sheds Worth It?","AECOJOY reviews: hardtop gazebos, metal storage sheds and patio furniture at budget prices. The range, build quality, prices and how to save."],
 "onevantool":["ONEVAN Tools Review 2026: Makita-Compatible for Less","ONEVAN tools review: brushless impact wrenches, drills and garden tools that run on Makita 18V batteries. What to buy, prices and how to save."],
-"femieko":["FemiEko Review 2026: Organic Period Underwear and Swimwear","FemiEko review: organic cotton period underwear, menstrual swimwear, cups and reef-safe suncare shipped across Europe. The range and who it suits."],
 "planet-beauty":["Planet Beauty Reviews 2026: 200+ Prestige Beauty Brands","Planet Beauty reviews: a US store with 200+ prestige brands such as Dermalogica, Olaplex and GHD across skincare, hair and makeup, and how to save."],
 "moosend":["Moosend Review 2026: Email Marketing Features and Pricing","Moosend review: email campaigns, automation workflows, landing pages and AI content in one platform. Features, pricing and how to start free."],
-"helium-deploy":["Helium Deploy Reviews 2026: Home Crypto Miners Explained","Helium Deploy reviews: quiet home Bitcoin and Dogecoin miners, solo miners and DePIN hotspots from about $89. How it works and what to know first."],
 "weave":["Weave Reviews 2026: Practice Phones, Texting and Payments","Weave reviews: phones, patient texting, reminders, reviews, scheduling and payments in one platform for dental, vet and medical practices, from $199/mo."],
-"maono":["MAONO Reviews 2026: Podcast and Streaming Mics Compared","MAONO reviews: USB/XLR dynamic mics, wireless lavaliers and streaming mixers from $24.99. The best picks for podcasters and streamers, and how to save."],
 };
