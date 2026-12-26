@@ -37,13 +37,13 @@ exp:{"CC10":"31 Mar 2027","HOLIDAY20":"31 Mar 2027","HOLIDAY10":"31 Mar 2027","F
 d:"Verified CanvasChamp coupon codes and promo codes: 10% off over $49, $20 off $200+, $10 off $100+ and a free shipping code over $25. Checked 16 Dec 2026.",
 intro:"Looking for a CanvasChamp coupon code or a Canvas Champ promo code? We checked four CanvasChamp codes on 16 December 2026: 10% off orders over $49, $10 off $100 or more, $20 off $200 or more, and a CanvasChamp free shipping code for orders over $25. They work on canvas prints from photos, from a $4.20 Canvas Lite print to large Thick Wrap canvases, and the free shipping code matters because shipping can cost more than a small print.",
 alt:"CanvasChamp canvas print",
-deals:[["ship","Free Super Saver shipping","On orders over $99, no code needed."],["tag","Price match plus 10%","A better published price is matched with a further 10% off."]],
-pol:[["ship","Shipping","From $6.99, free over $99"],["ret","Reprints","90 days for defects"],["make","Made in","24 to 48 hours after proof"],["chg","Return postage","Paid by CanvasChamp"]],
+deals:[["ship","Free shipping offer","The banner on 26 Dec 2026 offered free shipping over $69 with a code shown on the site."],["tag","Price match plus 10%","A better published price is matched with a further 10% off."]],
+pol:[["ship","Shipping","Standard $9.99, read 26 Dec 2026"],["ret","Reprints","90 days for defects"],["make","Made in","24 to 48 hours after proof"],["chg","Return postage","Paid by CanvasChamp"]],
 f:[
 ["Does CanvasChamp have a coupon code right now?","Yes. On 16 December 2026 we checked four CanvasChamp coupon codes, including 10% off orders over $49 and $20 off orders of $200 or more."],
-["Is there a CanvasChamp free shipping code?","Yes. The free shipping code above applies to orders over $25 and was listed until 1 May 2027. Super Saver shipping is also free over $99 without a code."],
+["Is there a CanvasChamp free shipping code?","Yes. The free shipping code above applies to orders over $25 and was listed until 1 May 2027."],
 ["Do Canvas Champ coupon codes work in Canada?","The codes here were checked for the US site, canvaschamp.com. CanvasChamp runs separate sites for other countries, including Canada, so codes there may differ."],
-["How much is shipping without a code?","Super Saver is $6.99 up to $99, Standard is $14.99, and faster options add a percentage of the order plus a fixed fee."],
+["How much is shipping without a code?","On 26 December 2026 Standard was $9.99 and Express $14.99 for orders up to $55. Priority and Overnight add a further fixed fee."],
 ["Is CanvasChamp legit?","Yes. On 17 December 2026 CanvasChamp had a 3.7 TrustScore from 3,788 Trustpilot reviews, with complaints mostly about late delivery and damage in transit."]
 ]},
 "cozeware":{
