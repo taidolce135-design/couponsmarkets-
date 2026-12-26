@@ -12,7 +12,6 @@ window.BLOG_SEO={
 "nuphy":["NuPhy Keyboard Review 2026: Air, Halo, HE and Gem Compared","NuPhy keyboard review: wireless low-profile and magnetic-switch keyboards for Mac, Windows and gaming. How the Air, Halo, HE and Gem lines compare."],
 "vanity-slabs":["Vanity Slabs Review 2026: Reusable Card Slabs, Mystery Packs","Vanity Slabs review: reusable display slabs for trading cards, mystery slabs from $14.95 and custom collectibles. What to buy and how to save."],
 "helium-deploy":["Helium Deploy Reviews 2026: Home Crypto Miners Explained","Helium Deploy reviews: quiet home Bitcoin and Dogecoin miners, solo miners and DePIN hotspots from about $89. How it works and what to know first."],
-"luminkey":["Luminkey Review 2026: Custom and Hall Effect Keyboards","Luminkey review: CNC aluminum custom mechanical keyboards and Hall Effect magnetic gaming boards from $105. How the range compares and best prices."],
 "joystar":["JOYSTAR Kids Bike Review 2026: Sizes, Ages and Models","JOYSTAR kids bike review: balance bikes, training-wheel bikes, BMX and mountain bikes for ages 2 to 12. How to pick the right size and how to save."],
 "breeze-esim":["Breeze eSIM Review 2026: Travel Data in 190+ Countries","Breeze eSIM review: prepaid travel data plans for 190+ countries from $3.99 with no SIM swap. How it works, which plan to pick and roaming tips."],
 "mahjong-studios":["Mahjong Studios Reviews 2026: American Mahjong Tiles, Racks","Mahjong Studios reviews: colorful American mahjong tile sets, acrylic racks, pushers and bags from $14.99. What to buy for a first set and how to save."],
@@ -25,5 +24,4 @@ window.BLOG_SEO={
 "weave":["Weave Reviews 2026: Practice Phones, Texting and Payments","Weave reviews: phones, patient texting, reminders, reviews, scheduling and payments in one platform for dental, vet and medical practices, from $199/mo."],
 "maono":["MAONO Reviews 2026: Podcast and Streaming Mics Compared","MAONO reviews: USB/XLR dynamic mics, wireless lavaliers and streaming mixers from $24.99. The best picks for podcasters and streamers, and how to save."],
 "mirisperfume":["MIRIS Perfume Reviews 2026: Long-Lasting Inspired Scents","MIRIS perfume reviews: long-lasting eau de parfum and roll-on oils inspired by popular fragrances, with 100ml sprays from about $9. How to save."],
-"murphy-and-mcneil":["Murphy and McNeil Review 2026: Shave Soaps and Grooming","Murphy and McNeil review: a wet shaving shop with artisan shave soaps, aftershaves, brushes, beard care and colognes from small makers. What to buy."]
 };

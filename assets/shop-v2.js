@@ -432,5 +432,64 @@ f:[
 ["When do the Magcubic codes expire?","The store's banner gives 15 January 2027 as the last day of the New Year sale."],
 ["Is the Flash Sale price better than the code?","It depends on the model. The HY350GT was $135 on its promotion page and $134.30 on the normal page with the 21% code, so compare both totals."],
 ["Can I return a Magcubic projector if I do not like it?","Only unopened, within 30 days, and you pay the postage. A faulty one can be returned after opening."]
+]},
+"smartwings":{
+chk:"26 Dec 2026",
+hero:"8% off in the cart, no code needed",
+d:"SmartWings coupon code or sale? On 26 Dec 2026 the cart took 8% off by itself, 12% on orders over $1,500. Free shipping, prices include customs.",
+intro:"Searching for a SmartWings coupon code or a SmartWings discount code for motorized shades? On 26 December 2026 no code was needed: the store's Christmas promotion lowered a linen blackout roller from $179.99 to $165.60 in our cart, and a $1,619.91 order to $1,425.53. The newsletter code we checked was refused while the sale was on, so we do not list it. The shop shows no end date, so look at your cart total before you pay.",
+alt:"Living room corner with cream sofa and SmartWings motorized linen roller shades half lowered",
+deals:[["tag","12% off larger orders","The cart moved from 8% to 12% above $1,500 on 26 Dec 2026, so ordering all windows together can pay off."],["ship","Free worldwide shipping","The store says prices already include customs and taxes."]],
+pol:[["make","Production","1 to 10 business days"],["ship","Delivery estimate","6 to 14 business days for roller and zebra, 12 to 18 for cellular and outdoor"],["ret","Returns","Custom sizes only if defective"],["chg","Changes","Within 24 hours of ordering"]],
+f:[
+["Is there a SmartWings discount code for a first order?","The newsletter code we checked on 26 December 2026 was refused in the cart while the automatic sale was running. It may work again when the sale ends."],
+["Does SmartWings have a military discount?","We did not find one on the store pages we read. Ask support before you order."],
+["Do SmartWings blinds go on sale?","Yes. During our check the cart took 8% off sitewide and 12% off orders over $1,500, without a code."],
+["How much do SmartWings shades cost?","Roller shades started at $159.99, zebra at $189.99, cellular at $179 and outdoor at $199 on 26 December 2026, before size and motor options."],
+["Can I return SmartWings shades?","Custom shades only when defective. Order a fabric sample, from $3.49, and measure twice."]
+]},
+"maikoo-art":{
+chk:"26 Dec 2026",
+hero:"10% off checked in the cart",
+d:"maikoo art discount code: 10% off paint by numbers kits, checked in the cart 26 Dec 2026, custom photo kits included. Free shipping over $55.",
+intro:"Looking for a maikoo art discount code or a maikoo coupon for a paint by numbers kit? The code below took 10% off in our cart on 26 December 2026: a $24.90 kit dropped to $22.41, a framed set of six minis from $39.95 to $35.96, and a custom kit from your photo from $34.90 to $31.41. Type it with the spaces, because the version without them was refused. Delivery is free above $55 in the US, UK, Canada, Australia and four EU countries.",
+alt:"Open pots of acrylic paint and three brushes on a numbered maikoo art canvas",
+deals:[["ship","Free shipping over $55","US, UK, Canada, Australia, France, Germany, Italy and Spain. Below that it is $5.99."],["tag","Six small paintings in one set","The mini set was $34.95 without frames and $39.95 framed on 26 Dec 2026."]],
+pol:[["make","Processing","2 to 3 business days"],["ship","Express delivery","8 to 12 working days for $12.99"],["ret","Returns","30 days, unused; not custom or sale items"],["chg","Return postage","Paid by you, to China"]],
+f:[
+["Does the maikoo art promo code work on custom kits?","Yes. It took a custom photo kit from $34.90 to $31.41 in our cart on 26 December 2026."],
+["Why is my maikoo discount code not working?","Check the spaces. The code has spaces between the words, and the version typed as one word was refused. Upper or lower case makes no difference."],
+["What is the maikoo art shipping time?","The policy lists 2 to 3 business days for processing, then 8 to 12 working days for express or 5 to 8 for the VIP option. Some buyers waited much longer."],
+["Does maikoo art ship to the UK?","Yes, for $5.99, or free above $55."],
+["Is a maikoo art frame included?","Only if you choose it. Kits come without a frame, with a wooden frame to assemble, or already framed."]
+]},
+"luminkey":{
+hero:"Christmas sale until 31 Dec 2026",
+d:"Luminkey coupon code: no working code found on 26 Dec 2026. The Christmas sale cuts Magger68 HE Plus to $80 until 31 Dec. Returns and shipping facts.",
+intro:"Looking for a Luminkey coupon code, promo code or discount code? We found none that we could confirm on 26 December 2026. What we did see was a Christmas sale running to 31 December: the Magger68 HE Plus was $80, the Magger60 HE $84.50 and the Luminkey60 Pro $83.50. Shipping is worked out at checkout, about $20 to the US, and sale items are not refunded once shipped. Add both to your decision before you order.",
+alt:"Four Luminkey mechanical keyboards in cream, red, green and light blue on coloured steps",
+deals:[["tag","Magger68 HE Plus at $80","Listed before at $160. Hall Effect switches and an 8,000 Hz polling rate, wired only."],["tag","Luminkey75 V2 from $144","Aluminium 75% board with cable, Bluetooth and 2.4 GHz, checked on 26 Dec 2026."]],
+pol:[["ship","Shipping","Calculated at checkout, about $20 to the US and Canada"],["make","Express delivery","7 to 10 days after dispatch"],["ret","Returns","7 days, unused; sale items not refunded once shipped"],["chg","Warranty","1 year on circuit board and core electronics"]],
+f:[
+["Is there a Luminkey discount code?","We could not confirm one on 26 December 2026. The prices on the store were already reduced for the Christmas sale."],
+["How long does the Luminkey sale last?","The store's banners give 10 to 31 December 2026."],
+["Is Luminkey legit?","Yes. Its Magger68 HE has been reviewed by Tom's Hardware, Windows Central and TechPowerUp, and the brand is tied to the keyboard shop Createkeebs."],
+["Does Luminkey ship free?","The shipping page we read says the charge for keyboards is calculated at checkout. It mentions about $20 for the US and Canada and $20 to $30 for Europe."],
+["Can I return a Luminkey keyboard?","Within 7 days, unused, and you pay the shipping. Up to 5% can be deducted, and promotional items are excluded."]
+]},
+"murphy-and-mcneil":{
+chk:"26 Dec 2026",
+hero:"10% off checked in the cart",
+d:"Murphy and McNeil discount code: 10% off soaps, razors and pre-owned gear, checked in the cart 26 Dec 2026. Samples from $3.99, 30-day returns.",
+intro:"Need a Murphy and McNeil discount code or a Murphy and McNeil coupon code for shaving soap? The code below took 10% off five different items in our cart on 26 December 2026. A house soap sample went from $3.99 to $3.60 and the Pike razor from $19.99 to $18. It also worked on soaps from other makers in the marketplace and on a pre-owned item. Sellers post their own goods, so check the shipping lines if your basket mixes brands.",
+alt:"Murphy's India Pale shaving soap tin with matching aftershave and cologne bottles",
+deals:[["tag","Soap samples at $3.99","Half an ounce of a house soap, enough to learn how it lathers in your water."],["tag","Ten blades for $2","The Treet pack we saw on 26 Dec 2026 is a cheap way to start with a safety razor."]],
+pol:[["ship","House items","Usually leave within 3 to 7 days"],["make","Marketplace items","Most sellers ship within 48 hours"],["ret","Returns","30 days, unused; not sale or sanitary items"],["chg","Return postage","Paid by you"]],
+f:[
+["Does the Murphy and McNeil coupon code work on other brands?","Yes, in our check. On 26 December 2026 it took 10% off soaps from two other makers in the marketplace and off a pre-owned item."],
+["How much is Murphy and McNeil shave soap?","A 4 oz jar was $22.99, the unscented Nil Scent $19.99 and a half-ounce sample $3.99 on 26 December 2026, before the code."],
+["Why does my order arrive in several parcels?","Other makers sell through the same site and send their own goods, so each seller ships separately."],
+["Is Murphy and McNeil legit?","It is a family business in Flower Mound, Texas. The shaving site Sharpologist has reviewed its soaps, with a preference for the Kodiak base."],
+["Which traditional shaving products does it sell?","Soaps, aftershaves, safety and straight razors, brushes, blades, beard oils and colognes, more than 5,000 listings in total."]
 ]}
 };
