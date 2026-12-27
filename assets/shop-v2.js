@@ -795,5 +795,46 @@ f:[
 ["Does it work on sale items?","It did in our check. All four products already had a crossed-out higher price."],
 ["Can I return an AECOJOY gazebo?","Without a defect you get 80% back and pay the freight. Damaged or wrong items are replaced or refunded after a check."],
 ["Where does AECOJOY deliver?","Only within the United States, excluding Alaska, Hawaii, Puerto Rico and military addresses."]
+]},
+"tenable":{
+hero:"Free 7-day Nessus trial",
+d:"Tenable coupon code? None to list on 27 Dec 2026. Nessus Professional is $4,790 a year; multi-year terms save up to $732. Free trial and free edition.",
+intro:"Looking for a Tenable coupon code or a Nessus discount code? We have no code to list. What does lower the price is a longer licence: on 27 December 2026 Nessus Professional was $4,790 for one year, $9,330.95 for two and $13,637.54 for three, so three years cost $732.46 less than paying yearly. Try it first. The free trial runs seven days, and the Essentials edition is free for personal and educational use.",
+alt:"Nessus Professional network scan listing hosts with coloured vulnerability counts",
+deals:[["tag","7-day free trial","Nessus Professional or Expert. The clock starts when you activate it."],["tag","Three-year licence","$13,637.54, which is $732.46 less than three single years."]],
+pol:[["make","Free edition","Essentials: 5 IP addresses, non-commercial use"],["chg","Professional or Expert","$4,790 or $6,790 a year, before tax"],["ship","Advanced support","$400 extra, optional"],["ret","Trial limit","32 hosts, according to the documentation"]],
+f:[
+["Is there a Tenable Nessus coupon code?","We have none to list. The savings we could confirm on 27 December 2026 are the two-year and three-year licences."],
+["Is there a Nessus Professional discount?","Yes, for longer terms. Two years cost $249.05 less than paying twice, and three years cost $732.46 less than paying three times."],
+["How much does Nessus Professional cost?","$4,790 for one year before tax, as listed on 27 December 2026. Nessus Expert was $6,790."],
+["Is Nessus free?","The Essentials edition is, for up to five IP addresses and non-commercial use. A business needs a paid licence."]
+]},
+"foxit":{
+hero:"14-day free trial, no credit card",
+d:"Foxit coupon or promo code? None to list on 27 Dec 2026. PDF Editor is $129.99 a year, a one-time licence $209.99, and the 14-day trial needs no card.",
+intro:"Looking for a Foxit coupon or a Foxit promo code? We have no code to list. These are the ways to pay less that we found on 27 December 2026: a 14-day free trial without a credit card, volume discounts of up to 30% from 30 licences, and a one-time Foxit PDF Editor 14 licence at $209.99 if you dislike subscriptions. The yearly plan was $129.99 per user. Watch one thing: a yearly plan paid monthly still binds you for the year.",
+alt:"Foxit PDF Editor banner with a cartoon fox working on a laptop",
+deals:[["tag","14-day free trial","Try Foxit PDF Editor or Editor+ with your own files, no credit card."],["tag","One-time licence","Foxit PDF Editor 14 for $209.99 per user, with no yearly bill."]],
+pol:[["ret","Refunds","Within 14 days of the first purchase"],["chg","Yearly plan paid monthly","A one-year agreement; the rest is still owed after 14 days"],["make","Editor+","$159.99 a year, adds mobile apps and eSign"],["ship","Teams","Up to 30% off from 30 licences"]],
+f:[
+["Is there a Foxit PDF Editor coupon code?","We have none to list. The trial, the one-time licence and the team discount are the savings we could confirm on 27 December 2026."],
+["How much does Foxit PDF Editor cost?","$129.99 per user per year, or $159.99 for Editor+. US prices before tax, read on 27 December 2026."],
+["Is there a Foxit student discount?","Foxit has an education price on Editor+ for students and teachers who register with a school email address."],
+["Is Foxit PDF Editor free?","Only for the 14-day trial. Foxit PDF Reader is free and covers viewing, comments and filling in forms."],
+["Can I cancel a Foxit subscription?","You can get a refund within 14 days of the first purchase. After that, a yearly plan paid monthly has to be paid to the end of the year."]
+]},
+"alison":{
+hero:"25% off certificates until 1 Jan 2027",
+d:"Alison promo code for a certificate? The Christmas sale takes 25% off certificates and diplomas until 1 Jan 2027. Courses are free. Read 27 Dec 2026.",
+intro:"Looking for an Alison promo code or a discount code for a certificate? On 27 December 2026 Alison was running its own Christmas sale, with 25% off certificates and diplomas and a countdown that ends on 1 January 2027. You claim it on the site after logging in. Studying is free all year, and so is the Learner Record that shows you finished. You pay only if you want the certificate itself, so look at its price in your account before you start a long diploma.",
+alt:"Alison banner with four illustrated learners under a world map",
+deals:[["tag","25% off certificates and diplomas","Christmas sale. The countdown on the site ends on 1 January 2027."],["tag","Alison Premium","A 10% certificate discount every month, saved up to 50%. From \u20ac6.60 a month, billed yearly."]],
+pol:[["make","Courses","More than 6,000, free to study"],["chg","Pass mark","70% in each assessment, says the help centre"],["ship","Free proof","A Learner Record you can download"],["ret","Premium","Cancel any time; the current term is not refunded"]],
+f:[
+["Is there an Alison discount code for a certificate?","We have no code to list. The Christmas sale takes 25% off certificates and diplomas until 1 January 2027, and Premium members get 10% every month."],
+["How much does an Alison certificate cost?","Alison does not show the price on its public pages. Log in and open the Alison Shop to see it in your currency."],
+["Are Alison certificates free?","The courses and the Learner Record are free. Certificates and diplomas are paid, as a download or in print."],
+["Is Alison accredited?","Alison says its courses are accredited by CPD UK. That is professional development and not a degree or a licence to practise."],
+["How much is Alison Premium?","On 27 December 2026 it was \u20ac7.99 a month or \u20ac79 a year. It removes the adverts and adds the monthly certificate discount."]
 ]}
 };
