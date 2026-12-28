@@ -836,5 +836,52 @@ f:[
 ["Are Alison certificates free?","The courses and the Learner Record are free. Certificates and diplomas are paid, as a download or in print."],
 ["Is Alison accredited?","Alison says its courses are accredited by CPD UK. That is professional development and not a degree or a licence to practise."],
 ["How much is Alison Premium?","On 27 December 2026 it was \u20ac7.99 a month or \u20ac79 a year. It removes the adverts and adds the monthly certificate discount."]
+]},
+"geekshare":{
+chk:"28 Dec 2026",
+hero:"10% off, tested in the cart",
+exp:{"GEEKSHARE":"8 Aug 2027"},
+d:"GeekShare discount code: 10% off, tested in the cart on 28 Dec 2026. Christmas deals until 5 Jan, free shipping over $40 and Switch 2 case prices.",
+intro:"Looking for a GeekShare coupon code or a GeekShare free shipping code? We tested the code below in the cart on 28 December 2026: three items worth $94.95 came down to $85.46, a full 10%. There is no separate code for shipping, but the shop advertises free shipping on orders over $40. A few new arrivals already have 10% taken off in the cart, and the code adds nothing to those. Before you pay, check the console in the options, because a case for the Switch or Switch OLED does not fit the Switch 2.",
+alt:"GeekShare Star Wings carrying case for Nintendo Switch in pink with a wrist strap",
+deals:[["tag","Christmas deals","Up to 25% off select styles, 12 December 2026 to 5 January 2027 (Pacific time)."],["ship","Free shipping over $40","Advertised in the shop banner. Confirm it at checkout, where the final shipping price is shown."]],
+pol:[["ship","Shipping","Cost and delivery time are shown at checkout"],["ret","Returns","30 days, unused, ask by email first"],["chg","Sale items","Cannot be returned"],["make","UK, EU and Canada","Taxes or import fees may apply"]],
+f:[
+["Does the GeekShare discount code work?","Yes. On 28 December 2026 it took 10% off a cart of three full-price items, from $94.95 to $85.46. It did not add to new arrivals that already had an automatic 10% off."],
+["Is there a GeekShare free shipping code?","We have none to list. The shop advertises free shipping on all orders over $40, without a code."],
+["How much is a GeekShare Switch 2 case?","Carrying cases we read on 28 December 2026 cost about $22 to $40, and a tempered glass screen protector $16.99 to $21.99. Choose Switch 2 in the options."],
+["Can I return a GeekShare case?","Within 30 days if it is unused and in its original packaging, and only after you ask by email. Sale items cannot be returned."],
+["Is GeekShare legit?","It is a working brand shop, but Trustpilot reviews are few and mixed: 2.9 out of 5 from 11 reviews on 28 December 2026. The one-star reviews we read describe orders that never arrived and slow support."]
+]},
+"gamingkit":{
+hero:"Free standard delivery to most of the UK",
+d:"GamingKit discount code? None to list on 28 Dec 2026. Free UK standard delivery, Switch 2 and gaming chair prices, returns, and what reviews say.",
+intro:"Looking for a GamingKit discount code? We have none to list. What you can count on is free standard delivery to most of the UK, quoted at 5 to 7 working days after 1 to 3 days of processing. On 28 December 2026 the Nintendo Switch 2 was \u00a3447.98, the Switch OLED \u00a3308.87 and gaming chairs started at \u00a3116.96 on the first page. Read the recent reviews before you order something you need by a fixed date, because several buyers in December 2026 reported late deliveries.",
+alt:"Black mesh gaming chair with headrest and armrests sold at GamingKit",
+deals:[["ship","Free standard delivery","Most UK postcodes. Northern Ireland, the Channel Islands and listed Highlands and Islands areas pay \u00a325."],["tag","Sandberg ErgoFusion gaming chair","\u00a3116.96, or \u00a3156.06 for the Pro version, read on 28 December 2026."]],
+pol:[["ship","Standard delivery","5 to 7 working days, after 1 to 3 days of processing"],["ret","Returns","30 days, unused, with all packaging"],["chg","Return postage","You pay it unless the item is faulty or wrong"],["make","Restocking fee","None, according to the policy"]],
+f:[
+["Is there a GamingKit discount code?","We have none to list. Free standard delivery to most UK postcodes needs no code."],
+["Is GamingKit legit?","It is a UK shop run by GameRigz LTD. On 28 December 2026 it had 3.4 out of 5 from 23 Trustpilot reviews: 12 with five stars and 7 with one star. At least four of the one-star reviews are from December 2026, and late orders come up several times."],
+["How long does GamingKit delivery take?","The policy says 1 to 3 business days to process, then 5 to 7 working days for free standard delivery. Paid options are quoted at 2 to 5 working days."],
+["Can I return a GamingKit order?","Within 30 days of delivery if it is unused and complete with its packaging. You pay the return postage unless the item is faulty or incorrect."],
+["Can I cancel a GamingKit order?","Email the shop within 24 hours of ordering. After that, it does not guarantee that it can stop the order."]
+]},
+"getout":{
+chk:"28 Dec 2026",
+hero:"$15 off a pass in our cart test",
+exp:{"GOGO5":"31 Dec 2026"},
+d:"GetOut Pass promo code, tested 28 Dec 2026: Texas DFW fell to $54.95 and Utah to $44.95. Pass prices by market, renewal and the 120-day refund.",
+intro:"Looking for a GetOut Pass promo code or discount code? The offer is listed as $5 off, but it took more in our cart on 28 December 2026. With the New Year sale already applied, one Texas DFW pass went from $69.95 to $54.95 and one Utah pass from $59.95 to $44.95. The code is listed until 31 December 2026 and the sale until 3 January 2027. Standard passes were $39.95 to $79.95 a year per person on sale, depending on the market. Look at the venue list for your area first, because most venues can be used only once a year.",
+alt:"Father and two children laughing in a water park pool, photo used by GetOut",
+deals:[["tag","New Year sale","$5 off per pass, applied by itself at checkout until 3 January 2027. The code came on top of it in our test."],["tag","Standard or Plus","Plus adds big venues: in Utah, Lagoon raised the sale price from $59.95 to $124.95."]],
+pol:[["ret","Refund","120 days, only if no offer was redeemed"],["chg","Renewal","Automatic each year, can be turned off in the account"],["make","Who can use it","One named person per pass, one market"],["ship","Delivery","Digital, used in the app"]],
+f:[
+["Does the GetOut Pass promo code work?","Yes. On 28 December 2026 it took a further $15 off one Texas DFW pass and one Utah pass at checkout, after the New Year sale. We did not try the other markets."],
+["How much is the GetOut Pass?","On 28 December 2026 standard passes on sale ranged from $39.95 in Indiana, Nebraska and New Mexico to $79.95 in Los Angeles, per person per year."],
+["How much is the GetOut Pass in Utah?","$59.95 on sale for the standard pass, normally $64.95. With the Lagoon add-on it was $124.95. Prices read on 28 December 2026."],
+["What is the GetOut Pass refund policy?","A full refund within 120 days of purchase or renewal if no offer has been redeemed. Claiming one in the app counts as a redemption."],
+["Does the GetOut Pass renew automatically?","Yes, every 12 months. You can switch it off in your account settings, and GetOut says it sends a reminder at least 30 days before."],
+["Is the GetOut Pass worth it?","It depends on your market's list. Count the venues you would visit anyway in a year. Venues can leave the programme, and that is a complaint in its few Trustpilot reviews."]
 ]}
 };
