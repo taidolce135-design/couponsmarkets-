@@ -883,5 +883,48 @@ f:[
 ["What is the GetOut Pass refund policy?","A full refund within 120 days of purchase or renewal if no offer has been redeemed. Claiming one in the app counts as a redemption."],
 ["Does the GetOut Pass renew automatically?","Yes, every 12 months. You can switch it off in your account settings, and GetOut says it sends a reminder at least 30 days before."],
 ["Is the GetOut Pass worth it?","It depends on your market's list. Count the venues you would visit anyway in a year. Venues can leave the programme, and that is a complaint in its few Trustpilot reviews."]
+]},
+"getnamenecklace":{
+hero:"15% off your first order by email sign-up",
+d:"GetNameNecklace discount code? 15% off a first order by email, plus a 12% New Year code in the shop's banner that worked in our cart on 29 Dec 2026.",
+intro:"Looking for a GetNameNecklace coupon code or a Get Name Necklace discount code for a first order? Two offers were live on 29 December 2026. Joining the email list gives 15% off a first order, and the code arrives by email. The shop's own New Year banner also shows a sitewide code: in our cart it took a $33.99 Sienna name necklace down to $29.92, a full 12%. We could not find an end date for it. Check the spelling of the name before you pay, because changing a personalised order after 24 hours costs a 30% fee.",
+alt:"Sterling silver Sienna style name necklace from GetNameNecklace",
+deals:[["tag","After-Christmas sale","The shop banner advertised up to 30% off selected items on 29 December 2026."],["tag","Free gift box","The cart lists a gift box and polishing cloth free with all jewellery."]],
+pol:[["ship","Standard shipping","$5.99, 8 to 11 days to the US"],["make","Made to order","1 to 3 business days before shipping"],["ret","Change of mind","15 days, you pay postage and a 30% fee"],["chg","Cancel or change","Free within 24 hours, then a 30% fee"]],
+f:[
+["Is there a GetNameNecklace discount code for a first order?","Yes. The shop gives 15% off a first order when you join its email list, and sends the code by email. We have not tested whether it can be used together with the New Year code."],
+["Does the GetNameNecklace coupon code work?","The New Year code in the shop's banner did. On 29 December 2026 it took $4.07 off one $33.99 necklace. A made-up code we tried as a check was refused."],
+["Is Get Name Necklace legit?","It is a long-running shop with 3.9 out of 5 from 29,268 Trustpilot reviews on 29 December 2026: about 71% five stars and 12% one star. Several one-star reviews posted on 28 and 29 December describe late Christmas orders or poor print quality."],
+["How long does GetNameNecklace shipping take?","The shipping page lists 1 to 3 business days to make most pieces, then 8 to 11 days to the US or 5 to 9 days to the UK and Canada with standard shipping at $5.99. Urgent shipping to the US is $34 for 2 to 4 days."],
+["Can I return a personalised necklace?","Within 15 days of delivery if you change your mind or chose the wrong length, but you pay the postage and a 30% restocking fee. A wrong engraving or a defective item is covered in full."]
+]},
+"vidu":{
+hero:"Free plan, or 18% off with yearly billing",
+d:"Vidu AI promo code? None to list on 29 Dec 2026. Start on the free plan, or pay $99 a year instead of $10 a month. Credits, prices and refund rule.",
+intro:"Looking for a Vidu AI promo code, a coupon code or an invitation code? We have none to list. There are still two ways to pay less. The free plan costs nothing and includes the Q4 model at 540p, and new users get trial credits when they sign up. Yearly billing was shown as 18% off on 29 December 2026, which brings the Standard plan to $99 a year instead of $10 a month. Test your own images on the free plan first, because Vidu says it cannot give refunds.",
+alt:"American football player in a red uniform, sample image from the Vidu AI video generator",
+deals:[["tag","Free plan","Q4 model at 540p for 2 credits per second, 10 references a month, plus trial credits for new users."],["tag","Yearly billing, 18% off","Standard $99, Premium $425 or Ultimate $1,150 a year, read on 29 December 2026."]],
+pol:[["ret","Refunds","None, according to Vidu's FAQ"],["chg","Renewal","Automatic every month or year until you cancel"],["make","Clip length","3 to 16 seconds on paid plans"],["ship","Commercial use","Listed as a paid plan feature"]],
+f:[
+["Is there a Vidu AI promo code?","We have none to list. The savings we can confirm are the free plan and 18% off when you choose yearly billing."],
+["Is Vidu AI free?","There is a free plan with the Q4 model at 540p. New users get trial credits, and Vidu says you can earn more by logging in every day. Regular use needs a paid plan."],
+["What is the Vidu AI price?","On 29 December 2026 Standard was $10 a month or $99 a year, Premium $43 or $425, and Ultimate $115 or $1,150."],
+["How many videos do 800 Vidu credits make?","At the 540p rate of 2 credits per second, about 50 clips of 8 seconds. Retries use credits too, so plan for fewer finished clips."],
+["Can I get a refund from Vidu?","No. Its FAQ says it is unable to provide refunds. To stop the next charge, contact support@vidu.com before your renewal date."],
+["What do Vidu AI reviews say?","There are few of them: 22 on Trustpilot, with a score of 2.1 out of 5 on 29 December 2026. The clearest complaints are about prompts not being followed and long waits."]
+]},
+"whatconverts":{
+hero:"14-day free trial, then 20% off yearly",
+d:"WhatConverts promo code? None to list on 29 Dec 2026. Free 14-day trial, plans from $40 a month billed yearly, and $30 of usage credit each month.",
+intro:"Looking for a WhatConverts coupon or promo code? We have none to list, but the price can still come down. Every plan starts with a 14-day free trial, and the pricing page says yearly billing saves 20%. On 29 December 2026 WhatConverts pricing for one business ran from $40 a month for call tracking to $160 for the Elite plan, billed once a year. Each of those plans includes $30 of usage credit a month. Phone numbers and call minutes are charged against it, so work out your usage before you choose a plan.",
+alt:"WhatConverts lead report listing calls, forms and chats with campaign, source and revenue",
+deals:[["tag","14-day free trial","Offered on every plan on the pricing page."],["tag","Yearly billing saves 20%","Call Tracking $480, Plus $720, Pro $1,200 or Elite $1,920 a year for one business."]],
+pol:[["make","Usage credit","$30 a month on single-business plans"],["chg","Extra local number","$2.50 a month each"],["ship","HIPAA tracking","From the Pro plan upward"],["ret","Agencies","Unlimited accounts from $500 a month"]],
+f:[
+["Is there a WhatConverts promo code?","We have none to list. The savings we can confirm are the 14-day free trial and 20% off with yearly billing."],
+["What is WhatConverts pricing?","On 29 December 2026 the single-business plans were $40, $60, $100 and $160 a month, billed yearly. Agency plans start at $500 a month."],
+["Does WhatConverts charge extra for phone numbers?","Yes, once you pass the monthly credit. An extra local number is $2.50 a month and a toll-free number $3.50 on the single-business plans."],
+["Which plan do I need for form tracking?","Plus or higher. The Call Tracking plan covers phone calls and text messages only."],
+["Are WhatConverts reviews good?","Mostly. Trustpilot showed 4.6 out of 5 from 38 reviews on 29 December 2026. Support gets the most praise. One complaint from November 2026 is about text messages that did not reach the owner's phone, so test texts during the trial."]
 ]}
 };
