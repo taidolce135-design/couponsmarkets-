@@ -732,13 +732,13 @@ f:[
 ]},
 "planet-beauty":{
 hero:"Free delivery from $59, opened returns accepted",
-d:"Planet Beauty coupon code: many brands refuse every code, and ours failed on nine products on 27 Dec 2026. See the excluded brands and what works.",
-intro:"Looking for a Planet Beauty coupon code? Read this first. On 27 December 2026 we entered the code listed here on nine products from nine brands, and the shop refused it every time. Planet Beauty also keeps a list of brands that accept no code at all, among them Dermalogica, Olaplex, Moroccanoil and Kiehl's. Three of our nine products were 25% cheaper without a code, so check the cart total. Delivery is free from $59.",
+d:"Planet Beauty coupon code? None to list: ours was refused on 14 products, so we removed it. See which brands take no code and what works without one.",
+intro:"Looking for a Planet Beauty coupon code? We have none to list. The code we had was refused on nine products on 27 December 2026 and on five more on 30 December, so we removed it. Planet Beauty also keeps a list of brands that accept no code at all, among them Dermalogica, Olaplex, Moroccanoil and Kiehl's. Three of the first nine products were 25% cheaper without a code, so check the cart total. Delivery is free from $59.",
 alt:"Makeup brushes, a palette and lip gloss on a table",
 deals:[["ship","Free ground delivery","On orders of $59 or more in the mainland US."],["tag","Brand promotions","25% off in the cart for three of nine products we checked, no code."]],
 pol:[["ret","Returns","30 days, opened and gently used products too"],["chg","Mail returns","You pay postage; $5.99 off the refund if it shipped free"],["ship","Delivery","1 to 4 business days to pack, 3 to 7 by ground"],["make","Stores","More than 15 in California"]],
 f:[
-["Why does my Planet Beauty coupon code not work?","Many brands are excluded from every code, and codes do not apply to reduced items. The code we had was refused on nine products on 27 December 2026."],
+["Why does my Planet Beauty coupon code not work?","Many brands are excluded from every code, and codes do not apply to reduced items. The code we had was refused on 14 products in late December 2026, so we no longer list it."],
 ["Is Planet Beauty legit?","Yes. It is a California chain founded in 1992 with 4.1 out of 5 from 8,531 Trustpilot reviews."],
 ["Can I return opened makeup?","Yes, within 30 days if it was only gently used. In a store the return is free, by mail you pay the postage."],
 ["How do I get free shipping?","With an order of $59 or more. Below that, ground delivery costs $5.99."]
@@ -885,9 +885,10 @@ f:[
 ["Is the GetOut Pass worth it?","It depends on your market's list. Count the venues you would visit anyway in a year. Venues can leave the programme, and that is a complaint in its few Trustpilot reviews."]
 ]},
 "getnamenecklace":{
-hero:"15% off your first order by email sign-up",
-d:"GetNameNecklace discount code? 15% off a first order by email, plus a 12% New Year code in the shop's banner that worked in our cart on 29 Dec 2026.",
-intro:"Looking for a GetNameNecklace coupon code or a Get Name Necklace discount code for a first order? Two offers were live on 29 December 2026. Joining the email list gives 15% off a first order, and the code arrives by email. The shop's own New Year banner also shows a sitewide code: in our cart it took a $33.99 Sienna name necklace down to $29.92, a full 12%. We could not find an end date for it. Check the spelling of the name before you pay, because changing a personalised order after 24 hours costs a 30% fee.",
+chk:"29 Dec 2026",
+hero:"12% off sitewide, checked in the cart",
+d:"GetNameNecklace coupon code: 12% off sitewide, and it worked in our cart on 29 Dec 2026. Plus 15% off a first order by email, and the return fee.",
+intro:"Looking for a GetNameNecklace coupon code or a Get Name Necklace discount code for a first order? The shop's New Year code is listed below. On 29 December 2026 it took a $33.99 Sienna name necklace down to $29.92 in our cart, a full 12%. We could not find an end date for it. Joining the email list gives 15% off a first order instead, and that code arrives by email. Check the spelling of the name before you pay, because changing a personalised order after 24 hours costs a 30% fee.",
 alt:"Sterling silver Sienna style name necklace from GetNameNecklace",
 deals:[["tag","After-Christmas sale","The shop banner advertised up to 30% off selected items on 29 December 2026."],["tag","Free gift box","The cart lists a gift box and polishing cloth free with all jewellery."]],
 pol:[["ship","Standard shipping","$5.99, 8 to 11 days to the US"],["make","Made to order","1 to 3 business days before shipping"],["ret","Change of mind","15 days, you pay postage and a 30% fee"],["chg","Cancel or change","Free within 24 hours, then a 30% fee"]],
