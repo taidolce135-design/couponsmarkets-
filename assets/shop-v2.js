@@ -783,16 +783,16 @@ f:[
 ["Can I return an ONEVAN tool?","Within 30 days. A faulty tool goes back free, otherwise you pay postage and a 5% fee."]
 ]},
 "aecojoy":{
-chk:"27 Dec 2026",
+chk:"30 Dec 2026",
 hero:"$20 off orders over $200, checked in the cart",
-d:"AECOJOY coupon code: $20 off orders over $200, checked on four products 27 Dec 2026. Gazebo and shed prices, and the 60-day warranty to know.",
-intro:"Looking for an AECOJOY coupon code? We checked it in the cart on 27 December 2026 with four products over $200, and it took $20 off each time, even though they were already reduced. A 14 x 10 gazebo fell from $549.99 to $529.99. Be sure about the size before you order. If you change your mind, the shop refunds 80% and you pay the freight. Open the boxes on the first day, because damage has to be reported within three business days.",
+d:"AECOJOY coupon code: $20 off orders over $200, plus 8% off labelled items, both checked in the cart on 30 Dec 2026. Prices and the 60-day warranty.",
+intro:"Looking for an AECOJOY coupon code? Two worked in our cart on 30 December 2026. One took $20 off every order over $200 we tried. The other takes 8% off, but only on products with the Extra 8% Off label: a $309.99 item fell to $285.20, while a 14 x 10 gazebo without the label got nothing. Above $250, the 8% code saves more, so look for the label first. Be sure about the size before you order. If you change your mind, the shop refunds 80% and you pay the freight. Open the boxes on the first day, because damage has to be reported within three business days.",
 alt:"AECOJOY hardtop gazebo over a wooden patio sofa in the evening",
 deals:[["ship","Free delivery","Within the United States, except Alaska, Hawaii and Puerto Rico."],["tag","14 x 10 adjustable gazebo","$549.99, about $3.93 per square foot."]],
 pol:[["ret","Change of mind","80% refund, freight at your cost"],["make","Warranty","60 days from delivery"],["chg","Transport damage","Report within 3 business days with photos"],["ship","Delivery","1 to 2 business days to pack, 2 to 7 to arrive"]],
 f:[
-["Does the AECOJOY coupon code work?","Yes. On 27 December 2026 it took $20 off all four products over $200 that we put in the cart."],
-["Does it work on sale items?","It did in our check. All four products already had a crossed-out higher price."],
+["Does the AECOJOY coupon code work?","Yes. On 30 December 2026 the $20 code worked on all three products over $200 we tried, and the 8% code worked on products with the Extra 8% Off label. A made-up code was refused."],
+["Does it work on sale items?","The $20 code did in our checks in December 2026, on products that already had a crossed-out higher price."],
 ["Can I return an AECOJOY gazebo?","Without a defect you get 80% back and pay the freight. Damaged or wrong items are replaced or refunded after a check."],
 ["Where does AECOJOY deliver?","Only within the United States, excluding Alaska, Hawaii, Puerto Rico and military addresses."]
 ]},
