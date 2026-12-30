@@ -130,17 +130,17 @@ f:[
 ["Can I return an opened InMotion scooter?","No, change-of-mind returns must be unopened and requested within 15 days. You pay the return postage unless InMotion made the mistake."]
 ]},
 "jeulia":{
-chk:"18 Dec 2026",
+chk:"30 Dec 2026",
 hero:"Free US shipping over $119",
-exp:{"STAR":"26 Dec 2026"},
-d:"Jeulia coupon code: 10% off sitewide plus 50% off a second item, and free US shipping over $119. Checked 18 Dec 2026.",
-intro:"Looking for a Jeulia coupon code or a Jeulia promo code? On 18 December 2026 we checked a Jeulia discount code that gives 10% off sitewide and 50% off the second item, valid until 26 December 2026. It suits a pair of rings or a ring and necklace, since silver Jeulia rings start at around $100. Charms are 20% off without a code. Standard US shipping is free on orders over $119.",
+exp:{"PARTY":"6 Jan 2027"},
+d:"Jeulia coupon code: 10% off one item, or 30% off one item when you buy two. Free US shipping over $119. Tested in the cart on 30 Dec 2026.",
+intro:"Looking for a Jeulia coupon code or a Jeulia promo code? The New Year offer runs until 6 January 2027, and we tested it in the cart on 30 December 2026. One $119 necklace dropped to $107.10, which is 10% off. With two of them the cart took 30% off one item instead, so $238 became $202.30. The two discounts do not add up. The Jeulia discount code suits a pair of rings or a ring and necklace, and standard US shipping is free on orders over $119.",
 alt:"Jeulia three-stone sterling silver engagement ring",
-deals:[["ship","Free shipping over $119","Standard US delivery; $9.90 below that."],["tag","20% off charms","Automatic at checkout until 26 Dec 2026, not with a code."]],
+deals:[["ship","Free shipping over $119","Standard US delivery; $9.90 below that."],["tag","$10 for joining the email list","Offered at the bottom of the shop's pages on 30 December 2026."]],
 pol:[["ship","US delivery","Making time plus 7-12 days"],["ret","Custom pieces","No refund, 35% to exchange"],["make","Warranty","1 year on defects"],["chg","Cancel","Free for 2 hours, then 30%"]],
 f:[
-["Is there a Jeulia coupon code for a first order?","We did not check a code limited to first orders. The site offers $10 off for joining its email list, and the 10% code above is open to everyone."],
-["Does Jeulia have a 50% off code?","Not for the whole order. The current code takes 10% off sitewide and 50% off the second item, until 26 December 2026."],
+["Is there a Jeulia coupon code for a first order?","We did not check a code limited to first orders. The site offers $10 off for joining its email list, and the code above is open to everyone."],
+["Does Jeulia have a 50% off code?","We do not list one. The current code takes 10% off a single item, or 30% off one item when you buy two, until 6 January 2027."],
 ["Is there a Jeulia free shipping code?","You do not need one. Standard US shipping is free over $119 and costs $9.90 below that. Express is $49."],
 ["Does Jeulia offer a student discount?","We did not see one on the pages we read. Check with Jeulia support, and compare it with the code above."],
 ["Can I return a Jeulia ring?","Unworn ready-made pieces can go back within 30 days. Custom, engraved and Final Sale items cannot be refunded, and many exchanges cost 35%."],
@@ -926,5 +926,50 @@ f:[
 ["Does WhatConverts charge extra for phone numbers?","Yes, once you pass the monthly credit. An extra local number is $2.50 a month and a toll-free number $3.50 on the single-business plans."],
 ["Which plan do I need for form tracking?","Plus or higher. The Call Tracking plan covers phone calls and text messages only."],
 ["Are WhatConverts reviews good?","Mostly. Trustpilot showed 4.6 out of 5 from 38 reviews on 29 December 2026. Support gets the most praise. One complaint from November 2026 is about text messages that did not reach the owner's phone, so test texts during the trial."]
+]},
+"brookwood-med":{
+chk:"30 Dec 2026",
+hero:"Free US shipping, no minimum",
+exp:{"save5":"31 Dec 2026"},
+d:"Brookwood Med coupon code: 5% off KN95, KF94 and kids face masks, plus free US shipping with no minimum. Tested in the cart on 30 Dec 2026.",
+intro:"Looking for a Brookwood Medical coupon code or discount code? The shop shows one 5% code in its banner, and it worked on a 50-pack of black KN95 masks in our cart on 30 December 2026. On the $89.99 pack that saves about $4.50. The pack size saves more: a white KN95 mask costs $2.10 in a 10-pack and $1.48 in a 50-pack. Standard US shipping is free on every order, so the code comes straight off the total.",
+alt:"KN95 face masks in eight colours from Brookwood Med",
+deals:[["ship","Free US shipping","No minimum, including Alaska, Hawaii, Puerto Rico and military addresses."],["tag","Lower price per mask in big packs","White KN95: $20.99 for 10, $73.99 for 50 or $141.99 for 100 on 30 December 2026."]],
+pol:[["ship","Free delivery","2 to 6 business days after dispatch"],["make","Dispatch","Same or next business day, order by 2 PM Eastern"],["ret","Returns","30 days, unopened packs only"],["chg","Return fee","$7.99 off the refund, unless faulty"]],
+f:[
+["Does the Brookwood Med coupon code work?","It did on 30 December 2026: the cart took exactly 5% off one KN95 pack. A made-up code we tried as a check was refused."],
+["When does the Brookwood Med code expire?","The affiliate network lists 31 December 2026. The shop also shows the code in its own banner, so it may stay active. Check the total before you pay."],
+["Is Brookwood Medical legit?","Trustpilot showed 3.8 out of 5 from 67 reviews on 30 December 2026: 42 with five stars and 9 with one star. The one-star reviews on the first page, from 2024 and 2025, describe missing orders or doubt the masks. Recent reviews are few."],
+["Are Brookwood Med KN95 masks NIOSH approved?","The listings describe them as made to the Chinese standard GB2626-2019 and do not claim NIOSH approval. If your workplace requires an N95, choose a NIOSH-approved model."],
+["Can I return masks that do not fit?","Only if the pack is unopened, within 30 days, and $7.99 is taken off the refund. Buy a 10-pack first to test the size."]
+]},
+"bandsco-straps":{
+hero:"Free worldwide shipping",
+d:"BandsCo Straps discount code? None to list on 30 Dec 2026. The shop's sale takes up to 27% off watch bands with no code, plus free shipping.",
+intro:"Looking for a Bands Co Straps discount code or a BandsCo Straps coupon code? We have none to list. On 30 December 2026 the shop's banner showed a sale of up to 27% off that is already in the prices, with free worldwide shipping. Its site also offers 10% off by email to new customers. Many Apple Watch bands were $33.90, down from $43.90. Check the connector and the size first, because the return label is taken off a refund.",
+alt:"Black leather watch strap with white stitching from BandsCo Straps",
+deals:[["tag","Sale, no code needed","Apple Watch bands started at $28.90 on 30 December 2026. The lower price shows on the product page."],["tag","10% off by email","Offered to new customers who join the email list. The code is sent to you."]],
+pol:[["ship","Free shipping","4 to 7 business days, US and worldwide"],["ret","Returns","100 days, used items accepted"],["chg","Return label","Taken off a refund, free for an exchange"],["make","Before you send","Email first for instructions"]],
+f:[
+["Is there a BandsCo Straps discount code?","We have none to list. The savings we can confirm are the sale prices and the 10% offer for new email subscribers. We have not tested whether they can be combined."],
+["Is Bands Co Straps legit?","Reviews are few and split. Trustpilot showed 3.5 out of 5 from 15 reviews on 30 December 2026: 8 with five stars and 7 with one. Buyers praise the customer service, while the complaints describe orders that never arrived, wrong bands and slow refunds."],
+["How long does BandsCo Straps shipping take?","The shipping policy says 4 to 7 business days in the US and abroad, and promises delivery or a full refund."],
+["Can I return a watch band I have worn?","Yes, the policy accepts used items within 100 days. The cost of the return label comes off your refund, but return shipping is free if you exchange."],
+["Which size do I need for an Apple Watch?","Bands come in a small group for 38 to 41 mm cases and a large group for 44 to 49 mm. A 42 mm watch can be in either group, depending on the series, so read the size menu."]
+]},
+"draco-slides":{
+chk:"30 Dec 2026",
+hero:"Second pair 50% off, no code",
+d:"Draco Slides discount code: 20% off, and it worked together with the second pair at 50% off in our cart on 30 Dec 2026. Prices and return rules.",
+intro:"Looking for a Draco Slides discount code or a Draco Slides coupon? We tested the code below in the cart on 30 December 2026. One pair of Original DracoSlides went from $99 to $79.20. The shop was also taking 50% off a second pair by itself, and the code worked on top: two pairs came to $118.80 instead of $198. Shipping is free over $149, so that cart would still pay for delivery. Check the size chart first, because without return coverage you pay for the return label.",
+alt:"Reflective DracoSlides cushioned slides",
+deals:[["tag","Buy 1, get 1 50% off","The second pair was reduced in the cart without a code on 30 December 2026."],["ship","Free shipping over $149","Shown in the shop's banner. Smaller orders pay for delivery."]],
+pol:[["ship","Standard shipping","6 to 8 business days"],["ret","Returns","30 days, unused, in original packaging"],["chg","Return label","You pay, unless you add coverage at checkout"],["make","Final sale","Mystery items, Rip Packs and socks"]],
+f:[
+["Does the Draco Slides discount code work?","It did on 30 December 2026: 20% off one pair, and 20% off the total when the second pair was already half price. A made-up code we tried as a check was refused. Mystery items are excluded from codes."],
+["Is there a Draco Slides 50% off offer?","Two were on the site on 30 December 2026: half price on a second pair, and a paid Draco+ membership with 50% off slides. Read the renewal price before you join the membership."],
+["What do Draco Slides reviews say?","Trustpilot showed 3.6 out of 5 from 283 reviews on 30 December 2026: 174 with five stars and 96 with one. Happy buyers mention comfort. Recent complaints are mostly about late or missing orders and exchanges refused on a promotion."],
+["Can I return Draco Slides?","Within 30 days of delivery, unused and in the original packaging. Pairs bought with the buy one, get one free offer of 24 to 27 December 2026 are final sale."],
+["Can I cancel a Draco Slides order?","Yes, for a full refund, as long as it has not shipped. Email the shop with your order number as soon as you can."]
 ]}
 };
