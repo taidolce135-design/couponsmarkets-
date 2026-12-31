@@ -972,5 +972,20 @@ f:[
 ["What do Draco Slides reviews say?","Trustpilot showed 3.6 out of 5 from 283 reviews on 30 December 2026: 174 with five stars and 96 with one. Happy buyers mention comfort. Recent complaints are mostly about late or missing orders and exchanges refused on a promotion."],
 ["Can I return Draco Slides?","Within 30 days of delivery, unused and in the original packaging. Pairs bought with the buy one, get one free offer of 24 to 27 December 2026 are final sale."],
 ["Can I cancel a Draco Slides order?","Yes, for a full refund, as long as it has not shipped. Email the shop with your order number as soon as you can."]
+]},
+"revomadic":{
+hero:"Pairs and bundles on sale",
+d:"Revomadic discount code or promo code? We have none to list, but one REVO cupper is $59 and a pair $98 on sale. Prices, shipping and return rules.",
+intro:"Looking for a Revomadic discount code or a Revomadic coupon? We have no shared code to list at the moment. The sale price needs no code: on 31 December 2026 one REVO Smart Cupper was $59 instead of $69.99 and a pair was $98 instead of $138. The same cupper appears on several product pages at different prices, from $55 to $59.99 for one, so compare them before you pay. Sale items are final, which makes one cupper the safer first order.",
+alt:"REVO Smart Cupper electric cupping massager",
+deals:[["tag","Two cuppers for $98","$49 each, shown in the cart without a code on 31 December 2026."],["tag","Four for $176, six for $239","$44 and about $40 each. Worth it only if several people will use them."],["ship","Free US shipping from $41","Smaller orders pay $4.99, according to the shipping policy."]],
+pol:[["ship","US delivery","3 to 5 business days after 1 to 2 days of processing"],["ret","Returns","30 days, unopened and unused only"],["chg","Sale items","Final sale"],["make","Damage on arrival","Report within 24 hours"]],
+f:[
+["Is there a Revomadic discount code for a first order?","We have not found one we can confirm. The sale price on the bundles was applied without a code on 31 December 2026, so look at the product page first and try any code you hold in the cart before you pay."],
+["How much does one Revomadic cupper cost?","$59 on the main Smart Cupper page on 31 December 2026. Other pages of the store listed what looks like the same cupper at $55 and $59.99."],
+["Is Revomadic legit?","It is a working store with a product many people like, but opinions are split. Trustpilot showed 3.9 out of 5 from 563 reviews on 31 December 2026: 335 with five stars and 192 with one. Complaints are mostly about delivery, refunds and units that failed."],
+["What is the Revomadic return policy?","Unopened items can go back within 30 days of delivery, and return shipping is deducted from the refund. Used cuppers are not taken back for a change of mind, and items on sale are final."],
+["Can I cancel a Revomadic order?","The policy says to contact the store within 4 hours of buying. Orders that include a pre-order item can be cancelled within 24 hours."],
+["Does Revomadic have a warranty?","Yes, one year against manufacturing faults. It can be used once for a replacement, and you pay the shipping. A two-year version is sold with priority shipping."]
 ]}
 };
