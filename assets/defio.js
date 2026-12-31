@@ -42,6 +42,35 @@ function renderSiteFooter(){
     +'</div><div class="foot-social" style="display:flex;justify-content:flex-end;gap:18px;margin-top:24px">'+socialLinksHTML()+'</div><p class="foot-note">We may earn a commission when you use a code or link to buy something. Check each code on the store\'s checkout page before you pay. © 2026 Defio Coupon.</p></div>';
 }
 
+/* ----- form nhan tin Hostinger Reach (31/12/2026) -----
+   Hien o chan trang moi trang va cuoi bai blog. Chi nap embed.js khi khach cuon gan toi.
+   Khong chay trong iframe (prerender) de trang dung san khong dinh form. */
+var REACH_FORM='30e98a4a-a2bb-46ce-bf14-10b19694e2d3';        /* ban lon: cuoi bai blog */
+var REACH_FORM_SMALL='d86df610-33f2-4f33-8c83-28fef33b068a';  /* ban nho: chan trang, duoi dong gioi thieu */
+function renderNewsletter(){
+  if(window.self!==window.top)return;
+  var boxes=[], foot=document.querySelector('#siteFooter .foot > div'), more=document.getElementById('more');
+  function box(cls,id){var d=document.createElement('div');d.className='news-box '+cls;d.setAttribute('data-reach-form',id);boxes.push(d);return d;}
+  if(foot){
+    var t=document.createElement('p'); t.className='news-title'; t.textContent='Get new promo codes by email';
+    foot.appendChild(t); foot.appendChild(box('news-foot',REACH_FORM_SMALL));
+  }
+  if(more&&document.getElementById('post'))more.parentNode.insertBefore(box('news-post',REACH_FORM),more);
+  if(!boxes.length)return; var fb=document.querySelector('.news-foot'); if(fb){fb.addEventListener('reach:form-submitted',function(){fb.classList.add('sent');fb.style.height=''});window.addEventListener('message',function(e){var f=fb.querySelector('iframe');if(!f||e.source!==f.contentWindow||!e.data||e.data.type!=='reach:resize'||fb.classList.contains('sent'))return;var h=(e.data.payload||{}).height;if(typeof h==='number')fb.style.height=Math.max(44,h-76)+'px'});}
+  var done=false;
+  function load(){
+    if(done)return; done=true;
+    var s=document.createElement('script'); s.src='https://cdn-reach.hostinger.com/js/embed.js'; s.async=true;
+    s.onerror=function(){boxes.forEach(function(b){b.remove()}); var h=document.querySelector('.news-title'); if(h)h.remove()};
+    document.body.appendChild(s);
+  }
+  if(!('IntersectionObserver' in window)){load();return;}
+  var io=new IntersectionObserver(function(es){
+    if(es.some(function(e){return e.isIntersecting})){io.disconnect();load();}
+  },{rootMargin:'1100px'});
+  boxes.forEach(function(b){io.observe(b)});
+}
+
 /* ----- icons ----- */
 var ICONS={
   all:'<path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/>',
@@ -163,6 +192,7 @@ function ensureToast(){if(!document.getElementById('toast')){var t=document.crea
 
 renderSiteHeader();
 renderSiteFooter();
+renderNewsletter();
 ensureToast();
 
 /* WebMCP: cho tro ly AI trong trinh duyet tim shop.
