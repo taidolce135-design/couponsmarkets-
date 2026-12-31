@@ -973,6 +973,22 @@ f:[
 ["Can I return Draco Slides?","Within 30 days of delivery, unused and in the original packaging. Pairs bought with the buy one, get one free offer of 24 to 27 December 2026 are final sale."],
 ["Can I cancel a Draco Slides order?","Yes, for a full refund, as long as it has not shipped. Email the shop with your order number as soon as you can."]
 ]},
+"taste-flavor-co":{
+chk:"31 Dec 2026",
+hero:"Free US shipping from $40",
+d:"Taste Flavor Co discount code: 10% off most sauces, tested in the cart on 31 Dec 2026. See which bottles it skips and when free shipping saves more.",
+intro:"Looking for a Taste Flavor Co discount code or a Taste Flavor Co coupon? We tested the code below in the cart on 31 December 2026. A single $8.99 bottle dropped to $8.10 and a $25.95 three pack to $23.36. It did not work on the new Nashville Hot & Tangy sauce, the syrups or the recipe e-book. From $50 the store takes 10% off by itself, and the code does not stack with that. So the code is most useful on small orders of the regular low calorie sauces.",
+alt:"Taste Flavor Co low calorie sauce bundle",
+deals:[["tag","10% off from $50, no code","Applied in the cart by itself. It cannot be combined with the code."],["ship","Free US shipping from $40","Counted after discounts. A smaller order paid $4.75 to Texas in our test."]],
+pol:[["ship","US shipping","Free from $40, about $4.75 below that"],["ret","Refunds","Only damaged, broken or wrong items, within 30 days"],["chg","Sale items","Not refundable"],["make","Bottle size","8.5 to 9.5 oz, depending on the flavor"]],
+f:[
+["Does the Taste Flavor Co discount code work?","It did on 31 December 2026: 10% off the regular sauces and several bundles. It was refused on Nashville Hot & Tangy, the syrups, the e-book and gift cards, and on carts that already had the automatic 10% from $50."],
+["Is there a Taste Flavor Co free shipping code?","You do not need one. US orders ship free from $40. Watch the limit, because it counts after the discount: a $40.46 five pack shipped free, but with the code it fell to $36.42 and shipping of $4.75 came back, so it cost more in total."],
+["Is there a Taste Flavor Co military discount?","Yes. The store says military members, spouses and first responders can save up to 25% through GOVX. You verify your status there and get a single-use code."],
+["What do Taste Flavor Co reviews say?","Trustpilot showed 4.7 out of 5 from 530 reviews on 31 December 2026, 501 of them five-star. Most praise the flavor and the support team. The 23 one-star and two-star reviews include late or missing parcels, a vinegar taste and one report of expired bottles."],
+["How many calories are in the sauces?","The store states 5 to 15 calories per serving for the sauces and 50 to 80 for the syrups. Check the serving size on the label: it is one tablespoon for most sauces and two for Nashville Hot & Tangy and Cherry Smoked BBQ."],
+["Can I return a sauce I do not like?","No. The refund policy covers only damaged, broken or incorrect products. For a first order, pick a few flavors before you buy five of one."]
+]},
 "revomadic":{
 hero:"Pairs and bundles on sale",
 d:"Revomadic discount code or promo code? We have none to list, but one REVO cupper is $59 and a pair $98 on sale. Prices, shipping and return rules.",
