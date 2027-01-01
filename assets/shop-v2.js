@@ -47,18 +47,17 @@ f:[
 ["Is CanvasChamp legit?","Yes. On 17 December 2026 CanvasChamp had a 3.7 TrustScore from 3,788 Trustpilot reviews, with complaints mostly about late delivery and damage in transit."]
 ]},
 "cozeware":{
-chk:"16 Dec 2026",
-hero:"Free shipping on all orders",
-exp:{"AWIN20":"30 Dec 2026","AWIN99":"31 Dec 2026"},
-d:"Verified Cozeware coupon code and promo codes for mini splits: up to 20% off or 5% off, plus free shipping. Checked 16 Dec 2026.",
-intro:"Looking for a Cozeware coupon code or a Cozeware mini split discount code? We checked two Cozeware promo codes on 16 December 2026: up to 20% off, ending 30 December 2026, and 5% off, ending 31 December 2026. They apply to Cozeware's ductless mini split heat pumps, from the 9,000 BTU Enduring at $389.99 to multi-zone systems, and shipping is free on all orders.",
+chk:"1 Jan 2027",
+hero:"5% off two units, 10% off three",
+d:"Cozeware coupon code check, 1 Jan 2027: no active code, but the New Year sale takes 5% off two mini splits and 10% off three. Free shipping.",
+intro:"Looking for a Cozeware coupon code or a Cozeware mini split discount code? The two promo codes we listed in December 2026 have ended. On 1 January 2027 the store ran a New Year sale instead: 5% off two units and 10% off three, on top of marked-down prices such as $389.99 for the 9,000 BTU Enduring and $529.99 for a 12,000 BTU Visio. Shipping is free on all orders, so the multi-buy offer matters most if you plan to cool two or three rooms.",
 alt:"Cozeware mini split air conditioner",
-deals:[["ship","Free shipping","On all orders; indoor and outdoor units ship separately."],["tag","Pay over time","Product pages show 4 interest-free payments at checkout."]],
+deals:[["tag","New Year sale, no code","Buy two units for 5% off or three for 10% off, listed by the store on 1 Jan 2027."],["ship","Free shipping","On all orders; indoor and outdoor units ship separately."],["tag","Pay over time","Product pages show 4 interest-free payments at checkout."]],
 pol:[["ship","Shipping","Free, about 3 to 5 days"],["ret","Returns","30 days (site banner)"],["make","Warranty","7 yr compressor, 5 yr parts"],["chg","DIY install","Install damage not covered"]],
 f:[
-["Does Cozeware have a coupon code right now?","Yes. On 16 December 2026 we checked two Cozeware coupon codes: up to 20% off until 30 December 2026 and 5% off until 31 December 2026."],
+["Does Cozeware have a coupon code right now?","Not that we can confirm. The two codes we listed ended on 30 and 31 December 2026. On 1 January 2027 the store offered 5% off two units and 10% off three without a code."],
 ["Does Cozeware offer free shipping?","Yes. The site advertises free shipping on all orders, and the indoor and outdoor units can arrive on different days."],
-["When do the Cozeware promo codes expire?","According to the affiliate network on 16 December 2026, the up to 20% off code ends on 30 December 2026 and the 5% off code on 31 December 2026. The exact saving shows at checkout."],
+["How do I save on a Cozeware mini split without a code?","Order the units for all your rooms together. The New Year sale gives 5% off two units and 10% off three. A single unit gets the marked-down price only."],
 ["Is a Cozeware mini split DIY?","Partly. Mounting is manageable for a handy owner, but the lines must be vacuumed and each unit needs a dedicated circuit. Damage from installation is not covered by the warranty."],
 ["Is Cozeware a good brand?","Most owners rate it well: 106 of 123 Trustpilot reviews were four or five stars on 17 December 2026. Complaints focus on installation help, shipping damage and support."]
 ]},
@@ -80,16 +79,16 @@ f:[
 ["Is AlorAir a good brand?","The machines are good value, but support is the weak point: 2.2 out of 5 on Trustpilot from 23 reviews on 18 December 2026."]
 ]},
 "dima-eyewear":{
-chk:"16 Dec 2026",
+chk:"1 Jan 2027",
 hero:"Free US shipping over $65",
-exp:{"DIMAAFF15":"31 Dec 2026","WELCOME20":"1 Oct 2028"},
-d:"DIMA Eyewear coupon and discount codes: 20% off your first order or 15% off, plus free shipping over $65. Checked 16 Dec 2026.",
-intro:"Looking for a DIMA Eyewear coupon or a DIMA Eyewear discount code? We checked two on 16 December 2026: 20% off a first order, and 15% off for everyone else until 31 December 2026. Codes do not stack with each other. DIMA sunglasses start at $26 for marked-down acetate frames such as Aggie and Naomi, while newer styles such as Rikki, Cameo and Veyra cost $68 to $78 and come with a buy-two-get-one-free offer.",
+exp:{"DIMAAFF15":"15 Jan 2027","WELCOME20":"1 Oct 2028"},
+d:"DIMA Eyewear coupon and discount codes: 20% off your first order or 15% off, plus free shipping over $65. Checked 1 Jan 2027.",
+intro:"Looking for a DIMA Eyewear coupon or a DIMA Eyewear discount code? We tried two in the cart on 1 January 2027: 20% off a first order took a $26 pair to $20.80, and 15% off for everyone else, listed until 15 January 2027, took it to $22.10. Codes do not stack with each other. DIMA sunglasses start at $26 for marked-down acetate frames such as Aggie and Naomi, while newer styles such as Rikki, Cameo and Veyra cost $68 to $78 and come with a buy-two-get-one-free offer.",
 alt:"DIMA Eyewear acetate sunglasses",
 deals:[["tag","Buy 2, get 1 free","On full-price styles such as Rikki, Cameo, Shena and Veyra."],["ship","Free shipping over $65","In the US and abroad; $6.99 below that in the US."]],
 pol:[["ship","US delivery","5 to 10 business days"],["ret","Returns","30 days, $9.99 fee"],["make","Warranty","1 year on defects"],["chg","Final Sale","No return or exchange"]],
 f:[
-["Does DIMA Eyewear have a first order discount code?","Yes. We checked a 20% first order code on 16 December 2026. If you have ordered before, use the 15% code, which ends on 31 December 2026."],
+["Does DIMA Eyewear have a first order discount code?","Yes. The 20% first order code worked in our cart on 1 January 2027. If you have ordered before, use the 15% code, listed until 15 January 2027."],
 ["Can I combine DIMA Eyewear discount codes?","No. The codes do not stack with other discounts, so compare the total with and without the code before you pay."],
 ["What is the DIMA Eyewear return policy?","30 days from delivery for items in original condition. A $9.99 fee comes off the refund, the original shipping is not refunded, and Final Sale pairs cannot go back."],
 ["Is DIMA Eyewear legit?","It is a working shop with published policies, but independent feedback is thin: 3.3 out of 5 from nine Trustpilot reviews on 18 December 2026."],
@@ -113,18 +112,17 @@ f:[
 ["Does Argendon sell dehumidifier parts?","Yes. Filters, control boards, coil sensors, float switches and a pump kit are sold on the store, though some parts were out of stock when we checked."]
 ]},
 "inmotion":{
-chk:"18 Dec 2026",
+chk:"1 Jan 2027",
 hero:"Free US shipping over $100",
-exp:{"INMOTIONSAS50":"31 Dec 2026"},
-d:"InMotion coupon code: $50 off electric unicycles and scooters sitewide, plus free shipping over $100. Checked 18 Dec 2026.",
-intro:"Looking for an InMotion coupon code or an InMotion scooter discount code? The InMotion promo code below takes $50 off sitewide and was checked on 18 December 2026. It covers electric unicycles such as the V6, V8S and P6 and folding scooters such as the Climber and Air Pro. The saving goes furthest on entry models: $50 is about 14% of a $349 V6. Orders over $100 also ship free within the lower 48 states.",
+d:"InMotion coupon code check, 1 Jan 2027: the $50 sitewide code has ended. Email sign-up offers $50 off a first order over $500. Free shipping over $100.",
+intro:"Looking for an InMotion coupon code or an InMotion scooter discount code? The $50 sitewide code we listed ended on 31 December 2026. On 1 January 2027 the store offered a different saving: sign up by email and get $50 off a first order of $500 or more on selected electric unicycles and scooters, with the P6, X1 and RS III excluded. The Climber folding scooter was listed at $499, marked down from $999. Orders over $100 also ship free within the lower 48 states.",
 alt:"InMotion electric unicycle ride in a park",
-deals:[["ship","Free shipping over $100","Lower 48 states; machines ship from a US warehouse."],["tag","Holiday sale prices","V8S at $549 and Climber at $499 on 18 Dec 2026."]],
+deals:[["ship","Free shipping over $100","Lower 48 states; machines ship from a US warehouse."],["tag","Email sign-up offer","$50 off a first order of $500 or more on selected models; P6, X1 and RS III excluded."]],
 pol:[["ship","Delivery","2 to 8 business days"],["ret","Returns","15 days, unopened only"],["make","Warranty","12 months; battery 6 on most"],["chg","Cancel fee","3.6% card, 4.4% PayPal"]],
 f:[
-["Is there an InMotion discount code for a first order?","We found no code limited to first orders on 18 December 2026. The $50 code above works sitewide, so new and returning customers can both use it."],
-["Does the InMotion coupon code work on the P6 or Climber?","It is listed as a sitewide code, so it should apply to both. It cannot be combined with other promotions, and only one code is allowed per order."],
-["When does the InMotion promo code expire?","The affiliate network lists 31 December 2026 as the end date. InMotion can withdraw it earlier, so check the total at checkout."],
+["Is there an InMotion discount code for a first order?","Yes, but the store sends it when you sign up by email. On 1 January 2027 it was $50 off a first order of $500 or more on selected models."],
+["Does the InMotion sign-up code work on the P6?","No. The store excludes the P6, X1 and RS III from the offer."],
+["Is the InMotion $50 sitewide code still active?","No. It was listed until 31 December 2026, so we removed it."],
 ["Does InMotion offer free shipping?","Yes, on orders of $100 or more in the lower 48 states. Alaska, Hawaii, Puerto Rico and PO boxes are not included."],
 ["How long is the InMotion warranty?","12 months on the frame, motor and controller. Most batteries, displays, chargers and suspension parts get 6 months, and lights get 3."],
 ["Can I return an opened InMotion scooter?","No, change-of-mind returns must be unopened and requested within 15 days. You pay the return postage unless InMotion made the mistake."]
@@ -147,17 +145,17 @@ f:[
 ["Is Jeulia legit?","Yes. It had 4.5 out of 5 from 15,244 Trustpilot reviews on 18 December 2026. Late delivery and refunds are the main complaints."]
 ]},
 "luvme-hair":{
-chk:"21 Dec 2026",
-hero:"30% off for new customers",
-d:"Luvme coupon code: 30% off sitewide for new customers, or free shipping on a first order. Checked with Awin on 21 Dec 2026.",
-intro:"Looking for a Luvme coupon code or a Luvme promo code? On 21 December 2026 Luvme Hair listed two new-customer offers through its affiliate network: a Luvme discount code for 30% off sitewide and a free shipping code, both valid to 31 December 2026. Both are for a first order. On a $199.90 glueless closure wig, 30% is about $60, so the percentage code is usually the better choice, and Luvme wigs ship by express post either way.",
+chk:"1 Jan 2027",
+hero:"24% off selected wigs, no code",
+d:"Luvme coupon code check, 1 Jan 2027: the new-customer codes ended, but the cart takes 24% off selected wigs by itself. Shipping and return facts.",
+intro:"Looking for a Luvme coupon code or a Luvme promo code? The two new-customer codes we listed ended on 31 December 2026 and were refused in our cart on 1 January 2027. The store now lowers many prices by itself: three of the eight products we added dropped 24%, for example a $129.90 half wig to $98.73 and a $174.90 water wave wig to $132.93. Others stayed at full price, so add the wig first and read the total in the cart.",
 alt:"Curly human hair glueless wig from Luvme Hair",
-deals:[["ship","Express shipping","Ships within 24 hours, about 2 to 6 working days."],["tag","Beginner glueless wigs","Minimalist lace units from $79.90 on 21 Dec 2026."]],
+deals:[["tag","24% off in the cart","On selected wigs and bundles, no Luvme discount code needed, checked 1 Jan 2027."],["ship","Express shipping","Ships within 24 hours, about 2 to 6 working days."],["tag","Beginner glueless wigs","Minimalist lace units from $79.90 on 21 Dec 2026."]],
 pol:[["ship","US delivery","About 2 to 6 working days"],["ret","Returns","30 days, unused with uncut lace"],["make","Refund timing","2 business days after inspection"],["chg","Bank fees","Paid by the customer"]],
 f:[
-["Is there a Luvme coupon code for a first order?","Yes. Both codes above were listed for new customers on 21 December 2026: 30% off sitewide or free shipping."],
-["Can I use two Luvme discount codes together?","Usually only one code works per order. Choose the 30% code unless shipping is the larger cost."],
-["Does the Luvme Hair discount code work on sale wigs?","The offer says sitewide, but the store can exclude items at checkout. Check the total before you pay."],
+["Is there a Luvme coupon code for a first order?","We have none to list now. The 30% and free shipping codes for new customers ended on 31 December 2026."],
+["How do I get the 24% off at Luvme Hair?","Add the wig to your cart. If the style is part of the offer, the lower price shows there without a code."],
+["Is every Luvme wig on sale?","No. In our check on 1 January 2027 five of eight products did not get the 24%. One outlet wig was 50% off instead."],
 ["How long does Luvme shipping take?","The store says orders ship within 24 hours and arrive in about 2 to 6 working days, with possible holiday and customs delays."],
 ["Who pays for a Luvme return?","It depends. The store gives members a number of free returns by level, one per order, and after that you pay the postage. The prepaid label works inside the US only."],
 ["Can I return a Luvme wig after cutting the lace?","No. Returns need the lace untouched and the hair uncut, unbleached and its colour unchanged."]
@@ -268,32 +266,31 @@ f:[
 ["Is ENGWE legit?","Yes. The US site had 4.1 out of 5 from 2,286 Trustpilot reviews on 19 December 2026, with slow repairs as the main complaint."]
 ]},
 "zlike-hair":{
-chk:"19 Dec 2026",
+chk:"1 Jan 2027",
 hero:"Free shipping worldwide",
-exp:{"MC50":"31 Dec 2026","MC30":"31 Dec 2026","MC15":"31 Dec 2026"},
-d:"Zlike Hair coupon code: 14% off human hair wigs sitewide, or $15, $30 and $50 off by order size, plus free shipping. Checked 19 Dec 2026.",
-intro:"Looking for a Zlike Hair coupon code? Start with the 14% Zlike Hair promo code. We tried it in the cart on 19 December 2026 and a 20-inch glueless 13x4 wig went from $217 to $186.62, while the fixed $15 code gave $202. The three fixed codes also work, at $15 off from $115, $30 off from $230 and $50 off from $357, and they end on 31 December 2026. The 14% code matched or beat them on every human hair wig we tried, from 14 to 30 inches.",
+d:"Zlike Hair coupon code: 14% off human hair wigs sitewide, tested in the cart on 1 Jan 2027, plus free worldwide shipping and 30-day returns.",
+intro:"Looking for a Zlike Hair coupon code? The 14% Zlike Hair promo code below still worked in our cart on 1 January 2027: a $189.39 highlighted body wave wig went to $162.88 and a $163.32 curly drawstring wig to $140.46. The fixed $15, $30 and $50 codes we used to list ended on 31 December 2026, and the 14% code had matched or beaten them on every human hair wig we tried. Shipping is free worldwide, and unworn wigs can go back within 30 days for a $20 fee.",
 alt:"Zlike Hair glueless human hair lace wig",
 deals:[["ship","Free worldwide shipping","4 to 6 working days to the US and Canada."],["tag","Sale prices included","The 14% code worked on a wig already marked 50% off."]],
 pol:[["ship","US delivery","4 to 6 working days"],["ret","Returns","30 days unworn, $20 fee"],["make","Customised wigs","No returns or exchanges"],["chg","Address change","$20 after dispatch"]],
 f:[
-["Which Zlike Hair coupon code should I use?","Try the 14% code first. In our check on 19 December 2026 it saved as much as or more than the $15, $30 and $50 codes at every price we tried."],
-["When do the Zlike Hair promo codes expire?","The $15, $30 and $50 codes are listed until 31 December 2026. The 14% code is a Christmas offer with no end date shown, so check the total in your cart."],
+["Does the Zlike Hair coupon code work?","Yes. On 1 January 2027 it took 14% off both wigs we tried in the cart. A made-up code we entered as a check was refused."],
+["When does the Zlike Hair promo code expire?","The 14% code started as a Christmas offer and has no end date shown, so check the total in your cart."],
 ["Can I use two Zlike Hair codes together?","We have not confirmed that codes stack. Enter them one at a time and keep the lower total."],
 ["Does Zlike Hair offer free shipping?","Yes, to all countries it serves. US orders take 4 to 6 working days after up to 48 working hours of processing."],
 ["Can I return a Zlike wig?","Yes, within 30 days if it is brand new, with a $20 fee. Customised orders cannot be returned."],
 ["Is Zlike Hair legit?","Yes. It had 4.3 out of 5 from 160 Trustpilot reviews on 19 December 2026. Late parcels, shedding and thin hair are the main complaints."]
 ]},
 "rockbros":{
-chk:"26 Dec 2026",
-hero:"5% extra on top of the sale",
-d:"ROCKBROS coupon code check: 5% off a first order worked on top of the Christmas sale, checked in the cart 23 Dec 2026. Free US shipping from $50.",
-intro:"Looking for a ROCKBROS coupon code or a ROCKBROS discount code for a first order? On 23 December 2026 we put a $69.99 pannier in the cart with the store's free gift. The Christmas sale brought it to $61.60, and MINTY5 took it down to $58.52. On 26 December we checked again: with one item in the cart the sale does not start, and there WELCOME10 was better, at $63.00 against $66.50 with MINTY5. From two items the sale starts, WELCOME10 is refused and MINTY5 still works. Prices on this US store cover the 48 contiguous states only, and clearance items cannot be sent back.",
+chk:"1 Jan 2027",
+hero:"5% off a first order",
+d:"ROCKBROS coupon code check: 5% off a first order worked on one, two and three items in the cart on 1 Jan 2027. Free US shipping from $50.",
+intro:"Looking for a ROCKBROS coupon code or a ROCKBROS discount code for a first order? The Christmas sale had ended when we checked on 1 January 2027, so the codes do the work again. MINTY5 took 5% off a $32.99 handlebar bag and still worked with two and three items in the cart. A 10% code also worked that day, but it is listed only until 1 January 2027. Prices on this US store cover the 48 contiguous states only, and clearance items cannot be sent back.",
 alt:"Cyclist in a patterned jersey and black helmet riding past green trees",
-deals:[["tag","Christmas sale, no code","12% off two items and 15% off three, taken in the cart on 23 Dec 2026."],["ship","Free shipping from $50","Orders below $50 pay $5.99. Bikes are charged separately, from $40."]],
+deals:[["ship","Free shipping from $50","Orders below $50 pay $5.99. Bikes are charged separately, from $40."]],
 pol:[["ship","Delivery","3 to 4 business days stated; some buyers waited weeks"],["ret","Returns","30 days, unused, approved first"],["chg","Return postage","Paid by you unless the shop made the mistake"],["make","Damage","Report within 72 hours, with photos"]],
 f:[
-["Which ROCKBROS promo code works during the sale?","MINTY5 did in our cart checks on 23 and 26 December 2026: it took 5% more after the automatic discount on two or three items. WELCOME10 only worked with a single item, when the sale was not active."],
+["Does the ROCKBROS promo code work?","Yes. On 1 January 2027 MINTY5 took 5% off one, two and three bike bags in our cart. In the December sale it also worked on top of the automatic discount."],
 ["Is there a ROCKBROS discount code for a first order?","Yes. MINTY5 is for new customers and can be used once per customer, according to the store's terms."],
 ["Does ROCKBROS offer free shipping?","Yes, from $50 within the 48 contiguous states. Below that, shipping is $5.99. Alaska, Hawaii and Puerto Rico are not served."],
 ["Is ROCKBROS legit?","Yes. The US store had 4.0 out of 5 from 85 Trustpilot reviews on 23 December 2026. The low ratings are mostly about slow replies, late orders and helmet sizing."],
@@ -329,15 +326,15 @@ f:[
 ["Is eeBoo legit?","Yes. It was founded in 1994 and had 4.9 out of 5 from 108 Trustpilot reviews on 23 December 2026."]
 ]},
 "apolosign":{
-chk:"24 Dec 2026",
+chk:"1 Jan 2027",
 hero:"$40 off, no code needed",
-d:"Apolosign coupon check: $40 comes off in the cart during the Christmas sale, no code needed, checked 24 Dec 2026. Free US shipping, 30-day returns.",
-intro:"Looking for an Apolosign coupon or an Apolosign discount code? On 24 December 2026 the store took $40 off in the cart by itself. A 15.6-inch digital calendar went from $279 to $239, and a 27-inch one from $579 to $539. The two codes we tried on top were refused while the sale is running, so we do not list them. The sale is announced until 31 December 2026.",
+d:"Apolosign coupon check: $40 comes off calendars and portable TVs in the cart, no code needed, checked 1 Jan 2027. Free US shipping, 30-day returns.",
+intro:"Looking for an Apolosign coupon or an Apolosign discount code? On 1 January 2027 the store still took $40 off in the cart by itself. A 15.6-inch digital calendar went from $269 to $229, a 27-inch one from $579 to $539 and the PackGo portable TV from $939 to $899. The two codes we tried on top were refused, so we do not list them. The affiliate network lists this New Year sale until 1 February 2027, while the store banner still says 31 December.",
 alt:"Mother and child preparing vegetables next to a digital calendar mounted on a fridge",
-deals:[["tag","Christmas sale, no code","$40 came off a calendar, a PackGo TV and a pair of photo frames in our cart on 24 Dec 2026."],["ship","Free US shipping","Continental US only. Alaska, Hawaii, Puerto Rico and P.O. boxes are not served."]],
+deals:[["tag","New Year sale, no code","$40 off every calendar and portable TV we tried, $20 off three neon photo frames, on 1 Jan 2027."],["ship","Free US shipping","Continental US only. Alaska, Hawaii, Puerto Rico and P.O. boxes are not served."]],
 pol:[["ship","Delivery","2 to 5 business days after dispatch"],["ret","Returns","30 days, factory reset first, full packaging"],["chg","Return postage","Paid by you unless the item is faulty"],["make","Damage","Report within 48 hours, with photos"]],
 f:[
-["Is there an Apolosign digital calendar coupon code?","No code is needed for the current sale. The cart takes $40 off by itself, and it refused the codes we tried on 24 December 2026."],
+["Is there an Apolosign digital calendar coupon code?","No code is needed for the current sale. The cart takes $40 off by itself, and it refused the codes we tried on 1 January 2027."],
 ["Can I combine an Apolosign discount code with the sale?","Not in our check. Both codes we entered were rejected while the automatic $40 discount was active."],
 ["What if the price drops after I buy?","The store's policy lets you ask for the difference if the same item gets cheaper on its site within 30 days and is still in stock."],
 ["Does Apolosign charge a subscription?","No. The store says the calendar has no subscription plans at present and that all features are included."],
@@ -465,15 +462,15 @@ f:[
 ["Is a maikoo art frame included?","Only if you choose it. Kits come without a frame, with a wooden frame to assemble, or already framed."]
 ]},
 "luminkey":{
-hero:"Christmas sale until 31 Dec 2026",
-d:"Luminkey coupon code: no working code found on 26 Dec 2026. The Christmas sale cuts Magger68 HE Plus to $80 until 31 Dec. Returns and shipping facts.",
-intro:"Looking for a Luminkey coupon code, promo code or discount code? We found none that we could confirm on 26 December 2026. What we did see was a Christmas sale running to 31 December: the Magger68 HE Plus was $80, the Magger60 HE $84.50 and the Luminkey60 Pro $83.50. Shipping is worked out at checkout, about $20 to the US, and sale items are not refunded once shipped. Add both to your decision before you order.",
+hero:"New Year sale until 15 Jan 2027",
+d:"Luminkey coupon code: none we can confirm. The New Year sale runs 1 to 15 Jan 2027: Magger68 HE Plus $80, Magger60 HE $84.50. Shipping and returns.",
+intro:"Looking for a Luminkey coupon code, promo code or discount code? We have none that we could confirm. The store runs a New Year sale from 1 to 15 January 2027, and the prices need no code: on 1 January the Magger68 HE Plus was $80, the Magger60 HE $84.50 and the Luminkey60 Pro $83.50. Shipping is worked out at checkout, about $20 to the US, and sale items are not refunded once shipped. Add both to your decision before you order.",
 alt:"Four Luminkey mechanical keyboards in cream, red, green and light blue on coloured steps",
-deals:[["tag","Magger68 HE Plus at $80","Listed before at $160. Hall Effect switches and an 8,000 Hz polling rate, wired only."],["tag","Luminkey75 V2 from $144","Aluminium 75% board with cable, Bluetooth and 2.4 GHz, checked on 26 Dec 2026."]],
+deals:[["tag","Magger68 HE Plus at $80","Listed before at $160. Hall Effect switches and an 8,000 Hz polling rate, wired only."],["tag","Luminkey75 V2 from $144","Aluminium 75% board with cable, Bluetooth and 2.4 GHz, checked on 1 Jan 2027."]],
 pol:[["ship","Shipping","Calculated at checkout, about $20 to the US and Canada"],["make","Express delivery","7 to 10 days after dispatch"],["ret","Returns","7 days, unused; sale items not refunded once shipped"],["chg","Warranty","1 year on circuit board and core electronics"]],
 f:[
-["Is there a Luminkey discount code?","We could not confirm one on 26 December 2026. The prices on the store were already reduced for the Christmas sale."],
-["How long does the Luminkey sale last?","The store's banners give 10 to 31 December 2026."],
+["Is there a Luminkey discount code?","We could not confirm one. On 1 January 2027 the prices on the store were already reduced for the New Year sale."],
+["How long does the Luminkey sale last?","The store's banner gives 1 to 15 January 2027."],
 ["Is Luminkey legit?","Yes. Its Magger68 HE has been reviewed by Tom's Hardware, Windows Central and TechPowerUp, and the brand is tied to the keyboard shop Createkeebs."],
 ["Does Luminkey ship free?","The shipping page we read says the charge for keyboards is calculated at checkout. It mentions about $20 for the US and Canada and $20 to $30 for Europe."],
 ["Can I return a Luminkey keyboard?","Within 7 days, unused, and you pay the shipping. Up to 5% can be deducted, and promotional items are excluded."]
@@ -623,14 +620,14 @@ f:[
 ["Can I send a wig back?","Yes, within 30 days of the purchase date, if it is unworn, unwashed and the lace is uncut. Custom orders are excluded."]
 ]},
 "simube":{
-hero:"Christmas sale, 10% to 20% off most parts",
-d:"Simube discount code or sale? Most parts are 10% to 20% off without a code until 31 Dec 2026. QR2 Ultra $76.63, DDU500 $181.79. Sale items are final.",
-intro:"Looking for a Simube discount code? We have none to list, and right now the Christmas sale does the work: most parts were 10% to 20% off on 26 December 2026, and the shop says the sale runs until 31 December. The QR2 Ultra was $76.63 and the DDU500 dashboard $181.79. One warning before you order: the refund policy says sale items cannot be returned, so check your base model and bolt pattern first.",
+hero:"Free shipping and duty over $20",
+d:"Simube discount code? None to list on 1 Jan 2027. The Christmas sale has ended: QR2 Ultra $89, DDU500 $199. Shipping, returns and warranty facts.",
+intro:"Looking for a Simube discount code? We have none to list, and the Christmas sale, 10% to 20% off most parts, has ended. On 1 January 2027 the QR2 Ultra was back at $89 and the DDU500 dashboard at $199. Orders over $20 ship free with duty included for most countries. Before you order, check your base model and bolt pattern, because you pay the return postage if the part does not fit.",
 alt:"Simube DDU500 sim racing dashboard with shift lights on a dark blue background",
-deals:[["tag","DDU500 dashboard","$181.79 instead of $208.95, read 26 Dec 2026."],["ship","Free shipping and duty","On orders over $20 for most countries."]],
+deals:[["ship","Free shipping and duty","On orders over $20 for most countries."]],
 pol:[["ship","Delivery","US 3 to 7 business days from Boston, EU 2 to 6"],["ret","Returns","14 days, unused; sale items excluded outside the EU"],["make","Warranty","1 year, limited"],["chg","Return postage","Paid by the buyer unless the part is faulty or wrong"]],
 f:[
-["Is there a Simube discount code?","We have none to list. The Christmas sale needs no code and is due to end on 31 December 2026."],
+["Is there a Simube discount code?","We have none to list. The December sale needed no code and ended on 31 December 2026. The store says promotions go to its mailing list first."],
 ["Can I return a Simube part bought on sale?","The policy says sale items cannot be returned. Buyers in the EU keep a 14 day right to cancel."],
 ["Does the QR2 Ultra give full force feedback?","The shop says it does with 70 mm third-party wheels on a Fanatec base, after you turn the wheel 90 degrees to the right."],
 ["Is Simube legit?","It had 3.0 out of 5 from only 9 Trustpilot reviews on 26 December 2026, too few to judge. Start with a small order."]
@@ -824,14 +821,14 @@ f:[
 ["Can I cancel a Foxit subscription?","You can get a refund within 14 days of the first purchase. After that, a yearly plan paid monthly has to be paid to the end of the year."]
 ]},
 "alison":{
-hero:"25% off certificates until 1 Jan 2027",
-d:"Alison promo code for a certificate? The Christmas sale takes 25% off certificates and diplomas until 1 Jan 2027. Courses are free. Read 27 Dec 2026.",
-intro:"Looking for an Alison promo code or a discount code for a certificate? On 27 December 2026 Alison was running its own Christmas sale, with 25% off certificates and diplomas and a countdown that ends on 1 January 2027. You claim it on the site after logging in. Studying is free all year, and so is the Learner Record that shows you finished. You pay only if you want the certificate itself, so look at its price in your account before you start a long diploma.",
+hero:"Free to study, pay only for the certificate",
+d:"Alison promo code for a certificate? No code to list on 1 Jan 2027. Courses are free, and Premium members get 10% off certificates every month.",
+intro:"Looking for an Alison promo code or a discount code for a certificate? We have no code to list. The Christmas sale, 25% off certificates and diplomas, ran until 1 January 2027, and Alison announces its next sale in the banner at the top of its site. Studying is free all year, and so is the Learner Record that shows you finished. You pay only if you want the certificate itself, so look at its price in your account before you start a long diploma.",
 alt:"Alison banner with four illustrated learners under a world map",
-deals:[["tag","25% off certificates and diplomas","Christmas sale. The countdown on the site ends on 1 January 2027."],["tag","Alison Premium","A 10% certificate discount every month, saved up to 50%. From \u20ac6.60 a month, billed yearly."]],
+deals:[["tag","Alison Premium","A 10% certificate discount every month, saved up to 50%. From \u20ac6.60 a month, billed yearly."]],
 pol:[["make","Courses","More than 6,000, free to study"],["chg","Pass mark","70% in each assessment, says the help centre"],["ship","Free proof","A Learner Record you can download"],["ret","Premium","Cancel any time; the current term is not refunded"]],
 f:[
-["Is there an Alison discount code for a certificate?","We have no code to list. The Christmas sale takes 25% off certificates and diplomas until 1 January 2027, and Premium members get 10% every month."],
+["Is there an Alison discount code for a certificate?","We have no code to list. The Christmas sale ended on 1 January 2027. Premium members get 10% off certificates every month."],
 ["How much does an Alison certificate cost?","Alison does not show the price on its public pages. Log in and open the Alison Shop to see it in your currency."],
 ["Are Alison certificates free?","The courses and the Learner Record are free. Certificates and diplomas are paid, as a download or in print."],
 ["Is Alison accredited?","Alison says its courses are accredited by CPD UK. That is professional development and not a degree or a licence to practise."],
@@ -868,16 +865,15 @@ f:[
 ["Can I cancel a GamingKit order?","Email the shop within 24 hours of ordering. After that, it does not guarantee that it can stop the order."]
 ]},
 "getout":{
-chk:"28 Dec 2026",
-hero:"$15 off a pass in our cart test",
-exp:{"GOGO5":"31 Dec 2026"},
-d:"GetOut Pass promo code, tested 28 Dec 2026: Texas DFW fell to $54.95 and Utah to $44.95. Pass prices by market, renewal and the 120-day refund.",
-intro:"Looking for a GetOut Pass promo code or discount code? The offer is listed as $5 off, but it took more in our cart on 28 December 2026. With the New Year sale already applied, one Texas DFW pass went from $69.95 to $54.95 and one Utah pass from $59.95 to $44.95. The code is listed until 31 December 2026 and the sale until 3 January 2027. Standard passes were $39.95 to $79.95 a year per person on sale, depending on the market. Look at the venue list for your area first, because most venues can be used only once a year.",
+chk:"1 Jan 2027",
+hero:"120-day refund if unused",
+d:"GetOut Pass promo code check, 1 Jan 2027: no active code. New Year sale prices: Texas DFW $69.95. Pass prices by market, renewal and 120-day refund.",
+intro:"Looking for a GetOut Pass promo code or discount code? The code we listed ended on 31 December 2026, and we have no other to offer. On 1 January 2027 the store still ran its New Year sale, with a countdown to the end of 3 January: one Texas DFW pass was $69.95. Standard passes were $39.95 to $79.95 a year per person on sale when we read all markets on 28 December 2026. Look at the venue list for your area first, because most venues can be used only once a year.",
 alt:"Father and two children laughing in a water park pool, photo used by GetOut",
-deals:[["tag","New Year sale","$5 off per pass, applied by itself at checkout until 3 January 2027. The code came on top of it in our test."],["tag","Standard or Plus","Plus adds big venues: in Utah, Lagoon raised the sale price from $59.95 to $124.95."]],
+deals:[["tag","New Year sale","$5 off per pass, applied by itself at checkout until 3 January 2027."],["tag","Standard or Plus","Plus adds big venues: in Utah, Lagoon raised the sale price from $59.95 to $124.95."]],
 pol:[["ret","Refund","120 days, only if no offer was redeemed"],["chg","Renewal","Automatic each year, can be turned off in the account"],["make","Who can use it","One named person per pass, one market"],["ship","Delivery","Digital, used in the app"]],
 f:[
-["Does the GetOut Pass promo code work?","Yes. On 28 December 2026 it took a further $15 off one Texas DFW pass and one Utah pass at checkout, after the New Year sale. We did not try the other markets."],
+["Is there a GetOut Pass promo code?","Not that we can confirm on 1 January 2027. The last one ended on 31 December 2026. The New Year sale needs no code."],
 ["How much is the GetOut Pass?","On 28 December 2026 standard passes on sale ranged from $39.95 in Indiana, Nebraska and New Mexico to $79.95 in Los Angeles, per person per year."],
 ["How much is the GetOut Pass in Utah?","$59.95 on sale for the standard pass, normally $64.95. With the Lagoon add-on it was $124.95. Prices read on 28 December 2026."],
 ["What is the GetOut Pass refund policy?","A full refund within 120 days of purchase or renewal if no offer has been redeemed. Claiming one in the app counts as a redemption."],
@@ -929,17 +925,16 @@ f:[
 ["Are WhatConverts reviews good?","Mostly. Trustpilot showed 4.6 out of 5 from 38 reviews on 29 December 2026. Support gets the most praise. One complaint from November 2026 is about text messages that did not reach the owner's phone, so test texts during the trial."]
 ]},
 "brookwood-med":{
-chk:"30 Dec 2026",
+chk:"1 Jan 2027",
 hero:"Free US shipping, no minimum",
-exp:{"save5":"31 Dec 2026"},
-d:"Brookwood Med coupon code: 5% off KN95, KF94 and kids face masks, plus free US shipping with no minimum. Tested in the cart on 30 Dec 2026.",
-intro:"Looking for a Brookwood Medical coupon code or discount code? The shop shows one 5% code in its banner, and it worked on a 50-pack of black KN95 masks in our cart on 30 December 2026. On the $89.99 pack that saves about $4.50. The pack size saves more: a white KN95 mask costs $2.10 in a 10-pack and $1.48 in a 50-pack. Standard US shipping is free on every order, so the code comes straight off the total.",
+d:"Brookwood Med coupon code: 5% off KN95, KF94 and kids face masks, plus free US shipping with no minimum. Tested in the cart on 1 Jan 2027.",
+intro:"Looking for a Brookwood Medical coupon code or discount code? The shop shows one 5% code in its banner, and it worked on a 50-pack of black KN95 masks in our cart on 30 December 2026 and again on 1 January 2027. On the $89.99 pack that saves about $4.50. The pack size saves more: a white KN95 mask costs $2.10 in a 10-pack and $1.48 in a 50-pack. Standard US shipping is free on every order, so the code comes straight off the total.",
 alt:"KN95 face masks in eight colours from Brookwood Med",
 deals:[["ship","Free US shipping","No minimum, including Alaska, Hawaii, Puerto Rico and military addresses."],["tag","Lower price per mask in big packs","White KN95: $20.99 for 10, $73.99 for 50 or $141.99 for 100 on 30 December 2026."]],
 pol:[["ship","Free delivery","2 to 6 business days after dispatch"],["make","Dispatch","Same or next business day, order by 2 PM Eastern"],["ret","Returns","30 days, unopened packs only"],["chg","Return fee","$7.99 off the refund, unless faulty"]],
 f:[
-["Does the Brookwood Med coupon code work?","It did on 30 December 2026: the cart took exactly 5% off one KN95 pack. A made-up code we tried as a check was refused."],
-["When does the Brookwood Med code expire?","The affiliate network lists 31 December 2026. The shop also shows the code in its own banner, so it may stay active. Check the total before you pay."],
+["Does the Brookwood Med coupon code work?","It did on 1 January 2027: the cart took exactly 5% off one KN95 pack. A made-up code we tried as a check was refused."],
+["When does the Brookwood Med code expire?","The shop shows it in its own banner without an end date. The affiliate network had listed 31 December 2026, so check the total before you pay."],
 ["Is Brookwood Medical legit?","Trustpilot showed 3.8 out of 5 from 67 reviews on 30 December 2026: 42 with five stars and 9 with one star. The one-star reviews on the first page, from 2024 and 2025, describe missing orders or doubt the masks. Recent reviews are few."],
 ["Are Brookwood Med KN95 masks NIOSH approved?","The listings describe them as made to the Chinese standard GB2626-2019 and do not claim NIOSH approval. If your workplace requires an N95, choose a NIOSH-approved model."],
 ["Can I return masks that do not fit?","Only if the pack is unopened, within 30 days, and $7.99 is taken off the refund. Buy a 10-pack first to test the size."]
@@ -1003,5 +998,36 @@ f:[
 ["What is the Revomadic return policy?","Unopened items can go back within 30 days of delivery, and return shipping is deducted from the refund. Used cuppers are not taken back for a change of mind, and items on sale are final."],
 ["Can I cancel a Revomadic order?","The policy says to contact the store within 4 hours of buying. Orders that include a pre-order item can be cancelled within 24 hours."],
 ["Does Revomadic have a warranty?","Yes, one year against manufacturing faults. It can be used once for a replacement, and you pay the shipping. A two-year version is sold with priority shipping."]
+]},
+"simbye":{
+chk:"1 Jan 2027",
+hero:"Travel eSIMs from $1.99",
+exp:{"ESIM15":"27 May 2028"},
+d:"Simbye discount code: 10% off every travel eSIM, tested in the cart on 1 Jan 2027. Plans from $1.99, eSIMs with a local number and refund terms.",
+intro:"Looking for a Simbye discount code or a Simbye coupon code? The code below took 10% off in our cart on 1 January 2027: a 10 GB plan for Turkey or the United States went from $11.99 to $10.80, and a 100 GB Turkey plan with calls from $59.99 to $54. It works on eSIMs only, not on virtual phone numbers or wallet top-ups, and it cannot be combined with another code. Compare plan sizes before you use it, because two 5 GB plans for Turkey cost the same as one of 10 GB.",
+alt:"Colosseum in Rome at dusk, a destination covered by a Simbye travel eSIM",
+deals:[["tag","Thailand plan with a number","$11.99 for 7 days with 15 GB at full speed, cheaper than the data-only unlimited plan on 1 Jan 2027."],["tag","5% cashback","Paid into the Simbye Wallet as credit for a later purchase."]],
+pol:[["ship","Delivery","By email, usually within minutes"],["ret","Refund","In full within 30 days if never installed"],["make","Start of the plan","First connection abroad; US number plans start at purchase"],["chg","Top-ups","Not refundable once applied"]],
+f:[
+["Does the Simbye discount code work?","Yes. On 1 January 2027 it took 10% off all three eSIMs we tried in the cart. A made-up code we entered as a check was refused."],
+["Is Simbye legit?","Yes. It had 4.5 out of 5 from 176 Trustpilot reviews on 1 January 2027. Most low ratings describe an eSIM that did not connect or kept dropping."],
+["Is the unlimited plan really unlimited?","For Turkey, Japan and the United States the limit is 2 GB a day at high speed, then up to 1 Mbps until the next day."],
+["Does the Simbye eSIM for Turkey work if I buy it there?","Buy and install it before you travel. Turkey has blocked many eSIM websites since July 2025, and we could not confirm whether Simbye is affected."],
+["Can I get an eSIM with a phone number?","Yes, for some countries. On 1 January 2027 plans with a number started at $11.99 for Thailand and $24.99 for the United States."]
+]},
+"thailand-betta-fish":{
+chk:"1 Jan 2027",
+hero:"15% off live bettas and guppies",
+d:"Thailand Betta Fish coupon code: 15% off live fish, tested in the cart on 1 Jan 2027. Freight to the US, UK and Canada and the live arrival rules.",
+intro:"Looking for a Thailand Betta Fish coupon code or discount? The code below took 15% off in our cart on 1 January 2027: a $39.95 halfmoon went to $33.96 and a $24.99 guppy to $21.25. Freight is a separate cost, $44.95 for one fish to New York, $59.90 to London and $49.95 to Toronto. Three bettas to New York shipped for $74.90, so sharing an order saves more than any code. Have a heated tank running before the fish leaves Thailand.",
+alt:"Halfmoon betta with a dark blue body and yellow and white fins in a glass tank",
+deals:[["tag","Share the freight","Three bettas to New York cost $74.90 to ship, about $25 a fish instead of $44.95."],["tag","Blind box","One betta chosen by the store for $34.95 on 1 Jan 2027."]],
+pol:[["ship","Delivery","Fixed departure dates; 3 to 7 business days in transit to the US"],["ret","Dead on arrival","Price of the fish only, not the freight"],["make","Claim deadline","12, 24 or 48 hours, depending on the page; use 12"],["chg","Cancelling","10% fee before dispatch, not possible after"]],
+f:[
+["Does the Thailand Betta Fish coupon code work?","Yes. On 1 January 2027 it took 15% off a betta and a guppy in the cart. A made-up code we entered as a check was refused."],
+["How much does shipping cost?","For one betta the cart showed $44.95 to New York, $59.90 to London and $49.95 to Toronto on 1 January 2027. The store says customs and duty are included."],
+["Which countries does Thailand Betta Fish ship to?","The United States, United Kingdom, Canada, Singapore and Malaysia. For Australia, Japan and EU countries the store asks you to write first. Hawaii has additional requirements."],
+["What happens if the fish arrives dead?","You can claim the price of the fish. Take photos of the sealed bag, film the unboxing and write within 12 hours, which satisfies every version of the rules on the site."],
+["Are there independent Thailand Betta Fish reviews?","Hardly any. We found no Trustpilot page on 1 January 2027. The 4.8 out of 5 from 756 reviews is shown on the store's own site."]
 ]}
 };
