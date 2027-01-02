@@ -282,10 +282,10 @@ f:[
 ["Is Zlike Hair legit?","Yes. It had 4.3 out of 5 from 160 Trustpilot reviews on 19 December 2026. Late parcels, shedding and thin hair are the main complaints."]
 ]},
 "rockbros":{
-chk:"1 Jan 2027",
+chk:"2 Jan 2027",
 hero:"5% off a first order",
 d:"ROCKBROS coupon code check: 5% off a first order worked on one, two and three items in the cart on 1 Jan 2027. Free US shipping from $50.",
-intro:"Looking for a ROCKBROS coupon code or a ROCKBROS discount code for a first order? The Christmas sale had ended when we checked on 1 January 2027, so the codes do the work again. MINTY5 took 5% off a $32.99 handlebar bag and still worked with two and three items in the cart. A 10% code also worked that day, but it is listed only until 1 January 2027. Prices on this US store cover the 48 contiguous states only, and clearance items cannot be sent back.",
+intro:"Looking for a ROCKBROS coupon code or a ROCKBROS discount code for a first order? The Christmas sale had ended when we checked on 1 January 2027, so the codes do the work again. MINTY5 took 5% off a $32.99 handlebar bag and still worked with two and three items in the cart. The 10% code was listed until 1 January 2027, yet on 2 January it still took a $69.99 pannier bag to $63. Try that one first and check the total. Prices on this US store cover the 48 contiguous states only, and clearance items cannot be sent back.",
 alt:"Cyclist in a patterned jersey and black helmet riding past green trees",
 deals:[["ship","Free shipping from $50","Orders below $50 pay $5.99. Bikes are charged separately, from $40."]],
 pol:[["ship","Delivery","3 to 4 business days stated; some buyers waited weeks"],["ret","Returns","30 days, unused, approved first"],["chg","Return postage","Paid by you unless the shop made the mistake"],["make","Damage","Report within 72 hours, with photos"]],
@@ -432,17 +432,17 @@ f:[
 ["Can I return a Magcubic projector if I do not like it?","Only unopened, within 30 days, and you pay the postage. A faulty one can be returned after opening."]
 ]},
 "smartwings":{
-chk:"26 Dec 2026",
-hero:"8% off in the cart, no code needed",
-d:"SmartWings coupon code or sale? On 26 Dec 2026 the cart took 8% off by itself, 12% on orders over $1,500. Free shipping, prices include customs.",
-intro:"Searching for a SmartWings coupon code or a SmartWings discount code for motorized shades? On 26 December 2026 no code was needed: the store's Christmas promotion lowered a linen blackout roller from $179.99 to $165.60 in our cart, and a $1,619.91 order to $1,425.53. The newsletter code we checked was refused while the sale was on, so we do not list it. The shop shows no end date, so look at your cart total before you pay.",
+chk:"2 Jan 2027",
+hero:"Free shipping, customs included",
+d:"SmartWings coupon code check, 2 Jan 2027: the 8% sale has ended and no code worked in the cart. Current prices, free shipping and return rules.",
+intro:"Searching for a SmartWings coupon code or a SmartWings discount code for motorized shades? On 2 January 2027 we had none to list. The Christmas promotion, which took 8% off in the cart, has ended: a linen blackout roller was back at $179.99, and nine of them cost the full $1,619.91. The codes we tried were refused. What you still get is free worldwide shipping with customs included, so the product price is close to the final price. Measure twice, because custom sizes do not go back.",
 alt:"Living room corner with cream sofa and SmartWings motorized linen roller shades half lowered",
-deals:[["tag","12% off larger orders","The cart moved from 8% to 12% above $1,500 on 26 Dec 2026, so ordering all windows together can pay off."],["ship","Free worldwide shipping","The store says prices already include customs and taxes."]],
+deals:[["tag","Fabric samples from $3.49","Order them first, because a custom shade can only go back if it is defective."],["ship","Free worldwide shipping","The store says prices already include customs and taxes."]],
 pol:[["make","Production","1 to 10 business days"],["ship","Delivery estimate","6 to 14 business days for roller and zebra, 12 to 18 for cellular and outdoor"],["ret","Returns","Custom sizes only if defective"],["chg","Changes","Within 24 hours of ordering"]],
 f:[
-["Is there a SmartWings discount code for a first order?","The newsletter code we checked on 26 December 2026 was refused in the cart while the automatic sale was running. It may work again when the sale ends."],
+["Is there a SmartWings discount code for a first order?","None that worked on 2 January 2027. The codes we tried in the cart were refused, and the full price stayed."],
 ["Does SmartWings have a military discount?","We did not find one on the store pages we read. Ask support before you order."],
-["Do SmartWings blinds go on sale?","Yes. During our check the cart took 8% off sitewide and 12% off orders over $1,500, without a code."],
+["Do SmartWings blinds go on sale?","Yes, around holidays. On 26 December 2026 the cart took 8% off by itself. On 2 January 2027 that sale was over, so wait for the next one if you are not in a hurry."],
 ["How much do SmartWings shades cost?","Roller shades started at $159.99, zebra at $189.99, cellular at $179 and outdoor at $199 on 26 December 2026, before size and motor options."],
 ["Can I return SmartWings shades?","Custom shades only when defective. Order a fabric sample, from $3.49, and measure twice."]
 ]},
@@ -865,15 +865,15 @@ f:[
 ["Can I cancel a GamingKit order?","Email the shop within 24 hours of ordering. After that, it does not guarantee that it can stop the order."]
 ]},
 "getout":{
-chk:"1 Jan 2027",
+chk:"2 Jan 2027",
 hero:"120-day refund if unused",
-d:"GetOut Pass promo code check, 1 Jan 2027: no active code. New Year sale prices: Texas DFW $69.95. Pass prices by market, renewal and 120-day refund.",
-intro:"Looking for a GetOut Pass promo code or discount code? The code we listed ended on 31 December 2026, and we have no other to offer. On 1 January 2027 the store still ran its New Year sale, with a countdown to the end of 3 January: one Texas DFW pass was $69.95. Standard passes were $39.95 to $79.95 a year per person on sale when we read all markets on 28 December 2026. Look at the venue list for your area first, because most venues can be used only once a year.",
+d:"GetOut Pass promo code: $15 more off on top of the New Year sale, tested in two cities on 2 Jan 2027. Pass prices by market and the 120-day refund.",
+intro:"Looking for a GetOut Pass promo code or discount code? The code below still worked in our checkout on 2 January 2027, although it had been listed only until 31 December. It took another $15 off on top of the $5 New Year sale: a standard Texas DFW pass went from $69.95 to $54.95, and a Utah pass with Lagoon from $124.95 to $109.95. The sale countdown runs to 3 January, and prices can change after that. Look at the venue list for your area first, because most venues can be used only once a year.",
 alt:"Father and two children laughing in a water park pool, photo used by GetOut",
 deals:[["tag","New Year sale","$5 off per pass, applied by itself at checkout until 3 January 2027."],["tag","Standard or Plus","Plus adds big venues: in Utah, Lagoon raised the sale price from $59.95 to $124.95."]],
 pol:[["ret","Refund","120 days, only if no offer was redeemed"],["chg","Renewal","Automatic each year, can be turned off in the account"],["make","Who can use it","One named person per pass, one market"],["ship","Delivery","Digital, used in the app"]],
 f:[
-["Is there a GetOut Pass promo code?","Not that we can confirm on 1 January 2027. The last one ended on 31 December 2026. The New Year sale needs no code."],
+["Is there a GetOut Pass promo code?","Yes. On 2 January 2027 it took $15 more off one pass in Texas DFW and in Utah. We tested one pass per order, so check the total if you buy several."],
 ["How much is the GetOut Pass?","On 28 December 2026 standard passes on sale ranged from $39.95 in Indiana, Nebraska and New Mexico to $79.95 in Los Angeles, per person per year."],
 ["How much is the GetOut Pass in Utah?","$59.95 on sale for the standard pass, normally $64.95. With the Lagoon add-on it was $124.95. Prices read on 28 December 2026."],
 ["What is the GetOut Pass refund policy?","A full refund within 120 days of purchase or renewal if no offer has been redeemed. Claiming one in the app counts as a redemption."],
@@ -1029,5 +1029,35 @@ f:[
 ["Which countries does Thailand Betta Fish ship to?","The United States, United Kingdom, Canada, Singapore and Malaysia. For Australia, Japan and EU countries the store asks you to write first. Hawaii has additional requirements."],
 ["What happens if the fish arrives dead?","You can claim the price of the fish. Take photos of the sealed bag, film the unboxing and write within 12 hours, which satisfies every version of the rules on the site."],
 ["Are there independent Thailand Betta Fish reviews?","Hardly any. We found no Trustpilot page on 1 January 2027. The 4.8 out of 5 from 756 reviews is shown on the store's own site."]
+]},
+"harlembling":{
+chk:"2 Jan 2027",
+hero:"Free US shipping on our test orders",
+d:"Harlembling discount code: 5% off moissanite, silver and gold, tested on 2 Jan 2027. Check the store banner too, its New Year code took off more.",
+intro:"Looking for a Harlembling discount code or a Harlembling coupon code? The code below took 5% off everything we tried in the cart on 2 January 2027, from $60 moissanite studs to a $1,111 iced Cuban chain. Be aware of something better: that day the banner on the store's own home page showed a New Year code that cut the same carts in half. The two do not combine. While that banner is up, use the store's code. When it is gone, ours is the one to try.",
+alt:"Five moissanite tennis bracelets of different widths in silver and gold vermeil across a hand",
+deals:[["tag","New Year sale on the store banner","Half off all six items we put in the cart on 2 Jan 2027. We saw no end date."],["ship","Free standard shipping","$0 to New York on a $49 and a $60 order, 5 to 10 days estimated."]],
+pol:[["ret","Returns","30 days unworn; the policy excludes sale and custom items"],["chg","Money back","The FAQ mentions a restocking fee; store credit is free"],["make","Dispatch","1 to 2 business days stated"],["ship","Priority mail","$19.95 in the cart, 2 to 3 days"]],
+f:[
+["Does the Harlembling coupon code work?","Yes. On 2 January 2027 it took 5% off silver, moissanite and solid gold items in the cart. A made-up code we entered as a check was refused."],
+["Is there a Harlembling discount code for a first order?","We found no separate first-order code. The code on this page worked without an account, and the store's New Year code took off more while its banner was up."],
+["Can I combine two Harlembling codes?","No. With both entered, the cart applied only the larger one."],
+["Is Harlembling legit?","It is a long-running store with 3.9 out of 5 from 6,206 Trustpilot reviews on 2 January 2027. Recent reviews are much worse, mainly about unanswered emails and slow refunds, so start with a small order."],
+["Can I return Harlembling jewelry?","Ask before you buy. The policy excludes sale items, and 3,050 of 3,056 products showed a reduced price when we looked."]
+]},
+"eonon":{
+chk:"2 Jan 2027",
+hero:"$10 off, works with the sale",
+d:"Eonon coupon code: $10 off a car stereo on top of the New Year sale, tested in the cart on 2 Jan 2027. Prices, 90-day returns and warranty.",
+intro:"Looking for an Eonon coupon code or an Eonon discount code for a car radio? The code below took $10 off in our cart on 2 January 2027, on top of the New Year sale: the 7-inch X3 was listed at $169.99, the sale made it $149.99 and the code $139.99. Shipping to the United States was free and a backup camera was added as a gift. Before you use any Eonon radio discount code, measure your dash and check your factory sound system, because a wrong match costs far more than ten dollars.",
+alt:"Eonon Android head unit showing maps and music in the dashboard of a Chevrolet or GMC truck",
+deals:[["tag","New Year sale","$20 to $150 off most car radios for US delivery on 2 Jan 2027, already in the price."],["ship","30-day price protection","If the price drops within 30 days, write to Eonon and the difference is refunded."]],
+pol:[["ship","US delivery","Free, 3 to 5 business days from the US warehouse"],["ret","Returns","90 days; 20% is kept once opened or installed"],["make","Warranty","2 years on Android units, 1 year on special offers"],["chg","Return postage","Paid by you unless the unit is faulty"]],
+f:[
+["Does the Eonon coupon code work on sale prices?","Yes. On 2 January 2027 it took $10 off an X3 that was already $20 off. A made-up code we entered as a check changed nothing."],
+["Is there an Eonon coupon code for a first order?","We found no separate one. The code on this page is not limited to first orders in its terms, and we used it without an account."],
+["Is there an Eonon military discount?","We did not find one on the pages we read. Ask support before you order."],
+["Is Eonon legit?","Yes. It had 4.5 out of 5 from 950 Trustpilot reviews on 2 January 2027. Most low ratings are about wireless connections and repairs by email."],
+["Will an Eonon radio fit my car?","Check the year range on the product page. Universal units need an opening about 178 mm wide and 50 or 100 mm high, plus an ISO plug or an adapter harness."]
 ]}
 };
